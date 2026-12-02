@@ -1,5 +1,9 @@
 # BSD 389a1 — Heegner-Iwasawa nonvanishing is available under explicit hypotheses; the missing primitivity lives at (p,T)
 
+
+> **ADDITIONAL rank-index audit (same date):** In the classical Heegner-split setting for rank-two E=389a1, the **SECOND** Fitting ideal of the base-change Selmer is identically zero at every odd p, by the unconditional Dokchitser–Dokchitser p-Selmer parity theorem. Hence the appropriate first potentially nonzero Fitting index over a rank-three Heegner field (e.g. K=Q(sqrt(-7)), with independently certified rank-one twist) is **THREE**, not TWO. We have now proved the exact odd-prime Fitt_3(K)-to-Fitt_2(E/Q) descent and a concrete finite-level Heegner-Stark I_3 criterion: [corrected rank-three Stark descent, p-parity and K=-7](bsd389_split_Heegner_Kminus7_CORRECT_Fitt3_Stark_descent_p_parity_2026-12-02.md). This corrects the formerly ambiguous phrase "relevant rank-two Fitting coordinate" when working over Heegner-split K.
+
+
 **2026-12-02. Source-audited exact logical advance; NOT a proof of strong BSD or of full Sha finiteness.**
 
 ## 1. Precise 2026 theorem: an integral determinant basis and nonzero Iwasawa Heegner class
