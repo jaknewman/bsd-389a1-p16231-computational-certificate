@@ -1,6 +1,10 @@
 # BSD 389a1 — parity-amplified Fitt_4: a strictly weaker global arithmetic target than Fitt_3
 
 
+> **2026-12-02 infinite exceptional-family audit.** The \(\operatorname{Fitt}_4\) algebraic/parity criterion remains VALID for all odd primes, including supersingular primes, but the **Heegner-Stark comparison theorem** of Macias Castillo–Sano (2026), Theorems 3.9/3.12, applies only to good ORDINARY p under its other hypotheses. Elkies (1987) proves that E=389a1 has INFINITELY MANY good supersingular rational primes, so proving unit Stark I4 for every prime covered by that ordinary theorem cannot by itself yield a finite exceptional set. A separate supersingular comparison or genuinely all-prime motivic theorem is indispensable. Also the earlier fixed-scalar membership condition is equivalent to global Sha finiteness unless C is independently constructed. Full proof: [global infinite-supersingular coverage obstruction](bsd389_INFINITE_supersingular_coverage_obstruction_and_rationality_equivalence_2026-12-02.md).
+
+
+
 > **2026-12-02 strengthened uniform descent and circularity audit.** We have proved \(\operatorname{Fitt}_{4}(X_{p,K})\subseteq\operatorname{Fitt}_{3}(X_{p,E})\) for **every** odd prime p, including primes dividing the finite order of Sha(E^(-7)/Q). This removes the twist-exception qualification from the *inclusion/bound* (although exact equality remains restricted to primes outside the twist support). More fundamentally, the diagonal integer intersection of the Fitt_3(E) ideals is **nonzero iff Sha(E/Q)[odd] is finite**; when finite, its exact generator is **\(\#\Sha_{\rm odd}/\exp\Sha_{\rm odd}\)**. Hence a fixed nonzero comparison scalar, unless constructed independently of Sha, merely rephrases the global conjecture. Full proof: [global compressed Fitting and exception-free descent](bsd389_global_compressed_Fitt_odd_order_over_exponent_and_no_exceptional_twist_descent_2026-12-02.md).
 
 
