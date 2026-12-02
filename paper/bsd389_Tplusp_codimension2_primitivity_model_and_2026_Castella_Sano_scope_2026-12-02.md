@@ -173,3 +173,19 @@ These are deliberately abstract examples and do not claim to satisfy the full se
 
 Independent executable gate:
 [verification/bsd389_Tplusp_mu0_T2_leading_vs_Fitt3_formal_gate_2026_12_02.py](../verification/bsd389_Tplusp_mu0_T2_leading_vs_Fitt3_formal_gate_2026_12_02.py).
+
+
+## 6. Specialization of the NEW Darmon augmentation-order formula to K=Q(sqrt(-7))
+
+The 25-Nov-2026 paper distinguishes the ordinary Heegner theta augmentation bound \(r-1\) from a possibly larger *forced derived order*
+\[
+ \rho=2(\max\{r^+,r^-\}-1)
+\]
+(Introduction §1.4, before Theorem C). For E=389a1 and the already certified rank-one twist E^{(-7)}, the Galois eigenspace dimensions are **exactly** \(r^+=2\) and \(r^-=1\). Hence \(r=3\) and
+\[
+ \boxed{r-1=2,\qquad \rho=2.}
+\]
+
+This is an exact simplification in our specifically chosen Heegner-split field: there is **no additional parity-forced augmentation order above 2**. The first potentially meaningful theta coefficient is in \(I^2/I^3\), precisely where the rank-three Stark/Fitt_3 comparison should be tested. The paper's deeper mod-p derived refinement is useful in cases with \(|r^+-r^-|>1\), but for the \((2,1)\) rank split it does not by itself fix any extra forced-vanishing problem.
+
+This calculation does **not** show the coefficient is nonzero or p-primitive. Theorem 2.6's Sha-finiteness assumption remains decisive and non-circularity must be respected.
