@@ -1,5 +1,17 @@
 # 389a1: degree-40 modular projector, rank-two factor 1600, and exact archimedean area identity
 
+
+> **2026-12-02 Cassels–Tate/Rosati ADDENDUM (new arithmetic strengthening of Proposition 2).** For every \(p\ge7\), not only is \(\Sha(E)[p^\infty]\) a direct summand of \(\Sha(J_0(389))[p^\infty]\), but the sum is **ORTHOGONAL** for the Cassels–Tate pairing. If \(\pi:J\to E\) is the optimal quotient and \(\iota=\pi^\dagger:E\to J\) its dual, the exact transfer formula is
+>
+> \[
+> \boxed{\langle\iota_*x,\iota_*y\rangle_{\rm CT,J}
+> =40\langle x,y\rangle_{\rm CT,E},\qquad
+> \langle\iota_*x,z\rangle_{\rm CT,J}=0\ \ \forall\,z\in\ker\pi_* .}
+> \]
+>
+> This uses self-adjointness of \(e=\iota\pi/40\), and holds **without assuming Sha finite**. Mazur's visibility theorem yields \(\mathrm{Vis}_{J_0(389)}(\Sha(E))[p^\infty]=0\) for all p≥7: only the **VISIBLE** Sha classes are killed by modular degree 40, not the whole Sha(E). Historical Stein tables also show \(\mathrm{rank}_{\mathbf Z}J_0(389)(\mathbf Q)=13\), so J is NOT a rank-zero auxiliary variety. Full proof and precise limitation: [degree-40 orthogonal Cassels–Tate splitting, visibility and rank 13](bsd389_DEGREE40_CASSELSTATE_ORTHOGONAL_MODULAR_SHA_SPLITTING_VISIBILITY_2026-12-02.md).
+>
+
 **2026-12-02 — STATUS: proved geometric/algebraic consequences of established inputs; neither global Sha finiteness nor the exact BSD leading-coefficient identity is proved.**
 
 ## 0. Grounded inputs, definitions, and scope
