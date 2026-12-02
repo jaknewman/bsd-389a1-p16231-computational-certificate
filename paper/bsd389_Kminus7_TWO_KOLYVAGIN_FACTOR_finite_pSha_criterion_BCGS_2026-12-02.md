@@ -87,7 +87,31 @@ A cofinitely generated p-primary torsion group is finite exactly when its \(\mat
 
 **What (4) DOES NOT say:** Finiteness of Sha[p∞] is weaker than its vanishing. A nonzero \(\kappa_n^{\rm Heeg}\) is a statement at a fixed p; a collection of separate proofs for arbitrarily many p does not imply Sha globally finite without cofinite/uniform coverage.
 
-## 5. Stronger published p-PRIMITIVITY (at potentially HIGHER order) does NOT prove (4)
+## 5. A genuine finite-prime HEegNER-to-FITTING NONZERO bridge
+
+Let \(X_{p,E}:=\operatorname{Sel}_{p^\infty}(E/\mathbb Q)^\vee\). The rank-two Kummer sequence gives a noncanonical \(\mathbf Z_p\)-module splitting
+\[
+  X_{p,E}\simeq\mathbf Z_p^2\oplus\Sha(E/\mathbb Q)[p^\infty]^\vee.
+\]
+By the unconditional p-parity theorem, if the latter Sha group is infinite its divisible corank is positive and **even**, hence at least 2. Thus the relevant Fitting ideal satisfies
+\[
+\operatorname{Fitt}_{3,\mathbf Z_p}(X_{p,E})\ne(0)
+\iff \Sha(E/\mathbb Q)[p^\infty]\text{ finite}.
+\]
+(This is a previously proven exact parity-amplified Fitting criterion; no extra assumptions.)
+
+Combining it with the NEW specialization (4) of the published BCGS Corollary A gives the following **true arithmetic/cohomological bridge** under its explicit good-ordinary, split-at-p and residual hypotheses:
+\[
+\boxed{
+  \exists n:\omega(n)\le2,\;\kappa_n^{\rm Heeg}\ne0
+  \iff
+  \operatorname{Fitt}_{3,\mathbf Z_p}(X_{p,E})\ne(0).
+}\tag{4b}
+\]
+
+This is an exact equivalence between a **genuine Heegner/Kolyvagin Euler-system nonvanishing statement** and the **genuine classical Selmer Fitting ideal** of the original rank-two curve E/Q, without presupposing Sha finiteness. It DOES NOT identify the actual value/generator of that Fitting ideal and DOES NOT imply its unit status, nor uniform finite support in p. The main work still missing is proving the left-hand side uniformly (including non-ordinary and non-split p), not deriving (4b) formally.
+
+## 6. Stronger published p-PRIMITIVITY (at potentially HIGHER order) does NOT prove (4)
 
 BCGS Theorem B (same 2026 paper) states, under **ADDITIONAL** surjectivity, p-optimal modular parameterisation and an **INTEGRAL** anticyclotomic main-conjecture input,
 \[
@@ -109,7 +133,7 @@ The former controls divisibility of a class somewhere in the entire system; the 
 
 The root-number, twist finiteness and parity already reduce this last missing low-order argument to degrees 1 or 2. Do not repackage Theorem B alone as a proof of finite Sha.
 
-## 6. Exact bridge to the previous level-raising family and missing final step
+## 7. Exact bridge to the previous level-raising family and missing final step
 
 For a fixed p with surjective mod-p representation, the preceding branch note
 [coherent Chebotarev auxiliary families](bsd389_CORRECTED_definite_indefinite_chebotarev_auxiliary_family_Kminus3_and_Wang2026_audit_2026-12-02.md)
@@ -123,7 +147,7 @@ The decisive task now has a very clear form: prove, uniformly for all sufficient
 
 **Caution:** A first-order *ordinary p-adic height* or a Kurihara modular symbol is not automatically a certificate that the Heegner \(\kappa_n\) class is nonzero. A genuine reciprocity/comparison theorem for the actual class is mandatory.
 
-## 7. Exact density of the admissible ordinary prime family
+## 8. Exact density of the admissible ordinary prime family
 
 By Serre's open-image theorem for the non-CM curve E, \(\bar\rho_{E,p}\) is surjective for all sufficiently large p. By Serre's supersingular density-zero theorem for E/Q, the set of good ordinary p has density 1. By Chebotarev/Dirichlet, the p splitting in the fixed field \(K=\mathbb Q(\sqrt{-7})\) have natural density 1/2. Their intersection therefore has exactly density 1/2 (up to finitely many ramified/bad exceptions):
 \[
@@ -135,7 +159,7 @@ By Serre's open-image theorem for the non-CM curve E, \(\bar\rho_{E,p}\) is surj
 
 Hence the precise two-factor criterion (4) is established from BCGS **on a density-one-half set of rational primes**. This does **not** show its condition holds on that set. It also **does not** cover the positive-density inert-at-p family or the infinite density-zero supersingular set. In particular there is NO inference of cofinite Sha support from this density statement.
 
-## 8. Complex leading coefficient remains an independent nonformal gap
+## 9. Complex leading coefficient remains an independent nonformal gap
 
 Even if (4) were established for every p, that alone would prove only that each p-primary Sha is finite. It would NOT bound its support across primes and would NOT prove
 \[
