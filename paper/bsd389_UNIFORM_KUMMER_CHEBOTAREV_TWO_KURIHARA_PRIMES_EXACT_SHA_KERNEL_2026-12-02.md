@@ -1,5 +1,9 @@
 # BSD 389a1: an unconditional (under residual surjectivity) uniform TWO-KURIHARA-PRIME Chebotarev construction and exact Sha[p] kernel
 
+
+> **2026-12-02 independent class-field upper bound (genuinely new arithmetic route).** In addition to this two-prime localisation theorem, the FULL genuine Selmer group now admits, for every good p≥5 with residual surjectivity, a canonical injection into \(\operatorname{Hom}_{\mathbf F_p[\mathrm{GL}_2(\mathbf F_p)]}(\mathrm{Cl}_{\mathfrak m_p}(\mathbf Q(E[p]))/p,E[p])\), where the **finite ray class modulus** \(\mathfrak m_p\) is given explicitly using local ramification exponents. At 389 the curve is SPLIT multiplicative type I_1, and the p-local Kummer quotient is zero for all p≥5 except 97. The ray-class G-module multiplicity \(m_p\) therefore bounds \(\dim_{\mathbf F_p}\Sha(E/\mathbf Q)[p]\le m_p-2\). By Cassels–Tate parity, \(m_p\le3\) gives \(\Sha[p^\infty]=0\). **The multiplicity is not yet bounded or computed uniformly**; this is a non-circular independent class-field-theoretic upper-bound route, NOT a proof of BSD. Full theorem: [independent finite ray class Selmer bound](bsd389_INDEPENDENT_ray_class_bound_for_all_large_p_SHA2_Multiplicity3_Criterion_2026-12-02.md).
+
+
 **2026-12-02. Rigorous new arithmetic theorem.** Unlike an additional Fitting criterion, this constructs nondegenerate TWO-PRIME LOCALIZATIONS of the **actual rational Mordell–Weil lattice** for *every* p>=5 with surjective mod-p Galois representation, WITHOUT assuming that any p-primary Sha component is finite. A stronger, same-method theorem constructs perfect semilocal localizations of the **ENTIRE mod-p Selmer group** using exactly its dimension in primes. The remaining Sha[p] is identified as an EXACT kernel. This is NOT a proof of Sha[p]=0, of global Sha finiteness, of degree-two Kurihara nonvanishing, or of strong BSD.
 
 ## 1. Setting and the full Kummer extension
