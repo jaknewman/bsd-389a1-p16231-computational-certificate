@@ -1,5 +1,9 @@
 # BSD 389a1 — parity-amplified Fitt_4: a strictly weaker global arithmetic target than Fitt_3
 
+
+> **2026-12-02 strengthened uniform descent and circularity audit.** We have proved \(\operatorname{Fitt}_{4}(X_{p,K})\subseteq\operatorname{Fitt}_{3}(X_{p,E})\) for **every** odd prime p, including primes dividing the finite order of Sha(E^(-7)/Q). This removes the twist-exception qualification from the *inclusion/bound* (although exact equality remains restricted to primes outside the twist support). More fundamentally, the diagonal integer intersection of the Fitt_3(E) ideals is **nonzero iff Sha(E/Q)[odd] is finite**; when finite, its exact generator is **\(\#\Sha_{\rm odd}/\exp\Sha_{\rm odd}\)**. Hence a fixed nonzero comparison scalar, unless constructed independently of Sha, merely rephrases the global conjecture. Full proof: [global compressed Fitting and exception-free descent](bsd389_global_compressed_Fitt_odd_order_over_exponent_and_no_exceptional_twist_descent_2026-12-02.md).
+
+
 **Date 2026-12-02. Status: exact, unconditional (given documented rank, twist rank-one and standard theorems) prime-uniform theorem.** This establishes a new *sufficient criterion with an easier Fitting index* for controlling all odd-prime Sha, but DOES NOT construct a universal nonzero scalar meeting the criterion and DOES NOT prove full BSD.
 
 ## 1. Grounded setting and genuine mathematical inputs
