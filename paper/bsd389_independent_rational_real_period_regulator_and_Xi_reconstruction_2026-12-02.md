@@ -1,5 +1,13 @@
 # BSD 389a1: independent exact-rational real period and regulator certificates; rank-two quotient window
 
+
+> **2026-12-02 proof-strength correction.** Given the independently certified interval (9), for EACH fixed \(D\in[1,12988]\) one has the two-way equivalence
+> \[
+> \boxed{D\Xi_E\in\mathbf Z\iff\Xi_E=1.}
+> \]
+> The reverse implication is immediate; the forward one is the integer-sandwich argument. Therefore the proposed \(1600\Xi_E\in\mathbf Z\) condition is NOT an independently easier version of the exact complex analytic equality: at the attained interval precision it is ALREADY LOGICALLY EQUIVALENT to that equality. Degree 40 does not prove it. Even an equality \(\Xi_E=1\) does NOT prove Sha-finiteness. See [infinite supersingular obstruction and bounded-denominator equivalence](bsd389_INFINITE_supersingular_coverage_obstruction_and_rationality_equivalence_2026-12-02.md) for this audit.
+
+
 **2026-12-02. Two new executed exact arithmetic certificates.** 
 This closes the previously **uncertified period/regulator intervals** used for the rational-reconstruction test. It does NOT prove that the BSD quotient is rational, has bounded denominator, or that Sha is finite.
 
