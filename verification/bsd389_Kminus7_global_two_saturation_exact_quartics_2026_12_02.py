@@ -43,6 +43,14 @@ def add(P,Q):
     assert y3*y3+y3==x3*x3*x3+x3*x3-2*x3
     return x3,y3
 
+
+# E(K)[2]=0: every 2-torsion point has y=-1/2, so x is a root
+# of 4x^3+4x^2-8x+1. Rational-root theorem shows this irreducible cubic
+# has no root over Q and hence none in the quadratic field K.
+for root in (F(1),F(-1),F(1,2),F(-1,2),F(1,4),F(-1,4)):
+    assert 4*root**3+4*root**2-8*root+1 != 0
+print("NO_EK_TWO_TORSION_PASS")
+
 P1=(K(0),K(0));P2=(K(1),K(0))
 Q=(K(F(-16,7)),K(F(-1,2),F(-51,98)))
 eta=sp.sqrt(-7);X=sp.symbols('X')
