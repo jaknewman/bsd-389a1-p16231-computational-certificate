@@ -1,5 +1,9 @@
 # BSD 389a1 — an all-good-reduction-primes Kurihara/Kim criterion: degree-2 mod-p nonvanishing iff Sha[p^\infty]=0
 
+
+> **2026-12-02 independent global KUMMER–CHEBOTAREV theorem.** A new unconditional (assuming residual GL2 surjectivity) construction supplies, for EVERY admissible p including supersingular p, TWO genuine Kurihara primes q1,q2 for which the **known rank-two Mordell–Weil** reductions are an isomorphism onto the two rank-one finite-field local Kummer directions. Each prescribed localization profile has exact prime density 1/p³, and the full *actual Selmer* localization at this pair has kernel canonically isomorphic to \(\Sha(E/\mathbb Q)[p]\), of even dimension. Thus the existence of *MW-nondegenerate* low-degree auxiliary pairs is now PROVED uniformly; what is NOT proved is that their Sha[p] kernels vanish or that their genuine Kurihara scalars are nonzero. Moreover, for a full p-Selmer dimension d, Kummer–Chebotarev can always construct d such rank-one primes giving a semilocal Selmer isomorphism. This isolates the exact missing low-degree cohomological step without circular reasoning. See [the full Kummer–Chebotarev separation theorem and its exact density](bsd389_UNIFORM_KUMMER_CHEBOTAREV_TWO_KURIHARA_PRIMES_EXACT_SHA_KERNEL_2026-12-02.md).
+
+
 **2 December 2026. Source-verified arithmetic theorem combining Castella–Sano (2026, Thms A/B) and Chan-Ho Kim (Thm 1.8).**
 **Proof status:** the conditional equivalences and the *existence of a Kurihara witness at SOME finite degree* are valid, at every good ordinary or supersingular p with surjective mod-p representation. This is a genuine strengthening of the previously ordinary/split-p-only BCGS criteria. **NOT PROVED:** that the first witness has degree 2 (or that a degree-2 witness is mod-p nonzero), hence not proved Sha(E/Q)[p^\infty] is finite/zero uniformly. Global BSD and the exact complex leading-term equality remain open.
 
