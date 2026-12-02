@@ -1,5 +1,8 @@
 # 389a1: exact second Mellin moment, T²-Bockstein obstruction, and degree-40 Cassels–Tate compatibility
 
+> **2026-12-02 CORRECTION — proper rank-two arithmetic target.** The $T^2$-Tor lemma below is a correct **generic algebraic obstruction to dividing a class by $T^2$**, but it is **NOT** the divisibility required by the actual rank-two cyclotomic Kato/Darmon construction. Burns–Kurihara–Sano (2024), §4.2 (arXiv:1910.07404, Proposition 4.5 and Definition 4.6), use cohomological augmentation order $r-1=1$ for rank $r=2$, and define a class in $H^1\otimes I/I^2$. The scalar analytic coefficient has order $2$ only *after* applying a regulator and taking another derivative. The correct two-stage construction, precise hypotheses, and the Sha-circularity audit are given in [rank-two FIRST derivative and two-stage regulator](bsd389_rank_two_Iwasawa_Darmon_FIRST_derivative_two_stage_regulator_2026-12-02.md). Do not use Section 2 below as a reason to require $z_\infty/T^2$ in $H^1_{\mathrm{Iw}}$.
+
+
 **2026-12-02. Status: three independent rigorous reductions or algebraic lemmas, not a proof of Sha-finiteness or of the rank-two complex BSD formula.**
 
 This note is intentionally **global** (analytic/comparison and prime-independent algebra); it does not revisit p=16231 or rerun already closed local certificates.
