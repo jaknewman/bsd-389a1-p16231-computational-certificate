@@ -1,5 +1,9 @@
 # BSD 389a1 — SHARP unconditional class-group bound on Sha[p] from unramified E[p]-division-field characters, plus parity
 
+
+> **2026-12-02 explicit global KUMMER CLASSFIELD and p^6 obstruction.** We now construct, at EVERY good non-anomalous surjective p, an actual E[p]-extension of the p-division field \(F_p=\mathbb Q(E[p])\) that is everywhere unramified and of degree p², **directly from the two fixed rational MW generators**: choose a nonzero combination \(P_p\) in the kernel of \(E(\mathbb Q)/p\to E(\mathbb Q_p)/p\), computable mod p² by formal group parameter, and adjoin a p-division \(R_p\) of \(P_p\) to \(F_p\). If the local kernel has dimension 2 the compositum has degree p⁴. Moreover any nonzero Sha[p] (necessarily of even dimension ≥2) forces the ordinary class group \(\mathrm{Cl}(F_p)/p\) to have a G-equivariant quotient \(E[p]^3\), hence \(p^6\mid h(F_p)\). Therefore the **independently specified numerical test** \(p^6\nmid h(F_p)\) suffices to kill Sha[p∞]. This is a genuine constructive description of the forced MW classfield and its possible extra Sha classfields, but NO uniform class-number bound is proved. Details and formal exact sequence: [explicit unramified Kummer classfield and residual Sha obstruction](bsd389_EXPLICIT_everywhere_unramified_p2_Kummer_classfield_and_SHA_excess_p6_obstruction_2026-12-02.md).
+
+
 **2026-12-02. Source-grounded enhancement of the earlier ray-class criterion.**
 This is an exact arithmetic implication valid at BOTH ordinary and supersingular good primes (with the stated residual hypotheses), based on Prasad–Shekhar (2019/2026 online rendition), Sah's lemma, Galois descent, and the Cassels–Tate pairing. The NEW useful specialization is a **threshold-two ordinary class-group multiplicity criterion** for the rank-two curve E=389a1, not a purported proof that the threshold holds for every large p. Global Sha finiteness and exact complex BSD are still open.
 
