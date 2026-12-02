@@ -165,3 +165,61 @@ For the full regulator over K, multiply its right-hand side by \(J^2\). These id
 - Standard duplication, canonical heights, and their quadratic limit: Silverman, *The Arithmetic of Elliptic Curves*, Chapter VIII.
 - [LMFDB: E=389a1](https://www.lmfdb.org/EllipticCurve/Q/389a1/), rational MW basis and conductor/discriminant.
 - Existing modular-degree/archimedean discussion: [global projector note](bsd389_modular_degree40_global_projector_and_archimedean_measure_2026-12-02.md).
+
+
+## 6. ADDENDUM: full 2-saturation of the displayed rank-three lattice (global quartic test)
+
+A further **exact global division calculation** certifies that the finite index \(J\) in (11) is **ODD**. This eliminates the 2-power component of the unknown MW index in the rank-three archimedean regulator normalization.
+
+For each of the seven nonzero classes
+\[
+  S\in\{P_1,P_2,P_1+P_2,Q,P_1+Q,P_2+Q,P_1+P_2+Q\}\subset\Lambda/2\Lambda,
+\]
+write \(x(S)=\alpha_S+\beta_S\eta\). Exact group-law arithmetic yields:
+\[
+\begin{array}{c|c}
+S&(\alpha_S,\beta_S)\\\hline
+P_1&(0,0)\\
+P_2&(1,0)\\
+P_1+P_2&(-2,0)\\
+Q&(-16/7,0)\\
+P_1+Q&(497/512,\ 51/512)\\
+P_2+Q&(141/1058,\ 51/1058)\\
+P_1+P_2+Q&(-135/8,\ -51/8)
+\end{array}
+\]
+
+If some S were equal to \(2R\) for \(R\in E(K)\), its half-point x-coordinate \(z=x(R)\in K\) would satisfy the exact quartic
+\[
+ \Phi_S(z):=
+  z^4+4z^2-2z+3
+ -x(S)\big(4z^3+4z^2-8z+1\big)=0.
+\]
+We have factored **all seven** \(\Phi_S\) over the exact quadratic number field \(\mathbf Q(\sqrt{-7})\). Each is *irreducible of degree four*, so none has a root in K. Thus:
+\[
+\boxed{\Lambda\cap 2E(K)=2\Lambda.}\tag{14}
+\]
+
+For care regarding the quotient by torsion, \(E(K)[2]=0\): a nontrivial 2-torsion point must satisfy \(2y+1=0\) and its x-coordinate would be a root of
+\[
+ 4x^3+4x^2-8x+1=0.
+\]
+The rational-root test at \(\pm1,\pm1/2,\pm1/4\) proves this cubic irreducible over Q; no root of degree three can lie in the quadratic field K. Hence \(E(K)\) has **odd-order torsion only**; multiplication by 2 is bijective on it. Therefore saturation (14) also holds for the free Mordell–Weil lattice and gives
+\[
+\boxed{2\nmid J.}\tag{15}
+\]
+
+This result is **NOT** a local 2-Selmer/Sha calculation: it is exact 2-division of seven *specific known global points* in a number field, checking the arithmetic lattice index appearing in the regulator formula.
+
+In particular equation (11) is now the sharper statement
+\[
+\boxed{
+\operatorname{Reg}(E/K)=\frac{\operatorname{Reg}(E/\mathbf Q)H(Q)}{J^2}
+\qquad \text{with }J\text{ a positive odd integer}.
+}\tag{16}
+\]
+The odd part of J is NOT bounded or determined in this note; do not silently set J=1.
+
+**Independent reproducible audit:**
+[verification/bsd389_Kminus7_global_two_saturation_exact_quartics_2026_12_02.py](../verification/bsd389_Kminus7_global_two_saturation_exact_quartics_2026_12_02.py)
+requires only Python plus SymPy's exact algebraic-number-field factorization. It verifies all point additions and all seven quartics. The separate pure-standard-library script proves the point, its positive height and the duplication resultant. Together they close this new **global lattice normalization** subproblem, not the rank-two BSD conjecture.
