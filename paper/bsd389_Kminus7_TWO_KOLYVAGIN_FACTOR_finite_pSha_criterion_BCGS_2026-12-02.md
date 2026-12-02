@@ -123,7 +123,19 @@ The decisive task now has a very clear form: prove, uniformly for all sufficient
 
 **Caution:** A first-order *ordinary p-adic height* or a Kurihara modular symbol is not automatically a certificate that the Heegner \(\kappa_n\) class is nonzero. A genuine reciprocity/comparison theorem for the actual class is mandatory.
 
-## 7. Complex leading coefficient remains an independent nonformal gap
+## 7. Exact density of the admissible ordinary prime family
+
+By Serre's open-image theorem for the non-CM curve E, \(\bar\rho_{E,p}\) is surjective for all sufficiently large p. By Serre's supersingular density-zero theorem for E/Q, the set of good ordinary p has density 1. By Chebotarev/Dirichlet, the p splitting in the fixed field \(K=\mathbb Q(\sqrt{-7})\) have natural density 1/2. Their intersection therefore has exactly density 1/2 (up to finitely many ramified/bad exceptions):
+\[
+\boxed{
+\operatorname{dens}\{p\ge5:\ p \text{ split in }K,\ E\text{ good ordinary},\ \bar\rho_{E,p}\text{ surjective}\}
+=\tfrac12.
+}
+\]
+
+Hence the precise two-factor criterion (4) is established from BCGS **on a density-one-half set of rational primes**. This does **not** show its condition holds on that set. It also **does not** cover the positive-density inert-at-p family or the infinite density-zero supersingular set. In particular there is NO inference of cofinite Sha support from this density statement.
+
+## 8. Complex leading coefficient remains an independent nonformal gap
 
 Even if (4) were established for every p, that alone would prove only that each p-primary Sha is finite. It would NOT bound its support across primes and would NOT prove
 \[
