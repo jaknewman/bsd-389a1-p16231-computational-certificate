@@ -1,5 +1,9 @@
 # BSD 389a1 — uniform torsion of classical Heegner traces and the cubic analytic target
 
+
+> **2026-12-02 sharpened scope (source-checked).** The torsion theorem here concerns ONLY the classical base-field trace point. It MUST NOT be used as a no-go for the entire Heegner-Iwasawa determinant strategy: Macias Castillo–Sano (2026), Theorems 3.9 and 3.12, actually construct, under their explicit Hypothesis 3.6, a genuine integral Lambda-adic Heegner determinant basis and show its Stark coordinates control Selmer Fitting ideals. Theorem 3.9 in particular forces the generic Lambda-adic Heegner system to be NONZERO, regardless of vanishing of the base trace. The real remaining issue is p-integral primitivity and rational descent of the relevant derived coordinate, not mere existence/nonvanishing of the Iwasawa family. See [the corrected Heegner-Iwasawa nonvanishing and (p,T) obstruction audit](bsd389_Heegner_Iwasawa_nonvanishing_vertical_horizontal_primitivity_gap_2026-12-02.md).
+
+
 **2026-12-02. Rigorous global no-go plus a positive exact Taylor identity. Neither Sha finiteness nor strong BSD is proved.**
 
 ## Theorem 1: the ordinary Heegner trace is torsion for EVERY Heegner-admissible imaginary quadratic field
