@@ -179,6 +179,31 @@ This is an exact analytic–height factorization for the specified K and E.
 
 This significantly sharpens the precise point of attack: a rank-two anticyclotomic K-Selmer construction with an independently proved primitive global determinant **could** now descend without odd-prime denominator or MW-index ambiguity. But an abstract determinant basis or a p-adic first derivative is still not that result.
 
+
+## Addendum E: the FULL global finiteness equivalence, including p=2
+
+The degree-four isogeny \(\Phi:E\times F\to\operatorname{Res}_{K/\mathbf Q}(E_K)\) also gives the following **global** equivalence:
+\[
+\boxed{
+\Sha(E/K)\text{ finite}
+\ \Longleftrightarrow\
+\Sha(E/\mathbf Q)\text{ finite}.
+}\tag{E1}
+\]
+This follows because \(\Sha(F/\mathbf Q)\) is already known to be finite and **finiteness of the Tate–Shafarevich group is invariant under isogeny of abelian varieties over a number field**. The Weil restriction's Sha is identified with Sha over K by Shapiro, and the Sha group of a product is the product of the two Sha groups.
+
+At odd p the statement is stronger: (B1) is an actual isomorphism. At p=2 there need not be such a decomposition, but the isogeny has finite kernel and cokernel on the induced Sha homomorphism, so it preserves finiteness. The finiteness of \(\Sha(E/\mathbf Q)[2^\infty]\) (indeed its triviality) was already established by the project's classical 2-descent; the rank-zero twist has finite 2-primary Sha, hence
+\[
+\boxed{\Sha(E/K)[2^\infty]\text{ is finite.}}\tag{E2}
+\]
+No claim of its **vanishing or exact order** is made.
+
+For clarity, isogeny invariance here is only invariance of *finiteness*, NOT an isomorphism of Sha at p=2 and NOT an equality of Sha orders. It follows from finite isogeny Selmer groups and the multiplication-by-degree quasi-inverse: kernel/cokernel on Sha are finite. The partial Selmer/Fitting formula (C1) stays restricted to **odd p**, where \(\deg\Phi=4\) is invertible.
+
+This result rules out a logically circular shortcut: showing the finite twist's Sha is finite and that E(K) has no new rational points does NOT imply Sha(E/K) finite; by (E1) that last conclusion is **equivalent to the original global rank-two obstacle**. Conversely, *if* an independent anticyclotomic theorem really proves finiteness of Sha(E/K), its conclusion would descend to the original curve without any additional prime-specific hypotheses, by (E1).
+
+**References for invariance of full BSD under isogeny/Weil restriction:** Grigorov–Jorza–Patrikis–Stein–Tarnita-Pătrașcu, *Computational verification of the Birch and Swinnerton-Dyer conjecture for individual elliptic curves*, https://ctarnita.scholar.princeton.edu/sites/g/files/toruqf2676/files/bsd_0.pdf ; *A note on the order of the Tate–Shafarevich group modulo squares*, https://doi.org/10.1098/rspa.2025.0020.
+
 ## References
 
 - Previously certified twist: [389a1: rigorous -3 twist nonvanishing and scope](bsd389_twist_minus3_rational_nonvanishing_scope_2026-12-01.md).
