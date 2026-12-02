@@ -197,3 +197,24 @@ for the corresponding p. The present theorem proves **something DIFFERENT**: it 
 - Castella–Sano 2026 Theorem B, ordinary and supersingular: https://arxiv.org/html/2601.14504
 - Previous all-good Kurihara criterion: [all-good degree-two iff Sha-zero](bsd389_ALL_GOOD_PRIMES_CastellaSano_Kim_Kurihara_DEGREE2_IFF_SHA_ZERO_2026-12-02.md)
 - Previous exact rank-two MW and height data: [K=-7 rank-three point](bsd389_Kminus7_EXPLICIT_antiinvariant_point_positive_height_and_exact_regulator_factor_2026-12-02.md)
+
+
+## 6. PARITY SHARPENING: two-prime obstruction jumps from dimension zero to at least TWO
+
+For p odd, the Cassels–Tate perfect alternating pairing on the finite quotient of Sha[p∞], together with the unconditional p-parity theorem for this rank-two E, shows
+\[
+ \boxed{
+ \dim_{\mathbb F_p}\Sha(E/\mathbb Q)[p]\ \text{is even}.
+ }\tag{11}
+\]
+Indeed, the maximal divisible part is \((\mathbb Q_p/\mathbb Z_p)^{2t}\), whose p-torsion contributes dimension 2t, and the finite nondivisible quotient is a direct sum of paired cyclic p-groups, whose p-torsion has even dimension. Taking p-torsion in the split classification gives the stated parity.
+
+Combined with the ACTUAL two-prime Selmer kernel (6), this proves
+\[
+ \boxed{
+ \dim_{\mathbb F_p}\ker\lambda_{q_1,q_2}\in\{0,2,4,6,\dots\}.
+ }\tag{12}
+\]
+In particular there is NO possible "one-dimensional extra Selmer direction" after our two MW directions have been eliminated. If the two-prime semilocal map is not injective, at least TWO independent residual classes survive.
+
+This is a nonlocal, uniform statement for every odd p with residual surjectivity, and remains correct even if Sha[p∞] contains a positive divisible part. It does NOT show that the kernel is zero.
