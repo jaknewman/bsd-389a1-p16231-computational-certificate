@@ -1,6 +1,16 @@
 # BSD 389a1 — an all-good-reduction-primes Kurihara/Kim criterion: degree-2 mod-p nonvanishing iff Sha[p^\infty]=0
 
 
+> **2026-12-02 CROSS-SYSTEM CHECK (important logical frontier).** Under the *joint* ordinary, split-K=-7, nonanomalous and residual hypotheses of BCGS Corollaries A/C and Kim 1.8, the minimal nonzero Heegner and Kato Kolyvagin orders are EQUAL and both are exactly ONE SMALLER than the minimal Kurihara degree:
+> \[
+> {\rm ord}(\kappa^{\rm Heeg})={\rm ord}(\kappa^{\rm Kato})
+> ={\rm ord}(\widetilde\delta)-1
+> =1+\operatorname{corank}_{\mathbb Z_p}\Sha(E/\mathbb Q)[p^\infty].
+> \]
+> The joint theorem requires ordinary split-p conditions for Heegner, though the Kurihara/Kim theorem in *this file* independently covers good supersingular p. An exact THREE-CASE model check shows the existing published **some-degree** mod-p unit theorem is consistent with: A Sha=0 (Kurihara degree2 unit), B finite Sha=(Z/p)^2 (degree2 coefficient with v_p=2, first mod-p unit at degree4), or C infinite divisible Sha=(Qp/Zp)^2 (degree2 coefficient absent, first unit degree4). Cases B and C have the SAME mod-p Selmer dimension 4 and require the SAME p^6 minimum division-field class-number divisor. Thus neither the local Kummer separation nor the p^6 class-number NECESSITY can, on their own, distinguish finite from infinite p-Sha. Full source audit and independently executed program: [triple Euler-system order bridge and three exact countermodels](bsd389_TRIPLE_EULER_ORDER_BRIDGE_AND_THREE_CASE_SHA_FORMAL_COUNTERMODELS_2026-12-02.md), [Python exact checker](../verification/bsd389_three_case_euler_formal_gate_2026_12_02.py). These are formal consistency models, **not elliptic curves with infinite Sha**. The true uniformly degree-TWO nonvanishing remains OPEN.
+
+
+
 > **2026-12-02 independent global KUMMER–CHEBOTAREV theorem.** A new unconditional (assuming residual GL2 surjectivity) construction supplies, for EVERY admissible p including supersingular p, TWO genuine Kurihara primes q1,q2 for which the **known rank-two Mordell–Weil** reductions are an isomorphism onto the two rank-one finite-field local Kummer directions. Each prescribed localization profile has exact prime density 1/p³, and the full *actual Selmer* localization at this pair has kernel canonically isomorphic to \(\Sha(E/\mathbb Q)[p]\), of even dimension. Thus the existence of *MW-nondegenerate* low-degree auxiliary pairs is now PROVED uniformly; what is NOT proved is that their Sha[p] kernels vanish or that their genuine Kurihara scalars are nonzero. Moreover, for a full p-Selmer dimension d, Kummer–Chebotarev can always construct d such rank-one primes giving a semilocal Selmer isomorphism. This isolates the exact missing low-degree cohomological step without circular reasoning. See [the full Kummer–Chebotarev separation theorem and its exact density](bsd389_UNIFORM_KUMMER_CHEBOTAREV_TWO_KURIHARA_PRIMES_EXACT_SHA_KERNEL_2026-12-02.md).
 
 
