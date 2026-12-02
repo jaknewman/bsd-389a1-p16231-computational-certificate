@@ -105,9 +105,9 @@ This covers **ordinary and supersingular non-anomalous primes**, and is strictly
 
 A further positive consequence follows unconditionally: for every such p, (5) with \(\dim Sha[p]\ge0\) gives \(c_p\ge1\). Thus
 \[
-\boxed{p\mid h\bigl(\mathbb Q(E[p])\bigr)}\tag{7}
+\boxed{p^2\mid h\bigl(\mathbb Q(E[p])\bigr)}\tag{7}
 \]
-for every good surjective non-anomalous p (because the class group has a nonzero quotient \(\cong V_p\) as G-module). This is an actual unconditional class-number divisibility statement for the fixed rank-two E, but it does not supply an upper bound c_p<=2.
+for every good surjective non-anomalous p. Indeed (c_p\ge1) gives a NONZERO (G_p)-equivariant homomorphism from the class group modulo p to the irreducible two-dimensional module (V_p\). Such a homomorphism is SURJECTIVE. Therefore the ordinary class group has p-rank at least two and its order is divisible by (p^2\). This is an independently deduced concrete consequence of the rank-two curve (and agrees with the Prasad–Shekhar class-group mechanism). This is an actual unconditional class-number divisibility statement for the fixed rank-two E, but it does not supply an upper bound c_p<=2.
 
 By non-CM Serre open image and Sato–Tate, the good surjective non-anomalous set has NATURAL DENSITY ONE. Density one is not cofinite; exceptional supersingular primes are nevertheless INCLUDED whenever non-anomalous, while ordinary anomalous primes may be infinite.
 
