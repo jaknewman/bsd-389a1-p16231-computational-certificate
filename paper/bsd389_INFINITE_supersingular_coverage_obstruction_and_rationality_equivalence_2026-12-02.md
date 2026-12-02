@@ -1,5 +1,16 @@
 # BSD 389a1 — proved infinite-supersingular obstruction to ordinary-only strategies, and exact rational-reconstruction equivalence
 
+
+> **2026-12-02 SCOPE UPDATE (new source-checked advance).** The theorem *within this note* remains correct: an **ordinary-only Heegner–Stark** comparison does not address the infinitely many supersingular p. **But this is NO LONGER a gap in availability of any genuine Kurihara/Selmer comparison:** Castella–Sano (Jan 2026), Theorem B proves nonvanishing mod p of some Kurihara number at both ordinary and supersingular good p for squarefree N, under residual surjectivity and p∤Manin; Chan-Ho Kim, Theorem 1.8 then gives a true structural Selmer comparison for **all such p**. In the case 389a1, the combination gives the rigorously proved equivalence
+>
+> \[
+> \Sha(E/\mathbf Q)[p^\infty]=0
+> \iff \exists\ n=q_1q_2:\ \overline\delta_n\ne0 \pmod p
+> \]
+>
+> under the stated good-p/surjectivity hypotheses. See [the updated all-good-prime Kurihara–Kim theorem](bsd389_ALL_GOOD_PRIMES_CastellaSano_Kim_Kurihara_DEGREE2_IFF_SHA_ZERO_2026-12-02.md). **Still OPEN** is the actual existence of such a degree-TWO witness uniformly in p: published nonvanishing only promises some squarefree n with an *unbounded* number of factors. Thus the earlier ordinary-only strategy gap is now a **nonvanishing-degree** gap, not a theorem-coverage gap. Neither full Sha finiteness nor the exact complex BSD equality follows.
+
+
 **2026-12-02. Rigorous global logical audit based on Elkies, Serre, and a certified rational interval.**
 **STATUS: these are genuine mathematical restrictions on possible proof strategies, not proofs of Sha-finiteness or of the exact complex BSD equality.**
 
