@@ -125,3 +125,51 @@ See related repository notes:
 - [Heegner nonvanishing and (p,T) obstruction](bsd389_Heegner_Iwasawa_nonvanishing_vertical_horizontal_primitivity_gap_2026-12-02.md).
 - [Correct Fitt3 over K=-7](bsd389_split_Heegner_Kminus7_CORRECT_Fitt3_Stark_descent_p_parity_2026-12-02.md).
 - [All-prime rational diagonal Fitting obstruction](bsd389_global_diagonal_Fitt_intersection_exact_criterion_2026-11-01.md).
+
+
+## 5. SHARPENED NO-GO: identical FULL characteristic series and Heegner class, opposite Fitt_3 outcomes
+
+The earlier model can be made significantly sharper: even fixing **the entire characteristic power series** \(\det A(T)=y(T)^2\) does not determine the rank-three specialization's Fitting ideal.
+
+Fix p, m>=1, q=p^m, y=T(T+q), R=Z_p[[T]]. Consider two perfect complexes of the same two-term shape \(C_i=[R^5\xrightarrow{[A_i(T)\;0]}R^4]\) with
+\[
+ A_{\mathrm{clean}}(T)=\operatorname{diag}(y,y,1,1),\qquad
+ A_{\mathrm{tors}}(T)=\operatorname{diag}(T,T,T+q,T+q).
+\]
+**Identical generic data:**
+\[
+ \det A_{\mathrm{clean}}(T)
+ =\det A_{\mathrm{tors}}(T)
+ =T^2(T+q)^2
+ =y(T)^2.
+\]
+Both determinant lines have an honest integral R-basis; both generic determinant identifications (after choosing the same bases) map that basis to the same \(y\otimes y\) expression. Both y have exact T-order 1 and mu=0, with derived coefficient q at T=0.
+
+**Opposite integral specialization outcomes:**
+\[
+ A_{\mathrm{clean}}(0)=\operatorname{diag}(0,0,1,1),\quad
+ A_{\mathrm{tors}}(0)=\operatorname{diag}(0,0,q,q).
+\]
+Both specialized complexes have \(H^1\simeq\mathbb Z_p^3\), but
+\[
+ H^2(C_{\mathrm{clean},0})\simeq\mathbb Z_p^2,\qquad
+ H^2(C_{\mathrm{tors},0})\simeq\mathbb Z_p^2\oplus(\mathbb Z_p/p^m)^2.
+\]
+For the respective rank-three-Selmer-shaped modules
+\(X_{\mathrm{clean}}=\mathbb Z_p^3\) and
+\(X_{\mathrm{tors}}=\mathbb Z_p^3\oplus(\mathbb Z_p/p^m)^2\), this yields:
+\[
+ \boxed{
+ \operatorname{Fitt}_3(X_{\mathrm{clean}})=\mathbb Z_p,\qquad
+ \operatorname{Fitt}_3(X_{\mathrm{tors}})=(p^{2m}).
+ }
+\]
+
+**Theorem (exact formal information barrier).** The characteristic ideal, even its full distinguished generator and a normalized fraction-field determinant/Heegner-square identity, does not determine the Fitt_3 of a T=0 specialization. In particular neither generic nonvanishing, a vanishing mu invariant nor a given T² leading coefficient can *by themselves* recover the full specialization's elementary divisors. A genuinely **integral comparison of complexes/higher Fitting coordinates** is necessary.
+
+This also makes a correction to Section 2's positive coefficient criterion: a p-unit T² coefficient is a **sufficient**, not **necessary**, condition for torsion-free specialization. In the clean model Fitt_3 is already a unit, while \([T^2]\det A=p^{2m}\) is nonunit. Requiring leading-coefficient units for almost all p may therefore be strictly *stronger* than proving Sha vanishes for almost all p. The economically correct target remains the actual Stark \(I_3\) / full Selmer \(\operatorname{Fitt}_3\), not the quadratic determinant coefficient alone.
+
+These are deliberately abstract examples and do not claim to satisfy the full self-dual arithmetic/local-condition structure in Macias Castillo–Sano. They establish the limits of **only** the listed formal data, not a counterexample to the paper's actual Fitting theorem.
+
+Independent executable gate:
+[verification/bsd389_Tplusp_mu0_T2_leading_vs_Fitt3_formal_gate_2026_12_02.py](../verification/bsd389_Tplusp_mu0_T2_leading_vs_Fitt3_formal_gate_2026_12_02.py).
