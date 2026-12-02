@@ -182,3 +182,30 @@ In particular, at every p outside S and not dividing C, the p-primary Sha vanish
 - Executable exhaustive small-invariant-factor regression: [verification/bsd389_parity_Fitt_next_index_symbolic_gate_2026_12_02.py](../verification/bsd389_parity_Fitt_next_index_symbolic_gate_2026_12_02.py).
 
 **STATUS:** The even-parity structure, the next Fitting ideal classification, the quantitative order bound, and the higher-index finite-level Stark criterion are all exact theorems given the explicitly stated standard external inputs. Construction of a universal C and the exact archimedean leading-term equality remain genuinely unproved.
+
+
+## 7. OPTIMALITY: parity allows EXACTLY one index of relaxation, not two
+
+The jump from \(\operatorname{Fitt}_r\) to \(\operatorname{Fitt}_{r+1}\) is the **largest possible** universally sound improvement using only the odd-p alternating Cassels–Tate pairing and even divisible corank.
+
+**Formal sharpness witness.** Take any odd p and the symplectic finite p-group
+\[
+ A=(\mathbf Z/p\mathbf Z)^2,
+\]
+with its usual perfect alternating pairing, and form the rank-r Selmer-shaped module
+\[
+ X=\mathbf Z_p^r\oplus A^\vee.
+\]
+Then exact Smith/Fitting calculations yield
+\[
+\boxed{
+\operatorname{Fitt}_r(X)=(p^2),\quad
+\operatorname{Fitt}_{r+1}(X)=(p),\quad
+\operatorname{Fitt}_{r+2}(X)=\mathbf Z_p.
+}
+\]
+Thus \(\operatorname{Fitt}_{r+2}\) is already a unit even though \(A\ne0\). No theorem claiming that unit \(\operatorname{Fitt}_{r+2}\) detects Sha-triviality follows from parity/Cassels alone.
+
+**Conclusion:** for K=-7 the optimal detection level is **Fitt_4**, while Fitt_5 cannot work on the available arithmetic axioms; over Q the corresponding optimal index is **Fitt_3**, while Fitt_4 cannot work. This makes the improvement in §2 both *strictly weaker* than the former requirement and *formally optimal*.
+
+The witness is an abstract module satisfying the required pairing and parity conditions, **not an assertion that Sha(389a1) contains it**.
