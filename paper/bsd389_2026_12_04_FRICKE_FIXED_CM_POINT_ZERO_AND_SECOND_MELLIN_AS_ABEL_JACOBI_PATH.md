@@ -93,6 +93,42 @@ difference = -1.17326952399827e-34
 \`\`\`
 The finite-series q-tail at \(y=1\), by \(|a_n|\le2n\), is at most \(2 e^{-\kappa(M+1)}/(1-e^{-\kappa})\approx2.43\times10^{-55}\). The exact identities (3) and (5) **do not depend on these numerical checks**. Certified interval enclosures for \(A_E\) are separately archived in the repository.
 
+## 3bis. THEOREM A' — the Fricke-fixed CM point is a **SIMPLE** point of the degree-40 zero fibre
+
+The equality \(\phi(z_\ast)=O\) from Theorem A might conceivably have been a high-multiplicity point of the modular fibre. We can rule this out with an independent, *fully rigorous rational* certificate.
+
+By (1),
+\[
+ d\phi|_{z_\ast}=0
+ \quad\Longleftrightarrow\quad
+ f(i/\sqrt{389})=0.
+\]
+We have proved the following strict bounds by exact rational interval arithmetic, with no numerical input and no BSD assumption:
+\[
+ \boxed{
+ -0.917952789704940
+ < f(i/\sqrt{389})
+ < -0.917952789703426
+ <0.
+ }\tag{A'}
+\]
+The reproducible source is [exact rational Fricke CM simple-fibre certificate](../verification/bsd389_2026_12_04_fricke_fixed_cm_simple_fibre_exact_rational_certificate.py). It counts E(F_p) exhaustively for all p<=120, constructs \(a_n\) by Hecke recurrences for n<=120, uses outward rational Machin and square-root enclosures for \(q_\ast=\exp(-2\pi/\sqrt{389})\), then evaluates \(\sum_{n\le120}a_nq_\ast^n\) with outward integer interval propagation. The omitted tail is rigorously bounded using \(|a_n|\le2n\) and \(q_\ast<3/4\) by
+\[
+ 2(3/4)^{121}\big(121-120\cdot3/4\big)/(1-3/4)^2.
+\]
+All inequalities are checked exactly with \`fractions.Fraction\`, not floating-point comparisons. The same certificate was independently executed successfully in the working environment (subsecond runtime).
+
+Since \(f(z_\ast)\ne0\), the map \(\phi\) is **unramified at \(z_\ast\)**. Hence:
+
+\[
+ \boxed{
+  z_\ast\ \text{is a reduced, multiplicity-one point of } \phi^{-1}(O)
+  \ \text{inside the degree-40 fibre}.
+ }\tag{A''}
+\]
+
+This supplies a specific CM prime divisor in the exact fibre geometry of the rank-two modular parametrization. The other points in the fibre, and an arithmetic second-height reciprocity, remain to be constructed; no equality with L'' is inferred from simple-fibre geometry.
+
 ## 4. THEOREM C — a sharp vanishing theorem for naive rank-two height insertions
 
 Let \(J=J_0(389)\), \(P=(0,0)\), \(Q=(1,0)\), and \(U_P=\phi^\ast([P]-[O])\), \(U_Q=\phi^\ast([Q]-[O])\in J(\mathbf Q)\). Let \(\langle\cdot,\cdot\rangle_{J,2\Theta}\) be the Néron–Tate bilinear pairing under the symmetric \(2\Theta\) polarization, so that
@@ -160,4 +196,4 @@ No claim about uniform finiteness of Sha is made; even (7) would be a separate c
 - Source previous exact moment / regulator: [archimedean interval](bsd389_independent_rational_real_period_regulator_and_Xi_reconstruction_2026-12-02.md).
 - Source previous exact Jacobian 1600 transfer: [theta height transfer](bsd389_2026_12_04_DIRECT_COMPLEX_RANK2_MODULAR_JACOBIAN_HEIGHT_BRIDGE_1600_GEOMETRIC_MEANING.md).
 
-**PROOF STATUS:** FRICKE_FIXED_CM_POINT_IN_ZERO_FIBRE_PROVED; EXACT_SECOND_ABEL_JACOBI_MOMENT_PROVED; F_ISOTYPIC_CM_HEIGHT_ORTHOGONALITY_PROVED; SATURATION_SENSITIVITY_1600_NONINTEGRAL_UNSATURATED_COUNTEREXAMPLE_PROVED; TRUE_RANK2_SECONDARY_ARCHIMEDEAN_RECIPROCITY_OPEN; EXACT_COMPLEX_BSD_OPEN.
+**PROOF STATUS:** FRICKE_FIXED_CM_POINT_IN_ZERO_FIBRE_PROVED; RIGOROUS_SIMPLE_FIBRE_CM_MULTIPLICITY_ONE_PROVED; EXACT_SECOND_ABEL_JACOBI_MOMENT_PROVED; F_ISOTYPIC_CM_HEIGHT_ORTHOGONALITY_PROVED; SATURATION_SENSITIVITY_1600_NONINTEGRAL_UNSATURATED_COUNTEREXAMPLE_PROVED; TRUE_RANK2_SECONDARY_ARCHIMEDEAN_RECIPROCITY_OPEN; EXACT_COMPLEX_BSD_OPEN.
