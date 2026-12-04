@@ -83,9 +83,11 @@ def local_signed_intersection(T,U,p):
             x,y=A;xx,yy=B
             if (x.denominator*xx.denominator*y.denominator*yy.denominator)%p==0:
                 raise AssertionError('nonintegral section in finite intersection')
-            if ordp(x-xx,p)>0 and ordp(y-yy,p)>0:
+            dx=x-xx; dy=y-yy
+            if (dx==0 or ordp(dx,p)>0) and (dy==0 or ordp(dy,p)>0):
                 assert ordp(2*y+1,p)==0
-                total += sa*sb*ordp(x-xx,p)
+                assert dx!=0
+                total += sa*sb*ordp(dx,p)
     return total
 
 intersections=[]
