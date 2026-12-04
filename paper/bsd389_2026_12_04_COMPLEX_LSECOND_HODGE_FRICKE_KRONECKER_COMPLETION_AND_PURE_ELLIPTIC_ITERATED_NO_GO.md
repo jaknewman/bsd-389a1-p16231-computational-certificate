@@ -6,6 +6,26 @@
 
 **NOT PROVED:** any comparison of this mixed period or this Hodge potential with the Néron biextension heights of the rational points P,Q; rationality/integrality of the BSD quotient; the rank-two complex leading coefficient equality. This note deliberately avoids another unsubstantiated "higher Gross–Zagier theorem" claim.
 
+
+> **2026-12-04 independent audit / precise limit of this Hodge construction.**
+> The factor \(c_F(t)=\frac1{24}\log|F(Wz_t)/F(z_t)|=\log t\)
+> is a weight-24 **factor of automorphy**, not an independent arithmetic
+> regulator: it is true for every newform of this level, regardless of
+> its rank or the rational Mordell–Weil lattice.
+> Moreover, the Fricke-invariant potential \(\mathcal K\) annihilates
+> **every Fricke-antisymmetric degree-zero divisor** \(D\) with support
+> away from the cusps: \(\mathcal K(W_*D)=\mathcal K(D)\) but
+> \(W_*D=-D\), so \(\mathcal K(D)=0\).
+> In particular it yields zero on all three skew Prym divisors \(A,B,C\).
+> Replacing the automorphy factor by a genuine rational modular unit
+> does not repair this elementary approach: the complete classification
+> and norm calculation prove that all rational **norm-one cusp units**
+> are \(\pm V^m\) with \(\operatorname{Nm}_{X/E}V=1\), so the obvious
+> pushforward \(\operatorname{Cor}_{K_2}\{V,\phi^*g\}=0\).
+> See [exact modular-unit/K2 obstruction theorem](bsd389_2026_12_04_COMPLETE_NORM_ONE_MODULAR_UNIT_CLASSIFICATION_AND_K2_TRANSFER_NO_GO_FOR_COMPLEX_BSD.md).
+> These are no-go theorems for the naive linear-height and K₂-transfer
+> candidates, **not** a proof or disproof of the rank-two complex BSD formula.
+
 ## 1. Fixed curve and analytic second derivative
 
 Let
