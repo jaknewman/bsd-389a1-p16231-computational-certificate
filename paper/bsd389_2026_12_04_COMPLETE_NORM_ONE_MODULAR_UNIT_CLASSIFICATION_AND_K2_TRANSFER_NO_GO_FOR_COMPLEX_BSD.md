@@ -158,6 +158,22 @@ These identities are a REAL mathematical no-go for claiming that the rank-two co
 
 **Exact limits:** (12)–(14) are field \(K_2^M\) results. A symbol \(\{V,w\}\) can have nontrivial tame residues at points of X and is NOT automatically an unramified element of \(K_2(X)\). We do not falsely claim that every possible higher Chow, K-theory, iterated or biextension regulator vanishes; only the indicated pushforward construction is algebraically dead.
 
+## 4bis. A second exact no-go: the Fricke-invariant Hodge potential kills anti-Prym classes linearly
+
+The earlier \(\Gamma_0(389)\)- and Fricke-invariant potential
+\[
+ \mathcal K(z)=\log\bigl(\Im(z)\,|\eta_D(z)\eta_D(389z)|^2\bigr)
+\]
+defines a real-valued scalar on the noncuspidal modular curve. Let \(D\) be any degree-zero Fricke-anti divisor, \(W_*D=-D\), disjoint from the cusps. Then linear evaluation of the Hodge potential on the divisor satisfies
+\[
+ \mathcal K(D)=\mathcal K(W_*D)=-\mathcal K(D),
+ \qquad\boxed{\mathcal K(D)=0.}\tag{16}
+\]
+In particular this vanishes for each of the THREE actual rational skew divisors
+\(A=\phi^*([P]-[-P])\), \(B=\phi^*([Q]-[-Q])\), \(C=\phi^*([R]-[-R])\), whose true Néron–Tate crossed pairings determine a **positive** rank-two regulator.
+
+Thus **(i)** linear coupling of the Fricke-even Hodge potential with anti-Prym MW divisors and **(ii)** function-field transfer of an ordinary one-unit/one-pulled-back-function \(K_2\) symbol both fail as routes to the nonzero complex coefficient, for different exact reasons. This does **not** annihilate bilinear Arakelov Green pairings or genuinely higher motivic cycles. The K₂ regulator usually targets noncritical values such as \(L(E,2)\), not automatically the central BSD \(L''(E,1)\); the motivic weight and height biextension must be matched before proposing a new reciprocity.
+
 ## 5. Separate source of nontrivial mixed iterated periods
 
 Our earlier exact rank-two complex moment is
