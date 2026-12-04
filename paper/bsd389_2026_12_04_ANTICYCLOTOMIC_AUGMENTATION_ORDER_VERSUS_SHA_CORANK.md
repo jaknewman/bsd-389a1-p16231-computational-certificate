@@ -130,17 +130,17 @@ The formal examples are not elliptic curves, and do not claim to satisfy the ent
 
 ## 5. Where a genuinely new proof must enter
 
-The theorem above closes the **rank-order implication** from an independently first-order nonzero genuine big Heegner class to p-Sha finiteness, under the explicitly stated control gate. It does NOT construct that first derivative, and it does not yield cofinite applicability because the published Heegner theorem is ordinary and non-anomalous.
+The theorem above closes the **rank-order implication** from an independently first-order nonzero genuine big Heegner class to p-Sha finiteness, under the source-verified derived-specialization and local hypotheses. It does NOT construct that first derivative, and it does not yield cofinite applicability because the published Heegner theorem is ordinary and non-anomalous.
 
 A realistic new approach must:
 1. prove \(y_\infty/T\bmod T\ne0\) in the *true* anticyclotomic Selmer line from independent global geometry or a higher explicit reciprocity, rather than from the rank/corank being 3;
-2. establish the analogue uniformly beyond split ordinary p, or use a different all-good-prime Euler system; and
+2. establish the analogue uniformly beyond the good ordinary/non-anomalous range, or use a different all-good-prime Euler system; and
 3. prove the exact **complex** leading coefficient comparison independently of BSD.
 
 A geometric p-adic regulator on the three known MW points, even if nonzero, is insufficient by itself: extra Selmer directions may still exist, as certified by the archived formal extra-Selmer countermodel.
 
 **Sources**
-- Macias Castillo–Sano (2026), Theorems 3.9 and 3.12, Hypothesis 3.6, Proposition 3.7: https://arxiv.org/html/2603.23978
+- Macias Castillo–Sano (2026), Theorems 3.9 and 3.12, Hypothesis 3.6, Lemma 2.19(ii), Proposition 3.7, and derived specialization before Definition 3.10: https://arxiv.org/html/2603.23978
 - Kataoka–Sano (2024), eq. (5.2.1), Proposition 5.12, and proof on printed page 198: https://jamathr.org/index.php/jamr/article/download/Vol-2Issue-2Paper-1/Vol-2Issue-2Paper-1/38199
 - Burungale–Castella–Kim (2021), *A proof of Perrin-Riou's Heegner point main conjecture*.
 - Earlier [formal specialization model](bsd389_2026_12_04_HEEGNER_DETERMINANT_SPECIALIZATION_mu0_NOT_DERIVED_UNIT_COUNTERMODEL.md) and [cross-system Fitting comparison](bsd389_2026_12_04_GALOIS_SCOPE_AND_EXACT_HEEGNER_STARK_KURIHARA_FITTING_BRIDGE.md).
