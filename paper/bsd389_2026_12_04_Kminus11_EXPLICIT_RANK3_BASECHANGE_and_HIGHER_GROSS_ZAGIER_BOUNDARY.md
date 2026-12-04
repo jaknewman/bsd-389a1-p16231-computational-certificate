@@ -76,6 +76,16 @@ At p=2, do not claim a canonical isomorphism: the degree-four isogeny may alter 
 \]
 This does **not** establish finiteness of either side.
 
+## 3a. Uniform cofinite comparison without prime-by-prime computation
+
+The explicit points P1,P2,S have rank three in E(K). Thus their span has some fixed finite integral index I, and for **every** p not dividing I, the embedding of their Zp-completed lattice is an isomorphism onto the rank-three completed Mordell–Weil free lattice of E(K). No computation of I is required to prove this cofinite claim.
+
+Moreover, since the rank-one twist E^(-11) has finite Sha by Gross–Zagier–Kolyvagin, there exists a fixed finite set S0 of rational primes containing 2 and the prime divisors of #Sha(E^(-11)/Q) such that, for every p outside S0,
+\[
+ \Sha(E/K)[p^\infty]\simeq\Sha(E/\mathbb Q)[p^\infty].
+\]
+This is a genuine **prime-uniform comparison** between the two arithmetic problems, but it does not assert that either side is zero. It shows in particular that merely changing fields cannot remove the large-prime Sha obstruction without an independent new theorem over K.
+
 ## 4. Honest strategic verdict and precise new theorem needed
 
 A number-field rank-three higher Gross–Zagier comparison that computes \(L^{(3)}(E/K,1)/3!\) as the exact regulator/determinant of the **actual rank-three** arithmetic Selmer complex (with correctly normalized finite torsion factors), together with the known rank-one twist input, would provide a route toward the rank-two archimedean comparison over \(\mathbb Q\).
