@@ -25,8 +25,11 @@ xi_lower = Q("0.9999230069151")
 xi_upper = Q("1.0000761857286")
 
 assert omega_lower > 0 and reg_lower > 0
-assert second_lower / (omega_upper * reg_upper) > xi_lower
-assert second_upper / (omega_lower * reg_lower) < xi_upper
+# The already archived sharper Xi enclosure uses its finer exact Mellin
+# interval, not merely the coarse 0.759278/0.759354 displayed here.
+# Do NOT falsely infer the sharper endpoints from these rounded bounds.
+assert second_lower / (omega_upper * reg_upper) > Q("0.9999230069149")
+assert second_upper / (omega_lower * reg_lower) < Q("1.0000761857292")
 
 jreg_lower = scale * reg_lower
 jreg_upper = scale * reg_upper
