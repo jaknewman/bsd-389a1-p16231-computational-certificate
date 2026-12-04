@@ -34,7 +34,7 @@ Therefore the Gram determinant on the explicit rank-three sublattice \(\Lambda=\
  \boxed{\det(\langle P_i,P_j,S\rangle_K)
  =\operatorname{Reg}(E/\mathbb Q)\,\widehat h(S)}
 \]
-with the common absolute-height normalization. More formally, the Gram matrix is block diagonal, with rank-two block \(G_E\) and last entry \(\widehat h(S)\). If \(I=[E(K)_{\rm free}:\Lambda_{\rm sat}]\) denotes the finite index (using the actual full lattice, accounting for any torsion and unsaturated anti-invariant generator), then
+with the common absolute-height normalization. More formally, the Gram matrix is block diagonal, with rank-two block \(G_E\) and last entry \(\widehat h(S)\). If \(I=[E(K)/E(K)_{\rm tors}:\mathbb Z\overline P_1+\mathbb Z\overline P_2+\mathbb Z\overline S]\) denotes the finite index of the actual displayed sublattice in the full Mordell–Weil free lattice, then
 \[
  \boxed{\operatorname{Reg}(E/K)=\operatorname{Reg}(E/\mathbb Q)\widehat h(S)/I^2.}
 \]
