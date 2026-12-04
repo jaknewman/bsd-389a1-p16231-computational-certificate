@@ -167,59 +167,47 @@ For the full regulator over K, multiply its right-hand side by \(J^2\). These id
 - Existing modular-degree/archimedean discussion: [global projector note](bsd389_modular_degree40_global_projector_and_archimedean_measure_2026-12-02.md).
 
 
-## 6. ADDENDUM: full 2-saturation of the displayed rank-three lattice (global quartic test)
+## 6. CORRECTION (2026-12-04): the old rank-three lattice is NOT 2-saturated
 
-A further **exact global division calculation** certifies that the finite index \(J\) in (11) is **ODD**. This eliminates the 2-power component of the unknown MW index in the rank-three archimedean regulator normalization.
+**This section entirely REPLACES the FALSE earlier addendum about seven irreducible quartics and odd J.**
 
-For each of the seven nonzero classes
+The former claim that all seven duplication quartics for \(\Lambda=\langle P_1,P_2,Q\rangle\) are irreducible was incorrect. The quartic associated to \(P_2+Q\) has an explicit root in \(K=\mathbb Q(\eta)\), \(\eta^2=-7\), because the exact new point
 \[
-  S\in\{P_1,P_2,P_1+P_2,Q,P_1+Q,P_2+Q,P_1+P_2+Q\}\subset\Lambda/2\Lambda,
+\boxed{S=(-\tfrac{1+\eta}{2},-\tfrac{5+\eta}{2})\in E(K)}
 \]
-write \(x(S)=\alpha_S+\beta_S\eta\). Exact group-law arithmetic yields:
+satisfies
 \[
-\begin{array}{c|c}
-S&(\alpha_S,\beta_S)\\\hline
-P_1&(0,0)\\
-P_2&(1,0)\\
-P_1+P_2&(-2,0)\\
-Q&(-16/7,0)\\
-P_1+Q&(497/512,\ 51/512)\\
-P_2+Q&(141/1058,\ 51/1058)\\
-P_1+P_2+Q&(-135/8,\ -51/8)
-\end{array}
+\boxed{2S=P_2+Q,\quad \sigma(S)=P_2-S,\quad Q=2S-P_2.}
 \]
 
-If some S were equal to \(2R\) for \(R\in E(K)\), its half-point x-coordinate \(z=x(R)\in K\) would satisfy the exact quartic
+Consequently the old lattice has a larger intermediate rank-three lattice
+\(\Lambda_{\mathrm{new}}=\langle P_1,P_2,S\rangle\) with
 \[
- \Phi_S(z):=
-  z^4+4z^2-2z+3
- -x(S)\big(4z^3+4z^2-8z+1\big)=0.
-\]
-We have factored **all seven** \(\Phi_S\) over the exact quadratic number field \(\mathbf Q(\sqrt{-7})\). Each is *irreducible of degree four*, so none has a root in K. Thus:
-\[
-\boxed{\Lambda\cap 2E(K)=2\Lambda.}\tag{14}
+[\Lambda_{\mathrm{new}}:\Lambda]=2.
 \]
 
-For care regarding the quotient by torsion, \(E(K)[2]=0\): a nontrivial 2-torsion point must satisfy \(2y+1=0\) and its x-coordinate would be a root of
+**The corrected seven-quartic audit uses an independent exact Rabin irreducibility test over the split finite fields \(\mathbb F_{23}\) and \(\mathbb F_{29}\)**, not the unreliable symbolic expression-mode factorization that missed the above linear factor. The seven duplication quartics for the NEW lattice are all proven irreducible over \(K\), and \(E(K)[2]=0\). Thus \(\Lambda_{\mathrm{new}}\) is 2-saturated. Let
 \[
- 4x^3+4x^2-8x+1=0.
+I=[E(K)_{\rm free}:\Lambda_{\mathrm{new}}]\in2\mathbb Z+1.
 \]
-The rational-root test at \(\pm1,\pm1/2,\pm1/4\) proves this cubic irreducible over Q; no root of degree three can lie in the quadratic field K. Hence \(E(K)\) has **odd-order torsion only**; multiplication by 2 is bijective on it. Therefore saturation (14) also holds for the free Mordell–Weil lattice and gives
+Then the OLD index \(J\) appearing in equation (11) satisfies
 \[
-\boxed{2\nmid J.}\tag{15}
+\boxed{J=2I,\quad v_2(J)=1,}
 \]
+not \(v_2(J)=0\) as incorrectly stated in the previous addendum.
 
-This result is **NOT** a local 2-Selmer/Sha calculation: it is exact 2-division of seven *specific known global points* in a number field, checking the arithmetic lattice index appearing in the regulator formula.
-
-In particular equation (11) is now the sharper statement
+Consequently, the exact regulator comparison (11) is sharpened and CORRECTED to
 \[
-\boxed{
-\operatorname{Reg}(E/K)=\frac{\operatorname{Reg}(E/\mathbf Q)H(Q)}{J^2}
-\qquad \text{with }J\text{ a positive odd integer}.
-}\tag{16}
+\boxed{\operatorname{Reg}(E/K)=
+\frac{\operatorname{Reg}(E/\mathbb Q)\widehat h(Q)}{4I^2},
+\qquad I\text{ odd but otherwise unknown}.}
 \]
-The odd part of J is NOT bounded or determined in this note; do not silently set J=1.
+Equivalently \(\operatorname{Reg}(\Lambda_{\mathrm{new}})=\operatorname{Reg}(E/\mathbb Q)\widehat h(Q)/4\).
 
-**Independent reproducible audit:**
+**Complete independent correction and the seven modular irreducibility certificates:**
+[2026-12-04 half-point, corrected index and regulator](bsd389_2026_12_04_CORRECTION_Kminus7_TWO_SATURATION_halfpoint_S_mod23_29_and_regulator_factor4.md).
+The actual former certificate at
 [verification/bsd389_Kminus7_global_two_saturation_exact_quartics_2026_12_02.py](../verification/bsd389_Kminus7_global_two_saturation_exact_quartics_2026_12_02.py)
-requires only Python plus SymPy's exact algebraic-number-field factorization. It verifies all point additions and all seven quartics. The separate pure-standard-library script proves the point, its positive height and the duplication resultant. Together they close this new **global lattice normalization** subproblem, not the rank-two BSD conjecture.
+has been OVERWRITTEN by a true corrected program.
+
+**Proof scope:** the independent point Q and \(\Lambda\)-sublattice identity in §§1–5 remain valid. The old conclusion "J odd" is retracted. No global Sha finiteness or exact strong BSD proof follows.
