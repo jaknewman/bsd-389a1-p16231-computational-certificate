@@ -1,6 +1,6 @@
 # BSD 389a1 — A rank/order inequality for the genuine big Heegner class and the Selmer corank at augmentation
 
-**4 December 2026. A sharpened, rigorously conditional/standard-control consequence of the published *integral* Heegner main conjecture.** This note distinguishes (1) the \(\Lambda\)-integral determinant main-conjecture theorem, (2) augmentation control, and (3) the *unproved* first derived nonvanishing. It does NOT prove finiteness of Sha or exact complex BSD.
+**4 December 2026. A source-verified consequence of the published *integral* Heegner main conjecture.** This note proves the augmentation-control step using published derived base change and finite-level Selmer comparison, while separating the *unproved* first derived nonvanishing. It does NOT prove finiteness of Sha or exact complex BSD.
 
 ## 1. Genuine arithmetic setting and cited inputs
 
@@ -44,44 +44,77 @@ Combining (1) and (2) gives
 \boxed{\dim_{\mathbf Q_p}(X_R/TX_R)\le1+2m.}\tag{3}
 \]
 
-## 3. The exact augmentation control gate — must be stated, not hidden
+## 3. The augmentation-control gate is now CLOSED under Hypothesis 3.6
 
-To compare the left side with the **classical** Selmer corank, one requires the rational augmentation-control isomorphism
-\[
-\boxed{(X_R/TX_R)\xrightarrow{\sim}
-\bigl(\operatorname{Sel}_{p^\infty}(E/K)^\vee\bigr)\otimes_{\mathbf Z_p}\mathbf Q_p,}
-\tag{AC}
-\]
-up to a naturally specified duality. Equivalently, one only needs equality of the two vector-space dimensions. The standard ordinary/non-anomalous control theorem is the appropriate source; Macias Castillo–Sano's Proposition 3.7 identifies the finite-level *Greenberg* conditions with classical Selmer conditions under Hypothesis 3.6(iv), and their derived specialization of Selmer complexes underlies their Theorem 3.12. **Do not assume (AC) is automatic merely from determinant freeness**: it is a separate control/derived-base-change check. In any application one must verify its actual local/global hypotheses.
+**Upgrade from the previous audit: under the entire published Macias Castillo–Sano Hypothesis 3.6, the rational control needed for the rank-order bound follows from their Selmer-complex results, without adding an independent Sha-finiteness assumption.**
 
-With (AC) in force, odd-primary quadratic Shapiro/isogeny gives
+Let \(C_\infty:=\widetilde{\mathbf R}\Gamma_{\mathscr F}(K,\mathbb T)\), and let \(C_0:=\widetilde{\mathbf R}\Gamma_{\mathscr F}(K,T_pE)\). Nekovář's derived base-change theorem (the same Proposition 8.10.10 invoked in Macias Castillo–Sano 2026 immediately before their Definition 3.10) gives
 \[
-\dim_{\mathbf Q_p}(X_R/TX_R)
-=\operatorname{corank}_{\mathbf Z_p}\operatorname{Sel}_{p^\infty}(E/K)
-=3+t_p,
-\quad t_p=\operatorname{corank}_{\mathbf Z_p}\Sha(E/\mathbf Q)[p^\infty],
-\tag{4}
+  C_\infty\otimes_{\Lambda}^{\mathbf L}\Lambda/(T)\simeq C_0.
+  \tag{AC1}
 \]
-because the rank-one twist's Sha is finite. Substitution in (3) yields the concrete bound
+Its associated hypercohomology long exact sequence yields
 \[
-\boxed{2\,\operatorname{ord}_{T=0}y_\infty\ \ge\ 2+t_p.}
-\tag{5}
+ 0\longrightarrow H^2(C_\infty)/T H^2(C_\infty)
+ \longrightarrow H^2(C_0)
+ \longrightarrow H^3(C_\infty)[T]\longrightarrow0.
+ \tag{AC2}
 \]
-By p-parity, \(t_p\) is even for this E, so more explicitly
+Kataoka–Sano 2024, §5.2.2 (printed p. 198), explicitly notes that \(H^3(C_\infty)\) is a **finite** \(p\)-primary module. Thus its rightmost contribution in (AC2) vanishes after tensoring with \(\mathbf Q_p\), without assuming Sha(E/K) finite. Hence
 \[
-\boxed{\operatorname{ord}_{T=0}y_\infty\ge1+\frac{t_p}{2}.}
-\tag{6}
+ \operatorname{rank}_{\mathbf Z_p} H^2(C_0)
+ =\dim_{\mathbf Q_p}\left(
+   \big(H^2(C_\infty)\otimes_\Lambda R\big)/
+       T\big(H^2(C_\infty)\otimes_\Lambda R\big)\right).
+ \tag{AC3}
 \]
 
-**Crucial one-way consequence, under (AC) and all the published theorem hypotheses:**
+On the other hand, Macias Castillo–Sano **Lemma 2.19(ii)** identifies
 \[
-\boxed{y_\infty/T\bmod T\ne0\text{ over }\mathbf Q_p
-\quad\Longrightarrow\quad t_p=0
-\quad\Longrightarrow\quad\Sha(E/\mathbf Q)[p^\infty]\text{ finite}.}\tag{7}
+ H^2(C_0)/p^n
+ \ \simeq\
+ H^1_{\mathcal F^\ast}(K,E[p^n]^\ast(1))^\ast
 \]
-The first condition asserts the first augmentation derivative is genuinely nonzero *in the rational rank-one Heegner Selmer line*, not merely that the generic Heegner system is nonzero, or has \(\mu=0\). The theorem itself does NOT establish this hypothesis. If \(t_p\ge2\), (6) forces the first derivative to vanish.
+under their hypotheses, and their **Proposition 3.7** identifies the group on the right with the dual of the classical \(\operatorname{Sel}_{p^n}(E/K)\), using **Hypothesis 3.6(iv)**. Therefore, by letting \(n\) tend to infinity and comparing the linear-in-\(n\) cardinality growth,
+\[
+ \operatorname{rank}_{\mathbf Z_p} H^2(C_0)
+ =\operatorname{corank}_{\mathbf Z_p}\operatorname{Sel}_{p^\infty}(E/K)
+ =3+t_p,
+ \tag{AC4}
+\]
+where the final equality follows from the rank-three Kummer sequence over K, odd-primary quadratic Shapiro/isogeny descent and Gross–Zagier–Kolyvagin's finiteness of the rank-one twist Sha. **No finiteness assumption on \(\Sha(E/\mathbf Q)[p^\infty]\) is used.**
 
-**Scope note:** If (AC) is not independently verified at a given p, only the robust inequality (3) is asserted there; the Sha consequence (7) must not be used. This protects the application from tacit nonordinary or local-error assumptions.
+Kataoka–Sano 2024, Eq. (5.2.1) and Proposition 5.12 (printed p. 198), identify \(H^2(C_\infty)\otimes_\Lambda R\) as a generic rank-one \(R\)-module plus a torsion module whose characteristic-ideal \(T\)-valuation is exactly \(2m\), by the integral Heegner main conjecture. Write its elementary divisors as
+\[
+ H^2(C_\infty)\otimes_\Lambda R
+   \simeq R\oplus\bigoplus_{j=1}^{s}R/(T^{a_j}),
+ \qquad a_j\ge1,\quad \sum a_j=2m.
+ \tag{AC5}
+\]
+Combining (AC3), (AC4) and (AC5) proves **the actual arithmetic equality**
+\[
+  3+t_p=1+s\le1+\sum a_j=1+2m.
+\]
+Thus
+\[
+\boxed{2\,\operatorname{ord}_{T=0}y_\infty\ge2+t_p.}\tag{5}
+\]
+For \(p\ge5\), parity gives \(t_p\in2\mathbf Z_{\ge0}\), so
+\[
+\boxed{\operatorname{ord}_{T=0}y_\infty\ge 1+t_p/2.}\tag{6}
+\]
+
+**Unconditional-on-Sha corollary (but conditional on all the actual published local/Galois hypotheses 3.6):**
+\[
+\boxed{
+  (y_\infty/T)\bmod T\ne0 \text{ in the rational big-Heegner Selmer line}
+  \Longrightarrow t_p=0
+  \Longrightarrow \Sha(E/\mathbf Q)[p^\infty]\text{ finite}.
+}\tag{7}
+\]
+The leftmost first-derivative nonvanishing remains **UNPROVED**: it cannot be deduced from Theorem 3.9's mere primitive determinant basis or from generic nonvanishing/\(\mu=0\). The rank-order implication and the augmentation control are now both established under the cited published hypotheses; no new conjectural control is inserted.
+
+**Source check:** Macias Castillo–Sano 2026, Proposition 2.4 (perfectness), Lemma 2.19(ii) (comparison of \(H^2/p^n\) with dual Selmer), Proposition 3.7 (classical local Selmer), Hypothesis 3.6, and the derived specialization identity before Definition 3.10. Kataoka–Sano 2024, printed page 198, equation (5.2.1) and Proposition 5.12, plus the finite-\(H^3\) observation on the same page.
 
 ## 4. Sharp limitations, both proved by elementary models
 
@@ -112,4 +145,4 @@ A geometric p-adic regulator on the three known MW points, even if nonzero, is i
 - Burungale–Castella–Kim (2021), *A proof of Perrin-Riou's Heegner point main conjecture*.
 - Earlier [formal specialization model](bsd389_2026_12_04_HEEGNER_DETERMINANT_SPECIALIZATION_mu0_NOT_DERIVED_UNIT_COUNTERMODEL.md) and [cross-system Fitting comparison](bsd389_2026_12_04_GALOIS_SCOPE_AND_EXACT_HEEGNER_STARK_KURIHARA_FITTING_BRIDGE.md).
 
-**Status:** EXACT_DVR_RANK_ORDER_LEMMA_PROVED; HEegNER_MAIN_CONJECTURE_CHARACTERISTIC_IDEAL_PUBLISHED; AUGMENTATION_CONTROL_REQUIRED_AND_EXPLICIT; TRUE_FIRST_DERIVED_NONVANISHING_OPEN; UNIFORM_SHA_FINITE_OPEN; EXACT_COMPLEX_BSD_OPEN.
+**Status:** EXACT_DVR_RANK_ORDER_LEMMA_PROVED; HEEGNER_MAIN_CONJECTURE_CHARACTERISTIC_IDEAL_PUBLISHED; DERIVED_AUGMENTATION_CONTROL_CLOSED_UNDER_MCS_HYPOTHESIS_3_6; TRUE_FIRST_DERIVED_NONVANISHING_OPEN; UNIFORM_SHA_FINITE_OPEN; EXACT_COMPLEX_BSD_OPEN.
