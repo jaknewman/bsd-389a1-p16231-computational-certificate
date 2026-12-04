@@ -2,6 +2,10 @@
 
 **2026-12-04.** New unconditional algebraic computation tailored to the rank (2,1) quadratic base change over \(K=\mathbf Q(\sqrt{-11})\). Exact symbolic verification. It does NOT prove nonvanishing, full Selmer corank, finiteness of Sha, or complex BSD.
 
+
+> **2026-12-04 sign-convention supplement (PROVED):** Equations giving
+> \(-\Delta_p^2/I^2\) in this note are **ordinary ring-product** determinants of two degree-one anticyclotomic heights, not the sesquilinear Iwasawa/Bockstein product. The involution \(\iota(T)=(1+T)^{-1}-1\equiv -T\bmod T^2\) flips the determinant sign, so the **sesquilinear** geometric enhanced factor is \(+\Delta_p^2/I^2\). This correction is essential for an *exact* leading-term comparison, but implies neither \(\Delta_p\ne0\) nor Sha finiteness. See [the independent proof and CM-applicability audit](bsd389_2026_12_04_SESQUILINEAR_SIGN_CORRECTION_STRICT_REGULATOR_SQUARE.md).
+
 ## 1. Input and correct reference scope
 
 \(E/\mathbf Q:y^2+y=x^3+x^2-2x\), with \(P_1=(0,0)\), \(P_2=(1,0)\); \(K=\mathbf Q(\sqrt{-11})\), \(S=(1/4,-1/2+\sqrt{-11}/8)\), and \(\sigma(P_i)=P_i\), \(\sigma(S)=-S\). The three points are independent and generate a finite-index \(\mathbf Z\)-sublattice of \(E(K)/E(K)_{\rm tors}\); denote the index by \(I\) (unknown, and not assumed equal to 1).
