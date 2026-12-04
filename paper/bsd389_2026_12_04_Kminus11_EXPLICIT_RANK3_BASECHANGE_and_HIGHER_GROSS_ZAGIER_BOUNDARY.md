@@ -86,6 +86,40 @@ Moreover, since the rank-one twist E^(-11) has finite Sha by Gross–Zagier–Ko
 \]
 This is a genuine **prime-uniform comparison** between the two arithmetic problems, but it does not assert that either side is zero. It shows in particular that merely changing fields cannot remove the large-prime Sha obstruction without an independent new theorem over K.
 
+## 3b. A complete, unconditional no-go for the ordinary Heegner trace
+
+Both 5 and 23 split in K: \(-11\equiv 2^2\pmod5\), \(-11\equiv 9^2\pmod{23}\). They are primes of good reduction for E. Direct finite-field counting gives
+\[
+  \#E(\mathbf F_5)=9,\qquad \#E(\mathbf F_{23})=28.
+\]
+At either prime above 5 or 23, the extension of Q_p is unramified (in fact split), and \(p>2\); the formal group has no nontrivial local torsion in the kernel of reduction, because \(e=1<p-1\). Reduction is injective on the **whole** torsion subgroup of \(E(K)\). The order of that subgroup therefore divides
+\[
+  \gcd(9,28)=1.
+\]
+Thus
+\[
+  \boxed{E(K)_{\rm tors}=0.}
+\]
+The independently executed exact standard-library certificate is
+[verification/bsd389_Kminus11_torsion_gate_2026_12_04.py](../verification/bsd389_Kminus11_torsion_gate_2026_12_04.py).
+It also verifies the reductions \(S\bmod5=(4,1)\) and \(S\bmod23=(6,15)\).
+
+Let \(y_K\in E(K)\) be the **classical, untwisted Heegner trace** associated with the modular parametrization and this Heegner field (not a derived Heegner class, nor a ring-class character twist). Since \(L(E/K,s)\) has exact order 3 at 1, \(L'(E/K,1)=0\). By the original Gross–Zagier formula
+\[
+  L'(E/K,1)=C_{E,K}\,\widehat h(y_K),\qquad C_{E,K}>0.
+\]
+Hence \(y_K\) is torsion and so, by the newly proved torsion theorem, it is **exactly the identity point**:
+\[
+  \boxed{y_K=O_E.}
+\]
+This eliminates a tempting but invalid direct use of ordinary Gross–Zagier/Kolyvagin for the rank-three leading term: it has *no nontorsion initial Heegner trace*. It does not rule out higher derived Heegner classes or nontrivial character twists.
+
+**Published shadow-line hypothesis audit.** In Balakrishnan–Çiperiani–Lang–Mirza–Newton, *Shadow lines in the arithmetic of elliptic curves*, Algorithm 4.3 lists **finiteness of the p-primary part of Sha(E/Q)** explicitly as an input hypothesis (printed page 12). The paper's example 5.1 for E=389a1 and K=Q(sqrt(-11)) supplies the same S, but its p-adic shadow-line calculation cannot be invoked to establish this finiteness: such an inference would be circular.
+
+Sources:
+- https://math.bu.edu/people/jbala/ShadowLines.pdf (Algorithm 4.3 and Example 5.1; printed pp. 12–13).
+- Original Gross–Zagier formula, as summarized by the University of Michigan reading seminar: https://websites.umich.edu/asnowden/notes/gz/L01.pdf.
+
 ## 4. Honest strategic verdict and precise new theorem needed
 
 A number-field rank-three higher Gross–Zagier comparison that computes \(L^{(3)}(E/K,1)/3!\) as the exact regulator/determinant of the **actual rank-three** arithmetic Selmer complex (with correctly normalized finite torsion factors), together with the known rank-one twist input, would provide a route toward the rank-two archimedean comparison over \(\mathbb Q\).
