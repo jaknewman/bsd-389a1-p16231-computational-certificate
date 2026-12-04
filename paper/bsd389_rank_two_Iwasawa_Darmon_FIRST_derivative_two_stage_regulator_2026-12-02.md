@@ -1,5 +1,14 @@
 # BSD 389a1: the correct rank-two derivative is FIRST order; exact two-stage regulator formula
 
+
+> **2026-12-04 exact primitive GEOMETRIC strict-class clarification.** We have now constructed, without Sha input, a **fixed primitive rank-two MW determinant** \(\Theta_E=P_1\wedge P_2\), with exact positive REAL Néron–Tate squared norm \(\operatorname{Reg}(E)\). For every good \(p\ge5\) with \(E(\mathbf Q_p)[p]=0\), its p-adic shadow yields an ACTUAL primitive **integral strict Selmer Kummer class**
+> \[
+> Z_p=\frac{\ell_{p,2}}{p^{k_p}}P_1-\frac{\ell_{p,1}}{p^{k_p}}P_2,\quad
+> k_p=\min(v_p(\ell_{p,1}),v_p(\ell_{p,2})).
+> \]
+> By Kummer exactness \(E(\mathbf Q)\otimes\mathbf Z_p\) is saturated in \(\mathrm{Sel}(\mathbf Q,T_pE)\). Crucially, Zp is NOT the missing BKS **derived Euler zeta class**: it exists even if \(\Sha[p^\infty]\) has positive divisible corank. Castella (arXiv:2312.01481, Theorem 5.2.3 and Remark 5.2.5) gives, under exact ordinary auxiliary hypotheses, a true comparison \(\kappa_p^{DR}(E,g)=c_p^{DR}Z_p\); \(c_p^{DR}\ne0\) **iff** the \(\mathbf Q_p\)-Selmer has dimension two, i.e. iff \(\Sha[p^\infty]\) is finite. Thus nonzero geometric Zp alone does not force the *special Euler-system coefficient* nonzero. Full self-contained proof and the sharply localized coefficient obstruction: [4 December 2026 primitive MW determinant / strict Selmer / generalized Kato scalar](bsd389_2026_12_04_PRIMITIVE_GLOBAL_MW_DETERMINANT_STRICT_SELmer_LINE_and_GENERALIZED_KATO_SCALAR.md).
+>
+
 **2026-12-02. Source-checked methodological correction and exact algebraic lemma.**
 **Status:** legitimate identification of an already-existing *cyclotomic first-order* Kato/Darmon derivative; an exact two-stage Taylor identity; no global Sha finiteness or complex BSD conclusion.
 
