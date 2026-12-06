@@ -254,3 +254,29 @@ Thus the arithmetic comparison is now the single explicit identity
 \tag{9.1}
 \]
 The right-hand side is already fixed by the K3 iterated-boundary height construction and the integral Mordell–Weil basis. What remains is to prove that the full relative regulator of the \(\Xi_R\)-family, after the \(f\otimes f\) projection and the complete Heegner-pair summation, is exactly the left-hand side of (9.1).
+
+
+## 10. Explicit Goncharov current to be integrated over the Heegner-pair correspondence
+
+For a triple of rational functions \(f_1,f_2,f_3\) on a complex surface, the real weight-three regulator current is represented (with the standard Goncharov normalization) by
+\[
+r_2(f_1,f_2,f_3)
+=
+\operatorname{Alt}_3\left[
+\frac16\log|f_1|\,d\log|f_2|\wedge d\log|f_3|
+-\frac12\log|f_1|\,d\arg(f_2)\wedge d\arg(f_3)
+\right],
+\tag{10.1}
+\]
+where \(\operatorname{Alt}_3\) denotes antisymmetrization in the three entries. This is the real regulator for a Milnor \(K_3\) symbol; see Goncharov's regulator formula as recalled in the higher-cycle regulator literature.
+
+For the explicit family (6.1), the current to be computed is therefore
+\[
+r_2\big(V(z),\,w_R(\phi(z)),\,V(w)\big).
+\tag{10.2}
+\]
+The remaining archimedean task is no longer an unspecified appeal to a trilogarithm: pull (10.2) back to the Heegner-pair correspondence, include its boundary currents at the cusps, and evaluate its period. The target is exactly
+\[
+-\int_0^{1/u}\operatorname{Li}_2(-t)\,d\log(1+t)=g_2(u).
+\]
+The dependence \(u=\sinh^2(d(z,w)/2)\) must emerge from the period calculation; it is not inserted by definition. Until that calculation is carried out, the equality of the K3 regulator with Monroe's archimedean pair term remains open.
