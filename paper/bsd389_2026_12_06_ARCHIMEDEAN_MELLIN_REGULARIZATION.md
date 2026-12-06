@@ -206,7 +206,7 @@ S_{m,X}(s)=\frac1{(2\pi i)^2}
 \widehat W_\infty(z,s)c_m^{-z}\Gamma(w)X^w
 \mathcal D(z+w,s)\,dw\,dz.
 \]
-Shift the w-contour to \(\Re w=-\delta\), with \(0<\delta<1\). The crossed poles are w=0 and w=1\pm s-z. The residue at w=0 is exactly (5.1). The other two residues are explicit:
+Shift the w-contour to \(\Re w=-\delta\), with \(0<\delta<a\); this keeps \(\Re(z+w)>0\) and avoids the artificial denominator poles at \(11^{-(z+w)}=1\). The crossed poles are w=0 and w=1\pm s-z. The residue at w=0 is exactly (5.1). The other two residues are explicit:
 \[
 r_+(s)=\operatorname{Res}_{z=1+s}\mathcal D(z,s)
 =\frac{10}{11}
