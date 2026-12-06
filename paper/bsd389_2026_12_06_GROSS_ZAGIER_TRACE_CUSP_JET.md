@@ -222,7 +222,52 @@ Its third derivative is
 \]
 Equations (4), (7), and (13)–(14) give both cusp constants of the level-\(11\) factor in exact form. The trace formula (2.4) transports these through the \(U_{11}\) operator to the two cusp classes at level \(389\).
 
-## 6. What this closes
+## 6. The second cusp after the \(N=389\) trace
+
+The second cusp constant of the traced level-\(389\) family follows from the preceding Fricke calculation and the coprime-level commutation of \(W_{389}\) with \(U_{11}\).
+
+Let \(F_u=\mathcal E_u\Theta_K\), a weight-two family of level \(11\), and \(G_u(z)=F_u(389z)\). For the normalized Fricke operator,
+\[
+G_u|_2W_{389}=389^{-1}(F_u|_2S).
+\]
+Since
+\[
+W_{11}=\begin{pmatrix}1/\sqrt{11}&0\\0&\sqrt{11}\end{pmatrix}S,
+\]
+the weight-two slash relation is
+\[
+F_u|_2S(z)=11(F_u|_2W_{11})(11z).
+\]
+The pre-trace cusp-zero constant (13) therefore gives
+\[
+\operatorname{CT}_\infty(G_u|W_{389})(y)
+=-\frac{11}{2\cdot389}L(1+2u,\chi)(11y)^u.
+\]
+Applying \(U_{11}\) replaces \(y\) by \(y/11\) in the constant term. Because \((11,389)=1\), the trace operator \(U_{11}\) commutes with the \(W_{389}\) action between levels \(4279\) and \(389\). Hence
+\[
+\boxed{
+C_0^{GZ}(u;y)
+=\operatorname{CT}_0\widetilde\Phi_u(y)
+=-\frac{11}{2\cdot389}L(1+2u,\chi)y^u.
+}
+\tag{15}
+\]
+Its exact third derivative is
+\[
+\boxed{
+\left.\partial_u^3C_0^{GZ}(u;y)\right|_{u=0}
+=-\frac{11}{2\cdot389}
+\left[
+8L^{(3)}(1,\chi)+12L^{(2)}(1,\chi)t
++6L^{(1)}(1,\chi)t^2+L(1,\chi)t^3
+\right],
+\quad t=\log y.
+}
+\tag{16}
+\]
+Thus both cusp constants of the **traced** Gross–Zagier family at level \(389\) are now explicit: (4)/(7) at infinity and (15)/(16) at zero. The four cusps at level \(4279\) need not be normalized independently for the \(f_{389a1}\)-isotypic pairing; the trace packages them into these two constants.
+
+## 7. What this closes
 
 - The canonical Gross–Zagier Eisenstein family at \(D=-11,N=389,k=1\) is explicit.
 - The trace reduces the four level-\(4279\) cusp classes to the two cusp classes at level \(389\) for the newform pairing.
