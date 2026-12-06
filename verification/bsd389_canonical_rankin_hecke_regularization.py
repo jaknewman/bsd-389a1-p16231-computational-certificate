@@ -63,6 +63,17 @@ scaled_C1 = sp.expand(scale * C1.subs(A0, pi/sqrt11))
 log_y_coefficient = sp.diff(scaled_C1, Y)
 assert sp.simplify(log_y_coefficient - 1/(2*N)) == 0
 
+# Check the constant/log ratio B/A from GZ Proposition 6.8.
+N1 = sp.symbols("N1", positive=True)
+logN2 = d - sp.log(N1)
+gamma = sp.symbols("gamma")
+LpL = sp.symbols("Lprime_over_L")
+r_sub = 2*(sp.log(pi/11) + gamma)
+lambda1_sub = 2*LpL
+B_over_A = sp.log(N1) - logN2 + lambda1_sub - r_sub/2
+B_over_A_GZ = sp.log(11*N1**2/(N*pi)) - gamma + 2*LpL
+assert sp.simplify(B_over_A - B_over_A_GZ) == 0
+
 # The two-cusp old-Eisenstein matrix and its inverse are exact.
 Cmat = sp.Matrix([[1, N**-2], [1, 1]])
 assert sp.simplify(Cmat.det() - (1-N**-2)) == 0
