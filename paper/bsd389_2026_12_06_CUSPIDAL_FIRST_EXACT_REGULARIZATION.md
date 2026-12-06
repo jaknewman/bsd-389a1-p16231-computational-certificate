@@ -258,6 +258,14 @@ The next calculation is therefore not another numerical cutoff run or another gl
 
 The arithmetic BSD comparison remains separate; no global BSD or global finiteness of \(\Sha\) is claimed by this note.
 
+## 7. The geometric endpoint is a higher Gross–Zagier identity, not a new period
+
+Monroe v15, §9.3, explicitly rules out the two tempting shortcuts considered there: products of derived Heegner divisors have trivial Albanese image, and the standard higher-Chow regulator route naturally concerns a non-central value rather than the central leading term. The paper's conclusion is that no new archimedean metric enters: the real metric remains the Néron–Tate pairing on \(E(\mathbb Q)\). Its open geometric problem is to interpret the third derivative of the kernel in a way analogous to the higher Gross–Zagier formulas over function fields.
+
+Accordingly, even after the coefficientwise analytic theorem \((H_m)\) is proved, the final arithmetic comparison is not automatic. One must still prove that the geometrically regularized third-order kernel has the determinant-line realization dictated by the Néron–Tate regulator (with the already-fixed period, isogeny, torsion, and Tamagawa normalizations). This is the higher Gross–Zagier/determinant comparison; it is not supplied by the existence of the cusp-first integral or by the numerical projection.
+
+The source itself identifies the determinant conjecture with the BSD leading-term formula in its rank-two setting. Therefore no global BSD or global finiteness of \(\Sha\) follows from the analytic regularization alone.
+
 ## References
 
 - S. Monroe, *Explicit Kolyvagin classes and the anticyclotomic Selmer module of the rank-two curve 389a1 at p=5*, version 15, 3 December 2026, §§11.2, 16.1–16.4, 17–19.
