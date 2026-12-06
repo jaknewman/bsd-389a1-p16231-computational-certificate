@@ -118,11 +118,22 @@ def main():
     mixed_obstruction = expand(mixed_hecke(1, 1, 0, 4))
     assert expand(mixed_obstruction + 22 * log2) == 0
 
+    # Exact local boundary formula for B_{1,0}(m)=sum_{d|m} d log(d).
+    for n in range(1, 101):
+        u = n
+        valuation = 0
+        while u % 2 == 0:
+            u //= 2
+            valuation += 1
+        rhs = Integer(2) ** (valuation + 1) * log2 * sigma1(u)
+        assert expand(mixed_hecke(n, 1, 0, 1) - rhs) == 0, n
+
     print("E_F2_POINTS", point_count)
     print("A2_389A1", a2)
     print("T2_SIGMA1_EIGENVALUE", 3)
     print("EISENSTEIN_JETS_KILLED", "orders=0..3", "m=1..50")
     print("MIXED_JET_COUNTEREXAMPLE", "(T2-3)^4 B_1,0(1) = -22 log(2)")
+    print("MIXED_2_ADIC_BOUNDARY_FORMULA", "m=2^r*u, u odd: (T2-3)B_1,0=2^(r+1)log(2)*sigma1(u)")
     print("HECKE_JET_SEPARATOR_FINITE_CHECK_PASS_WITH_MIXED_OBSTRUCTION")
 
 
