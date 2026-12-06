@@ -71,22 +71,23 @@ z_{25}=\alpha^{-2}y_{25}-\alpha^{-3}y_5.
 \tag{B1}
 \]
 
-The trace of the lower-conductor term is
-
+The lower-conductor term satisfies
 \[
 \operatorname{Tr}_{H_{25}/K_1}(y_5)
 =\operatorname{Tr}_{H_5/K}(y_5)
-=(a_5-\sigma_{\mathfrak p}-\sigma_{\bar{\mathfrak p}})y_K=0,
+=(a_5-\sigma_{\mathfrak p}-\sigma_{\bar{\mathfrak p}})y_K
+=-5y_K\in E(K),
 \]
-
-because p=5 splits, the two Frobenius elements at conductor 1 act trivially, a_5−2=−5, and the classical Heegner point y_K is zero. Thus, with Q_0=Tr_{H_25/K_1}(y_25),
-
+because p=5 splits, the two Frobenius elements at conductor 1 act trivially, and a_5−2=−5. It is important that this trace is K-rational; it need not be asserted to be the zero point. Since \(\gamma\) fixes E(K), T^3 annihilates it. Thus, with Q_0=Tr_{H_{25}/K_1}(y_25),
 \[
-\boxed{\operatorname{Tr}_{H_{25}/K_1}(z_{25})=\alpha^{-2}Q_0.}
+\boxed{
+T^3\operatorname{Tr}_{H_{25}/K_1}(z_{25})
+=\alpha^{-2}T^3Q_0.
+}
 \tag{B2}
 \]
 
-The same y_K=0 makes the augmentation specialization of the regularized norm-compatible system z_∞ zero. This follows either from the conductor-one regularization formula or from the derived specialization of the Heegner system. The unit α satisfies α^{-2}≡4 (mod 5), so it cannot change nonvanishing.
+The Gross–Zagier height formula and ord_{s=1}L(E/K,s)=3 show that y_K is torsion. Since E(K)[5]=0, its 5-adic Kummer class is zero; hence the augmentation specialization of z_∞ is zero. This follows either from the conductor-one regularization formula or from the derived specialization of the Heegner system. The unit α satisfies α^{-2}≡4 (mod 5), so it cannot change nonvanishing.
 
 The finite-layer map used below is the natural map
 
@@ -145,7 +146,7 @@ Write z_∞ for the Castella–Sano regularized norm-compatible Heegner class (f
 z_K=(1-\sigma_{\mathfrak p}\alpha^{-1}-\sigma_{\bar{\mathfrak p}}\alpha^{-1}+\alpha^{-2})y_K
 =(1-\alpha^{-1})^2y_K=0,
 \]
-because H_1=K and y_K=0. Thus the image of z_∞ in H^1(C_0) is zero. Exactness of (C1) gives z_∞=TD for some D∈M.
+because H_1=K. Since y_K is torsion of order prime to 5, its image in the 5-adic Kummer module is zero. Thus the image of z_∞ in H^1(C_0) is zero. Exactness of (C1) gives z_∞=TD for some D∈M.
 
 For uniqueness, use only residual surjectivity: E(K)[5]=0, hence H^0(G_{K,S},E[5])=0 and therefore H^0(G_{K,S},T_5(E))=0. The coefficient exact sequence above then shows that multiplication by T is injective on H^1(G_{K,S},𝒯), and hence on its Selmer subgroup M. Thus D is unique. No rank-one or freeness assertion is needed for this division argument.
 
