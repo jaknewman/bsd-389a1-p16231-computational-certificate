@@ -224,48 +224,54 @@ Equations (4), (7), and (13)–(14) give both cusp constants of the level-\(11\)
 
 ## 6. The second cusp after the \(N=389\) trace
 
-The second cusp constant of the traced level-\(389\) family follows from the preceding Fricke calculation and the coprime-level commutation of \(W_{389}\) with \(U_{11}\).
+The second cusp of the **traced level-\(389\) family** is not obtained by simply applying the full Fricke matrix to \(F_u(389z)\). The correct operator is the Atkin–Lehner involution for the exact divisor \(N=389\) at level \(M=N\delta=4279\), followed by the trace.
 
-Let \(F_u=\mathcal E_u\Theta_K\), a weight-two family of level \(11\), and \(G_u(z)=F_u(389z)\). For the normalized Fricke operator,
+Let \(F_u(z)=\mathcal E_u(z)\Theta_K(z)\), \(\delta=11\), and \(G_u(z)=F_u(Nz)\). Choose an exact-divisor Atkin–Lehner matrix
 \[
-G_u|_2W_{389}=389^{-1}(F_u|_2S).
+W_N^{(M)}=
+\begin{pmatrix}Na&b\\Mc&Nd\end{pmatrix},
+\qquad Nad-\delta bc=1.
 \]
-Since
+For \(G_u(z)=F_u(Nz)\), the induced matrix on the argument of \(F_u\) is
 \[
-W_{11}=\begin{pmatrix}1/\sqrt{11}&0\\0&\sqrt{11}\end{pmatrix}S,
+\begin{pmatrix}Na&b\\\delta c&d\end{pmatrix}\in\Gamma_0(\delta).
 \]
-the weight-two slash relation is
+Using the weight-two slash action and the modularity of \(F_u\) on \(\Gamma_0(\delta)\), one obtains the exact identity
 \[
-F_u|_2S(z)=11(F_u|_2W_{11})(11z).
+\boxed{G_u|_2W_N^{(M)}=N^{-1}F_u.}
+\tag{15}
 \]
-The pre-trace cusp-zero constant (13) therefore gives
+The trace intertwines this Atkin–Lehner action with the full Fricke action \(W_N^{(N)}\) at level \(N\). Since the trace is \(U_\delta\) in (2), and
 \[
-\operatorname{CT}_\infty(G_u|W_{389})(y)
-=-\frac{11}{2\cdot389}L(1+2u,\chi)(11y)^u.
+U_\delta f(z)=\frac1\delta\sum_{j\bmod\delta}f\!\left(\frac{z+j}{\delta}\right),
 \]
-Applying \(U_{11}\) replaces \(y\) by \(y/11\) in the constant term. Because \((11,389)=1\), the trace operator \(U_{11}\) commutes with the \(W_{389}\) action between levels \(4279\) and \(389\). Hence
+we get
+\[
+\widetilde\Phi_u|_2W_N^{(N)}
+=N^{-1}U_\delta F_u.
+\]
+The constant term of \(U_\delta F_u\) at infinity is the constant term of \(F_u\) evaluated at \(y/\delta\). Hence
 \[
 \boxed{
 C_0^{GZ}(u;y)
 =\operatorname{CT}_0\widetilde\Phi_u(y)
-=-\frac{11}{2\cdot389}L(1+2u,\chi)y^u.
-}
-\tag{15}
-\]
-Its exact third derivative is
-\[
-\boxed{
-\left.\partial_u^3C_0^{GZ}(u;y)\right|_{u=0}
-=-\frac{11}{2\cdot389}
-\left[
-8L^{(3)}(1,\chi)+12L^{(2)}(1,\chi)t
-+6L^{(1)}(1,\chi)t^2+L(1,\chi)t^3
-\right],
-\quad t=\log y.
+=\frac{1}{2N}e_u\!\left(0,\frac y\delta\right).
 }
 \tag{16}
 \]
-Thus both cusp constants of the **traced** Gross–Zagier family at level \(389\) are now explicit: (4)/(7) at infinity and (15)/(16) at zero. The four cusps at level \(4279\) need not be normalized independently for the \(f_{389a1}\)-isotypic pairing; the trace packages them into these two constants.
+Using (3) and then the Dirichlet \(L\)-functional equation,
+\[
+\boxed{
+C_0^{GZ}(u;y)
+=\frac{1}{2\cdot389}\left[
+L(1+2u,\chi)y^u
+-\left(\frac{\pi}{11}\right)^{2u}
+\Gamma(1+u)\Gamma(1-u)L(1-2u,\chi)y^{-u}
+\right].
+}
+\tag{17}
+\]
+Thus both cusp constants of the traced family at level \(389\) are exact: (4)/(7) at infinity and (17) at zero. The third derivative at zero is \(1/389\) times the polynomial in (7), with \(t=\log y\) in place of \(t=\log(389y)\).
 
 ## 7. What this closes
 
