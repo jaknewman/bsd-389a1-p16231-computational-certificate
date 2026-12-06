@@ -126,21 +126,21 @@ The augmentation sequence of Galois representations is
 \longrightarrow T_5(E)\longrightarrow0.
 \]
 
-Equivalently, the Selmer-complex specialization triangle gives
+Put \(C_0:=C_\infty\otimes_\Lambda^{\mathbf L}\Lambda/(T)\), identified by finite-level control with the Greenberg Selmer complex over K. The derived specialization triangle is
 
 \[
 C_\infty\xrightarrow{T}C_\infty\longrightarrow C_0
-\longrightarrow C_\infty[1],
+\longrightarrow C_\infty[1].
 \]
 
-and hence the exact injection
+Since \(M=H^1(C_\infty)\), its long exact cohomology sequence gives the exact injection
 
 \[
 M/TM\hookrightarrow H^1(C_0).
 \tag{C1}
 \]
 
-The augmentation of y_∞ is the Kummer class of y_K=0. By (C1), y_∞ is zero in M/TM, so y_∞=TD for some D∈M. Under the ordinary Heegner hypotheses used here, M is torsion-free of Λ-rank one (Kataoka–Sano/Howard, in the form used by Castella–Sano); only T-torsion-freeness is needed for uniqueness. Thus D is the unique first divided class.
+The augmentation of y_∞ is the Kummer class of y_K=0. By (C1), y_∞ is zero in M/TM, so y_∞=TD for some D∈M. Under the ordinary Heegner hypotheses used here, the cited Howard/Kataoka–Sano argument gives the rank-one Selmer module, and Castella–Sano use its torsion-free rank-one property; only T-torsion-freeness is needed for uniqueness. Thus D is unique. Even if one does not invoke uniqueness, the contradiction in §4 applies to every D satisfying y_∞=TD.
 
 **Terminology correction.** The relevant theorem gives a torsion-free rank-one module; it should not be paraphrased as “free rank one” without an additional projectivity/reflexivity argument. The proof below does not need freeness. Also, do not identify this compact Greenberg Selmer module with a separately defined Pontryagin-dual Iwasawa module without an explicit duality comparison.
 
