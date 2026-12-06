@@ -164,4 +164,4 @@ This is exactly the analytic identity asserted in Conjecture 17.4(a), with the r
 - The arithmetic identity Conjecture 17.4(b), which is equivalent to BSD for \(E/K\) once (a) is known.
 - Global finiteness of the full Tate–Shafarevich group.
 
-The exact archimedean realization needed for the \(f_{389a1}\)-isotypic third-order identity is therefore closed by a canonical regularization. The remaining BSD obstruction is arithmetic, not an archimedean cutoff or period-normalization ambiguity.
+The exact archimedean realization needed for the \(f_{389a1}\)-isotypic third-order identity is closed under the canonical cuspidal-first regularization. If one insists on identifying this value with the particular coefficientwise \(e^{-n/X_0}\) sequence used in the numerical tables, that narrower cutoff-equivalence question remains separate. Beyond this analytic normalization, the BSD obstruction is arithmetic.
