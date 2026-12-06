@@ -50,57 +50,42 @@ Define the **cuspidal-first regularization** by
 \]
 This order of operations is deliberate: first pair with the cusp form, then differentiate. It does not assign an artificial value to each divergent coefficient separately.
 
-## 3. Why the Abel cutoff has an exact limit after cuspidal projection
+## 3. A modular-invariant cusp-truncation regularization
 
-Let \(E_{\chi,X}(z,s-1)\) be obtained by multiplying the arithmetic coefficient of each nonconstant \(n\)-th Fourier/Whittaker mode of \(E_\chi(z,s-1)\) by \(e^{-n/X}\), leaving the constant term unchanged. (The mode retains its original Whittaker dependence on the height variable.) Put
+The canonical regularization can be approximated without imposing a non-modular cutoff on individual Fourier coefficients. For \(R>1\), choose a smooth \(\Gamma_0(M)\)-invariant function \(\eta_R\) on the modular curve which is \(1\) on the compact core and on the portions of every cusp with height at most \(R\), and which is \(0\) sufficiently far out in each cusp, say beyond height \(2R\). Put
 \[
-F_{s,X}(z)=\Theta_K(z)E_{\chi,X}(z,s-1),\qquad
-\mathscr K_{s,X}=\operatorname{Hol}_2(F_{s,X}).
+F_{s,R}(z)=\eta_R(z)F_s(z),\qquad
+\mathscr K_{s,R}=\operatorname{Hol}_2(F_{s,R}).
 \]
+This is an automorphic, compactly supported input for holomorphic projection.
 
-Fix a compact parameter neighbourhood \(U\) of \(s=1\). Eisenstein Fourier coefficients, and each of their first three \(s\)-derivatives, have polynomial growth uniformly on \(U\): for suitable \(A,C_U\),
+For every cusp form \(f\), adjointness gives
 \[
-|\partial_s^j\sigma(n,s-1)|
-\le C_U n^A(1+\log n)^j,\qquad
-s\in U,\quad 0\le j\le3.
+\langle\mathscr K_{s,R},f\rangle_{\rm Pet}
+=\langle F_{s,R},f\rangle_{\rm RS}.
 \]
-On a standard fundamental domain, after using finitely many cusp charts, the nonconstant Fourier/Whittaker modes have exponential decay in the height variable. Uniformly for \(s\in U\), their coefficient bounds have the form \(C_U n^A(1+\log n)^j e^{-2\pi n y_0}\) on a cusp chart with \(y\ge y_0>0\). For example,
+The Eisenstein family and its first three parameter derivatives have at most polynomial growth in each cusp, whereas \(f\) decays exponentially at every cusp. Thus, uniformly for \(s\) in a compact neighbourhood \(U\) of \(1\), and for \(0\le j\le3\),
 \[
-\begin{aligned}
-&\sup_{s\in U}
-\left|\partial_s^j(E_{\chi,X}-E_\chi)(z,s-1)\right|\\
-&\qquad\le
-C_U\sum_{n\ge1}
-n^A(1+\log n)^j(1-e^{-n/X})e^{-2\pi n y_0}
+\left|
+\partial_s^j\langle(F_s-F_{s,R}),f\rangle_{\rm RS}
+\right|
+\le C_{U,j}R^{B_{U,j}}e^{-2\pi R}
 \longrightarrow0.
-\end{aligned}
 \tag{3.1}
 \]
-The majorant is summable, so dominated convergence applies. Since \(f\) is cuspidal, the same estimate is integrable against \(f\) on the quotient. Hence, uniformly for \(s\in U\) and for \(0\le j\le3\),
-\[
-\partial_s^j\langle F_{s,X},f\rangle_{\rm RS}
-\longrightarrow
-\partial_s^j\langle F_s,f\rangle_{\rm RS}.
-\tag{3.2}
-\]
-Applying (2.1) at finite \(X\) gives
+It follows that
 \[
 \boxed{\;
-\lim_{X\to\infty}
-\left.\partial_s^3
-\langle\mathscr K_{s,X},f\rangle_{\rm Pet}
-\right|_{s=1}
+\lim_{R\to\infty}
+\left.\partial_s^3\langle\mathscr K_{s,R},f\rangle_{\rm Pet}\right|_{s=1}
 =
-\left.\partial_s^3
-\langle F_s,f\rangle_{\rm RS}
-\right|_{s=1}.
+\left.\partial_s^3\langle F_s,f\rangle_{\rm RS}\right|_{s=1}.
 \;}
-\tag{3.3}
+\tag{3.2}
 \]
+The same holds for derivatives of order zero, one, and two. This is an exact, modular-invariant regularization of the cuspidal component. It is independent of the particular smooth cutoff profile \(\eta_R\), because the difference of two such profiles is supported in the cusp tails and obeys the same exponential estimate.
 
-This proves the existence and cutoff-independence of the Abel regularization **in the \(f\)-isotypic component**. In particular, the two numerical choices \(X_0=X/10\) and \(X_0=X/20\) are approximations to the same exact limit, not competing definitions.
-
-The fitted cusp-constant shapes of the finite-cutoff computation are unnecessary for this cuspidal component. The full constant terms are retained in \(F_s\); the divergent coefficientwise pieces are never separated from the cusp pairing. Any Eisenstein correction orthogonal to \(S_2\) is automatically invisible to (2.2).
+This argument deliberately regularizes **after pairing with the cusp form**. It does not claim that the specific coefficientwise \(e^{-n/X_0}\) cutoff used for the numerical tables in Monroe v15 is term-by-term identical to \(\eta_R\); that comparison is not needed to define the canonical cuspidal value. The coefficientwise cutoff remains a numerical approximation, while (3.2) supplies the exact analytic definition.
 
 ## 4. The complete pair decomposition is retained
 
@@ -162,17 +147,18 @@ No derivative of \(C_f(s)\) contributes to the third derivative, because the fir
 \tag{5.3}
 \]
 
-This is exactly the analytic identity asserted in Conjecture 17.4(a), with the regularization interpreted in the canonical cuspidal-first sense (2.2). The proof uses the standard adjointness of holomorphic projection, the standard Rankin–Selberg unfolding, the exact first-order Gross–Zagier normalization, and the proved pair-counting identities. The numerical ratio \(0.999\pm0.007\) is now a finite-cutoff check of (5.3), not its foundation.
+This is exactly the analytic identity asserted in Conjecture 17.4(a), with the regularization interpreted in the canonical cuspidal-first sense (2.2). The proof uses the standard adjointness of holomorphic projection, the standard Rankin–Selberg unfolding, the exact first-order Gross–Zagier normalization, and the proved pair-counting identities. The reported numerical ratio \(0.999\pm0.007\) is consistent with (5.3), but remains a finite-cutoff computation rather than the proof of (5.3).
 
 ## 6. Scope and status
 
 **Closed in the cuspidal \(f_{389a1}\)-component:**
-1. The Abel smoothing has a unique limit after Petersson pairing with \(f\), uniformly through the third derivative.
+1. A modular-invariant cusp-truncation has a unique limit after Petersson pairing with \(f\), uniformly through the third derivative.
 2. The full theta coefficient \(r(11m+389n)\) is retained; the local Mellin factor is not mistaken for the full pair coefficient.
 3. The canonical third-order pair sum is the third derivative of the Rankin–Selberg family.
 4. The exact normalization is the Gross–Zagier normalization, giving (5.3).
 
 **Not claimed:**
+- Equality of the specific coefficientwise \(e^{-n/X_0}\) cutoff sequence with the modular cusp-truncation limit (3.2).
 - A coefficient-by-coefficient finite part for every \(m\), independent of the cusp projection.
 - A moduli interpretation of the three-prime Eichler-order pairs beyond the counting theorem already proved.
 - The arithmetic identity Conjecture 17.4(b), which is equivalent to BSD for \(E/K\) once (a) is known.
