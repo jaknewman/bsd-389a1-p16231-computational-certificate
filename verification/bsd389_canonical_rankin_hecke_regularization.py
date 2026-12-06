@@ -65,7 +65,7 @@ assert sp.simplify(log_y_coefficient - 1/(2*N)) == 0
 
 # Check the constant/log ratio B/A from GZ Proposition 6.8.
 N1 = sp.symbols("N1", positive=True)
-logN2 = d - sp.log(N1)
+logN2 = sp.log(N) - sp.log(N1)
 gamma = sp.symbols("gamma")
 LpL = sp.symbols("Lprime_over_L")
 r_sub = 2*(sp.log(pi/11) + gamma)
