@@ -6,7 +6,9 @@ This script verifies:
   * T_2 sigma_1 = 3 sigma_1;
   * (T_2-3)^4 annihilates the first four jets (orders 0..3) of
       A_m(u) = sum_{d|m} d^(1-u) (m/d)^u
-    on a finite range of m.
+    on a finite range of m;
+  * the same operator does not annihilate the full mixed divisor-log
+    family: (T_2-3)^4 B_{1,0}(1) = -22 log(2).
 
 The all-m jet identity follows algebraically from the Hecke eigenfamily
 relation T_2 A(u)=(2^u+2^(1-u))A(u); the finite checks are reproducibility
@@ -113,7 +115,7 @@ def main():
 
     # The full mixed divisor-log family is not killed by the same operator.
     log2 = log_form(2)
-    mixed_obstruction = sp_expand = expand(mixed_hecke(1, 1, 0, 4))
+    mixed_obstruction = expand(mixed_hecke(1, 1, 0, 4))
     assert expand(mixed_obstruction + 22 * log2) == 0
 
     print("E_F2_POINTS", point_count)
