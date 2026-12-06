@@ -171,3 +171,32 @@ The local trilogarithmic Green function \(g_2\) is no longer an open special-fun
 paper/bsd389_2026_12_06_EXACT_TRILOGARITHMIC_GREEN_PROOF.md.
 
 The remaining archimedean obstruction is therefore strictly global: construct the arithmetic/derived pairing independently of \(L\)-functions and prove that the complete sum of the now-explicit local terms (including the finite and three-prime terms) equals the Néron–Tate determinant. The paper's own §11.3 explains why products of derived divisors and the ordinary higher-Chow regulator do not supply this central comparison. This global comparison is the rank-two higher Gross–Zagier statement, equivalent here to the BSD leading-term identity after the rank-one twist is removed.
+
+
+## 2026-12-06 addendum — explicit rank-three lattice and local intersection input
+
+For each definite quaternionic pair \(\gamma=\alpha+\beta j\), the three elements
+\[
+\gamma,\quad \gamma\sqrt{-11},\quad \sqrt{-11}\gamma
+\]
+form a nondegenerate rank-three quadratic lattice (away from the degenerate endpoints) with Gram matrix
+\[
+T_\gamma=
+\begin{pmatrix}
+m&0&0\\
+0&11m&11A\\
+0&11A&11m
+\end{pmatrix},
+\quad
+m=N(\alpha)+389dN(\beta),\quad A=N(\alpha)-389dN(\beta).
+\]
+This gives a concrete candidate index for a genus-three arithmetic special-cycle series.
+
+He–Zhu, arXiv:2612.03101, Theorem 1.2.1(ii), prove the local rank-three Kudla–Rapoport identity on a product of Drinfeld spaces:
+\[
+\operatorname{Int}_Z(L)=\partial\operatorname{Den}_{2,2}^{-,-}(L).
+\]
+The remaining comparison is to realize \(T_\gamma\) as the integral special-homomorphism lattice in a global product-of-Shimura-curves model, identify its local density derivatives with Monroe's factors, supply the archimedean Green current \(g_2\), and prove that the \(f\otimes f\) arithmetic degree is the Néron–Tate determinant. See
+paper/bsd389_2026_12_06_ARITHMETIC_COMPARISON_RANK3_SPECIAL_CYCLES.md.
+
+This is a sharper construction of the missing arithmetic object, not yet a proof of the global identity.
