@@ -138,3 +138,33 @@ The determinant expansion gives an exact sub-target: write the local Néron heig
 Thus Monroe's \(6\prod\ell_q\) predicts a local rank-one primitivity/unimodularity condition on the three local directions. This condition is not yet proved.
 
 Full formulation: paper/bsd389_2026_12_06_MULTIPLACE_RELATIVE_K3_REGULATOR_TARGET.md.
+
+
+### Explicit K3 transfer-kernel lift
+
+On \(Y=X_0(389)^2\), for each non-torsion \(R\in E(K)\) the moving K2 symbol
+\[
+\kappa_R=\{V,\phi^*w_R\}
+\]
+lifts to the explicit Milnor K3 symbol
+\[
+\Xi_R=\{p_1^*V,p_1^*(\phi^*w_R),p_2^*V\}.
+\]
+The projection formula and \(\operatorname{Norm}_\phi(V)=1\) give the exact identity
+\[
+\operatorname{Cor}_{\phi\times\mathrm{id}}(\Xi_R)=0.
+\]
+At \(x_{n,T}\) above \(nT\), its iterated horizontal/cusp boundary is \(V(x_{n,T})^{194}\), whose normalized Weil height recovers
+\[
+\mathcal B(T)=\frac{194}{40}\widehat h_E(T)=\frac{97}{40}H(T).
+\]
+Polarization recovers the full Néron–Tate bilinear pairing. Thus the K3 family is nonzero for sufficiently large multiples and its boundary regulator already recovers the rank-three height matrix.
+
+The exact trilogarithmic kernel also has the iterated-integral form
+\[
+g_2(u)=-\int_0^{1/u}\operatorname{Li}_2(-t)\,d\log(1+t),
+\]
+which is structurally compatible with the K2–K1 cup product defining \(\Xi_R\).
+
+The remaining comparison is now precise: compute the full relative regulator of \(\Xi_R\), including all vertical boundaries and endpoint corrections, identify its archimedean component with \(g_2\), and prove that its \(f\otimes f\) regulator is \(3!\det H_{\rm NT,K}\). See
+paper/bsd389_2026_12_06_EXPLICIT_TRANSFER_KERNEL_K3_SYMBOL.md.
