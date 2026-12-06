@@ -86,7 +86,7 @@ because p=5 splits, the two Frobenius elements at conductor 1 act trivially, a_5
 \tag{B2}
 \]
 
-The same y_K=0 makes the augmentation specialization of the norm-compatible system y_∞ zero. This follows either from the conductor-one regularization formula or from the derived specialization of the Heegner system. The unit α satisfies α^{-2}≡4 (mod 5), so it cannot change nonvanishing.
+The same y_K=0 makes the augmentation specialization of the regularized norm-compatible system z_∞ zero. This follows either from the conductor-one regularization formula or from the derived specialization of the Heegner system. The unit α satisfies α^{-2}≡4 (mod 5), so it cannot change nonvanishing.
 
 The finite-layer map used below is the natural map
 
@@ -186,7 +186,7 @@ Consequently, after applying the Λ-equivariant map Φ_1 and reducing modulo 5, 
 \boxed{D_{5,\mathbf Q(\sqrt{-11})}\notin(5,T)M.}
 \]
 
-This proves the requested p=5 augmentation primitivity conditional on the published arithmetic inputs (A1) and Proposition 7.5. The proof does not use finiteness of Sha(E/K)[5^∞]. It uses no finiteness of Sha(E/K)[5^∞].
+This proves the requested p=5 augmentation primitivity conditional on the published arithmetic inputs (A1) and Proposition 7.5. The proof does not use finiteness of Sha(E/K)[5^∞].
 
 ## 5. What is and is not independently certified
 
