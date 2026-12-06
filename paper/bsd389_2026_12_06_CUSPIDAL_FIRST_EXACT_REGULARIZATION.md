@@ -52,7 +52,7 @@ This order of operations is deliberate: first pair with the cusp form, then diff
 
 ## 3. Why the Abel cutoff has an exact limit after cuspidal projection
 
-Let \(E_{\chi,X}(z,s-1)\) be obtained by multiplying each nonconstant \(n\)-th Fourier coefficient of \(E_\chi(z,s-1)\) by \(e^{-n/X}\), leaving the constant term unchanged. Put
+Let \(E_{\chi,X}(z,s-1)\) be obtained by multiplying the arithmetic coefficient of each nonconstant \(n\)-th Fourier/Whittaker mode of \(E_\chi(z,s-1)\) by \(e^{-n/X}\), leaving the constant term unchanged. (The mode retains its original Whittaker dependence on the height variable.) Put
 \[
 F_{s,X}(z)=\Theta_K(z)E_{\chi,X}(z,s-1),\qquad
 \mathscr K_{s,X}=\operatorname{Hol}_2(F_{s,X}).
@@ -64,7 +64,7 @@ Fix a compact parameter neighbourhood \(U\) of \(s=1\). Eisenstein Fourier coeff
 \le C_U n^A(1+\log n)^j,\qquad
 s\in U,\quad 0\le j\le3.
 \]
-On a standard fundamental domain, after using finitely many cusp charts, the nonconstant Fourier terms have exponential decay in the height variable. In a cusp chart with \(y\ge y_0>0\), for example,
+On a standard fundamental domain, after using finitely many cusp charts, the nonconstant Fourier/Whittaker modes have exponential decay in the height variable. Uniformly for \(s\in U\), their coefficient bounds have the form \(C_U n^A(1+\log n)^j e^{-2\pi n y_0}\) on a cusp chart with \(y\ge y_0>0\). For example,
 \[
 \begin{aligned}
 &\sup_{s\in U}
