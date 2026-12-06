@@ -220,3 +220,37 @@ This is structurally compatible with (1.2):
 The remaining archimedean calculation is now specific: under the Heegner-pair parameter \(t\), identify the real regulator of \(\kappa_R\) with \(\operatorname{Li}_2(-t)\), identify the second-factor K1 regulator with \(d\log(1+t)\), and verify the endpoint/boundary terms. If these identifications hold, the regulator of the explicit K3 symbol gives exactly \(g_2\), not merely a function with the same differential equation.
 
 This is a concrete regulator computation still to be carried out; (8.1) alone does not establish that the modular-symbol regulator has the required parameterization.
+
+
+## 9. The determinant target in the certified integral basis
+
+For the integral basis \(M=E(K)_{\mathrm{free}}=\mathbf ZP_1\oplus\mathbf ZP_2\oplus\mathbf ZS\), define
+\[
+H_{ij}:=
+\frac{10}{97}
+\left(
+\mathcal B(P_i+P_j)-\mathcal B(P_i)-\mathcal B(P_j)
+\right),
+\qquad (P_1,P_2,P_3)=(P_1,P_2,S).
+\]
+By (7.2), \(H_{ij}=\langle P_i,P_j\rangle_{\mathrm{NT},K}\), so
+\[
+\operatorname{Reg}^{\mathrm{abs}}_K(E)=\det(H_{ij}),
+\qquad
+\operatorname{Reg}^{\mathrm{BSD}}_K(E)=8\det(H_{ij}).
+\]
+Thus the arithmetic comparison is now the single explicit identity
+\[
+\boxed{
+\widehat h^{(3)}(c_f)
+\stackrel{?}{=}
+3!\det\!\left[
+\frac{10}{97}
+\big(
+\mathcal B(P_i+P_j)-\mathcal B(P_i)-\mathcal B(P_j)
+\big)
+\right]_{1\le i,j\le3}.
+}
+\tag{9.1}
+\]
+The right-hand side is already fixed by the K3 iterated-boundary height construction and the integral Mordell–Weil basis. What remains is to prove that the full relative regulator of the \(\Xi_R\)-family, after the \(f\otimes f\) projection and the complete Heegner-pair summation, is exactly the left-hand side of (9.1).
