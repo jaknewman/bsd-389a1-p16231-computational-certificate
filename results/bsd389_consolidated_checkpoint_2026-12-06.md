@@ -56,10 +56,11 @@
 
 ## Exact remaining obstructions
 
-- If the original Monroe finite cutoff is retained unchanged, prove its coefficientwise convergence to the canonical Hecke/cusp-corrected finite part. This is a regularization-equivalence issue, not an obstruction to the canonical Rankin identity.
-- Construct a primitive integral rank-two derived zeta element in the full Bloch–Kato determinant line, independently of \(\Sha\), and prove its archimedean realization is the rank-two Néron–Tate determinant. The \(p=5\) Kummer wedge is one specialization test, not a global determinant-line element.
-- Prove the higher Gross–Zagier arithmetic determinant comparison. This is the remaining BSD leading-term obstruction; the nonzero norm-kernel \(K_2\) symbol and the canonical analytic identity do not supply it.
+- **Analytic identification:** prove coefficientwise that the per-pair object of Monroe v15 Definition 17.3 (all finite and archimedean terms, the complete shifted theta factor, ramified-11 signs, three-prime terms and cusp constants) equals the new canonical Hecke projection. The original fitted exponential cutoff is not proved to converge to it. Until this is done, Conjecture 17.4(a) as stated remains open.
+- **Derived p-adic coefficient:** the global primitive Mordell–Weil determinant \(\Theta_E=P_1\wedge P_2\) and, for every good non-anomalous p, a primitive strict Selmer line \(Z_p\) are already constructed. What is missing is the integral comparison of the actual generalized-Kato/derived Heegner class \(\kappa_p^{DR}=c_p^{DR}Z_p\): prove \(c_p^{DR}\ne0\) for all but finitely many p, determine its exact valuation against the Selmer Fitting ideal, and cover ordinary, supersingular and residual-exceptional primes. Nonzero gives p-primary finiteness under the published auxiliary hypotheses; the correct unit/valuation is needed to determine the finite Sha order.
+- **Archimedean arithmetic reciprocity:** construct the higher Gross–Zagier pairing of Question 17.5 and prove that its real realization is the Néron–Tate determinant, with exact finite local and period factors. This is the rank-two BSD leading-term obstruction.
+- **Quadratic descent at 2:** the Mordell–Weil lattice index and period/regulator conventions are now fixed, but the degree-four restriction-of-scalars isogeny does not identify the 2-primary Sha factors. A descent to E/Q must treat that comparison separately.
 
-The final arithmetic reduction and exact missing theorem are stated in paper/bsd389_2026_12_06_FINAL_ARITHMETIC_DETERMINANT_OBSTRUCTION.md.
+The exact frontier is recorded in paper/bsd389_2026_12_06_FINAL_ARITHMETIC_DETERMINANT_OBSTRUCTION.md.
 
-**Status:** the Rankin pairing for the newly defined canonical projection is exact. The identification with Monroe's original per-pair regularization (hence Conjecture 17.4(a) as stated) and, decisively, the arithmetic determinant comparison remain open. Global BSD and global finiteness of \(\Sha(389a1/\mathbb Q)\) are not claimed.
+**Status:** the canonical Rankin pairing, global Mordell–Weil determinant, index-one base-change lattice and primitive strict Selmer shadows are established in their stated scopes. The original per-pair analytic identification, derived coefficient/Fitting comparison, higher Gross–Zagier reciprocity, all-prime Sha finiteness and complete BSD remain open.
