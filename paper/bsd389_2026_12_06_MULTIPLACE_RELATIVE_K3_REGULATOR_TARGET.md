@@ -116,3 +116,50 @@ The last identity is the desired arithmetic comparison. It is a cuspidal, multi-
 - Prove the level-\(389\), \(f\otimes f\)-projected regulator identity with the Néron–Tate determinant.
 
 This is the precise new object needed to bypass the multi-prime obstruction. No claim is made that the class exists or that the target theorem has been established.
+
+
+## 6. Determinant polarization: the exact algebraic shape of the desired reciprocity
+
+Let
+\[
+M=E(K)_{\mathrm{free}}
+=\mathbf ZP_1\oplus\mathbf ZP_2\oplus\mathbf ZS,
+\]
+and let \(H_v\in\operatorname{Sym}^2(M^\vee\otimes\mathbf R)\) be the canonically normalized local Néron height matrix at a place \(v\) of \(K\). The global height matrix is
+\[
+H_{\mathrm{NT}}=\sum_v H_v.
+\]
+Define the symmetric trilinear polarization of the determinant by
+\[
+D_3(A,B,C)=\frac16[t_1t_2t_3]\det(t_1A+t_2B+t_3C).
+\]
+Then
+\[
+\det(H_{\mathrm{NT}})
+=D_3\!\left(\sum_vH_v,\sum_vH_v,\sum_vH_v\right)
+=\sum_{v_1,v_2,v_3}D_3(H_{v_1},H_{v_2},H_{v_3}).
+\tag{6.1}
+\]
+For an unordered triple of distinct places \(q_1,q_2,q_3\), the six orderings contribute
+\[
+6D_3(H_{q_1},H_{q_2},H_{q_3}).
+\]
+If the three local forms are rank one,
+\[
+H_{q_i}=\ell_{q_i}u_{q_i}u_{q_i}^{\,t},
+\]
+then
+\[
+6D_3(H_{q_1},H_{q_2},H_{q_3})
+=
+\ell_{q_1}\ell_{q_2}\ell_{q_3}
+\det[u_{q_1},u_{q_2},u_{q_3}]^2.
+\tag{6.2}
+\]
+Thus Monroe's \(6\prod_{q\in S}\ell_q\) is exactly the corresponding term in \(3!\det(H_{\mathrm{NT}})\) if the three primitive local directions form a unimodular basis. This gives a concrete local primitivity condition to prove, rather than treating the coefficient \(3!\) as a normalization accident.
+
+The proposed relative \(K_3\) class should construct the local forms \(H_v\) and prove that their sum is the canonical Néron–Tate form. Its real regulator must supply the archimedean component, including the \(g_2\) term; its vertical boundaries must supply the finite \(H_q\). Once this local-height identity is proved, (6.1) gives the global determinant comparison formally.
+
+**New precise sub-conjecture (local rank-one primitivity).** For every contributing inert prime \(q\in S\), the \(q\)-component of the derived Heegner correspondence induces a rank-one local height form \(H_q=\ell_q u_qu_q^t\) on \(M\), and for every contributing triple \(S=\{q_1,q_2,q_3\}\), the matrix with columns \(u_{q_i}\) has determinant \(\pm1\). This is exactly the condition under which the three-prime term in Monroe's formula matches the corresponding term of \(3!\det H_{\mathrm{NT}}\).
+
+The rank-one statement and the unimodularity statement are not yet proved; they are the next concrete arithmetic tests for the relative motivic lift.
