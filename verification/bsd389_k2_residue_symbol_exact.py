@@ -61,7 +61,7 @@ y_line = (6*x + 7) / 5
 line_intersection = sp.factor(
     y_line**2 + y_line - (x**3 + x**2 - 2*x)
 )
-assert line_intersection == -(x - 3)*(x + 2)*(25*x + 14)/25
+assert sp.simplify(line_intersection + (x - 3)*(x + 2)*(25*x + 14)/25) == 0
 assert (y_line.subs(x, 3)) == 5
 assert (y_line.subs(x, -2)) == -1
 assert (y_line.subs(x, sp.Rational(-14, 25))) == sp.Rational(91, 125)
