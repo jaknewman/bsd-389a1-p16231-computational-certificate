@@ -213,16 +213,34 @@ where:
 2. the scalar coefficients \(b_\nu(X,\varepsilon)\) are the exact Mellin/scattering residues of those cusp constant terms, not fitted parameters;
 3. the remainder tends to zero after the exact cuspidal projection, uniformly in the full Hecke index \(m\), not merely for a fixed finite range \(m\le M\).
 
+Let
+\[
+\mathcal V^{(3)}
+=
+S_2^+(\Gamma_0(389))
+\oplus \mathcal J_{\mathrm{Eis}}^{(3)}
+\oplus \mathcal J_{\mathrm{cusp}}^{(3)}
+\]
+be the finite-dimensional coefficient-sequence space obtained once the four cusp-constant modules have been computed. The \(f\)-eigensystem is separated from the central Eisenstein character by \(a_2(f)=-2\ne3\). Define an exact coefficient functional \(\Lambda_f\) on this direct sum by
+\[
+\Lambda_f(f)=1,\qquad
+\Lambda_f(g)=0\ \text{for every other cuspidal eigensystem }g,
+\qquad
+\Lambda_f(\mathcal J_{\mathrm{Eis}}^{(3)}
+\oplus\mathcal J_{\mathrm{cusp}}^{(3)})=0.
+\]
+Once the cusp modules are explicit and disjoint from the \(f\)-line, such a functional exists. Because \(\mathcal V^{(3)}\) is finite-dimensional as a space of coefficient sequences, it is represented by a finite exact linear combination of coefficient evaluations \(c\mapsto c_m\). The coefficients of that linear combination are obtained by exact linear algebra; they are not fitted numerically.
+
 If (H) is proved, then
 \[
-\lim_{X\to\infty}P_{f,3}\,c^{(j)}(X,0)
+\lim_{X\to\infty}\Lambda_f\!\left(c^{(j)}(X,0)\right)
 =
-P_{f,3}\,c_{\mathrm{can}}^{(j)}(0),
+\Lambda_f\!\left(c_{\mathrm{can}}^{(j)}(0)\right),
 \qquad 0\le j\le3,
 \]
-and the limit is independent of the fitted nuisance coefficients. This is the exact, Hecke-equivariant version of the regularization comparison.
+and the limit is independent of the fitted nuisance coefficients. This is the exact finite-dimensional quotient formulation of the cutoff comparison. The simpler \(P_{f,3}\) is only a partial separator and must not be used on the full mixed jet module.
 
-The first-order part of (H) is already verified by the explicit \(\sigma_1(m)\log X\) divergence. The complete mixed divisor-log basis is now identified algebraically with the two-parameter jet module \(\mathcal J_{mathrm{Eis}}^{(3)}\). The exact local Hecke boundary formulas explain why a fixed-weight projector did not remove it. What remains is to compute the scalar polar coefficients from the four cusp constant terms, identify the additional \(X^rK(m)\log^i m\) terms in the same or an explicitly enlarged cusp-constant module, and prove a remainder uniform in \(m\).
+The first-order part of (H) is already verified by the explicit \(\sigma_1(m)\log X\) divergence. The complete mixed divisor-log basis is now identified algebraically with the two-parameter jet module \(\mathcal J_{\mathrm{Eis}}^{(3)}\). The exact local Hecke boundary formulas explain why a fixed-weight projector did not remove it. What remains is to compute the scalar polar coefficients from the four cusp constant terms, identify the additional \(X^rK(m)\log^i m\) terms in the same or an explicitly enlarged cusp-constant module, prove that these modules are disjoint from the \(f\)-line, and establish a remainder uniform in \(m\).
 
 ## 5. Why the old cusp-truncation argument does not prove (H)
 
