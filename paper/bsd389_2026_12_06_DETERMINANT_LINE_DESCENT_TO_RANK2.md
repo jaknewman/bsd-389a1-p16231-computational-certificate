@@ -113,7 +113,7 @@ Let \(C_f(E/\mathbf Q,T_p)\) denote the Bloch–Kato Selmer complex and \(\Delta
 
 **Primitive determinant descent theorem (target).** There exists a canonical integral derived zeta element
 \[
-z_E^{(2)}\in\det_{\mathbf Z} C_f(E/\mathbf Q,\mathbf Z_p)
+z_E^{(2)}\in\det_{\mathbf Z_p} C_f(E/\mathbf Q,\mathbf Z_p)
 \]
 for every prime \(p\), compatible under change of \(p\), such that:
 1. its \(p\)-adic realization is the contraction by \(Q_D^\vee\) of the rank-three derived Heegner class over \(K\);
