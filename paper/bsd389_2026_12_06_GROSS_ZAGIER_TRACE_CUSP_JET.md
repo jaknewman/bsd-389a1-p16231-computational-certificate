@@ -132,18 +132,50 @@ This is an exact cubic logarithmic cusp polynomial. No numerical fitting is invo
 
 ## 4. Relation to Monroe's normalization
 
-Monroe v15, §11.2, gives an unfolding identity for a weight-one family denoted \(E_\chi(z,s-1)\), but does not state its lattice-sum definition or its scalar relative to the Gross–Zagier family (1). The integral identity fixes that scalar once the convention for \(L^{(389)}(\chi,2s-1)\) and the elliptic \(L\)-functions is fixed.
+Monroe v15, §11.2, writes the unfolding factor as
+\[
+\frac{\Gamma(1+u)}{(4\pi)^{1+u}}\,
+L^{(389)}(1+2u,\chi)\,
+L(E,1+u)L(E^{-11},1+u).
+\]
+Gross–Zagier's equation (0.1), together with the genus-character factorization (0.4), identifies their canonical Rankin factor \(L_{\mathcal A}(f,1+u)\) with the **complete** product
+\[
+L(E,1+u)L(E^{-11},1+u)
+\]
+for class number one. Their Rankin unfolding (1.2) therefore fixes the relative scalar as follows:
 
-Accordingly, if
+- If Monroe's \(L(E,\cdot)\) and \(L(E^{-11},\cdot)\) denote the complete elliptic \(L\)-functions, then
 \[
-E_\chi^{\rm Monroe}(z,u)=c(u)\,E_u^{GZ}(z),
+\boxed{c(u)=L^{(389)}(1+2u,\chi).}
+\tag{8}
 \]
-then the exact cusp jet is obtained from (4) by multiplying by \(c(u)\), and its third derivative is
+- If those symbols denote imprimitive functions with a local factor already removed, the scalar must be adjusted accordingly. The preprint does not state that alternative convention.
+
+Under the complete-\(L\) convention, since \(\chi(389)=1\),
 \[
+c(u)=L(1+2u,\chi)(1-389^{-1-2u}).
+\]
+Writing \(L_1=L(1,\chi)\), its first three derivatives needed for the third jet are
+\[
+\begin{aligned}
+c_0&=L_1(1-389^{-1}),\\
+c_1&=2L'(1,\chi)(1-389^{-1})
++2(\log389)389^{-1}L_1,\\
+c_2&=4L''(1,\chi)(1-389^{-1})
++8(\log389)389^{-1}L'(1,\chi)
+-4(\log389)^2 389^{-1}L_1.
+\end{aligned}
+\tag{9}
+\]
+Consequently the exact Monroe third cusp jet is
+\[
+\boxed{
 (cC_\infty^{GZ})^{(3)}(0)
-=c(0)C^{(3)}(0)+3c'(0)C^{(2)}(0)+3c''(0)C^{(1)}(0),
+=c_0 C^{(3)}(0)+3c_1 C^{(2)}(0)+3c_2 C^{(1)}(0),
+}
+\tag{10}
 \]
-since \(C_\infty^{GZ}(0;y)=0\). The scalar \(c(u)\) must be derived from the exact unfolding identity, not guessed from a numerical ratio.
+because \(C_\infty^{GZ}(0;y)=0\). Here \(C^{(1)},C^{(2)},C^{(3)}\) are the explicit polynomials obtained by differentiating (4); (7) gives the third one. No numerical fitting is involved.
 
 The second cusp is obtained by applying Gross–Zagier's explicit transformation formula (2.2) to the two terms in (1). This is a two-cusp calculation after trace, not four unrelated normalizations at level \(4279\).
 
