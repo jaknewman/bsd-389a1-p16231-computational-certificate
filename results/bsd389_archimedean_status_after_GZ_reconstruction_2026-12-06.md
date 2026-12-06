@@ -81,3 +81,25 @@ Branch: research/bsd389-archimedean-mellin-2026-12-06
 Contraction by the dual of \(Q_D\) reduces a rank-three derived class over \(K\) to a rank-two determinant class over \(\mathbf Q\). This bypasses the need for a separate rank-three higher Gross–Zagier formula merely to formulate the final BSD problem. The exact target theorem is the existence and all-prime primitivity of this integral rank-two derived zeta element, equivalently a rank-two Euler-system / Perrin–Riou leading-term comparison.
 
 See paper/bsd389_2026_12_06_DETERMINANT_LINE_DESCENT_TO_RANK2.md.
+
+
+11. **K2 norm-kernel symbol.** The modular unit
+\[
+V=389^{-3}\left(\frac{\eta(z)}{\eta(389z)}\right)^{12}
+\]
+has \(\operatorname{Norm}_\phi(V)=1\), proved from the Fricke identity and \(\deg\phi=40\). For the explicit \(w_4\), the symbol \(\kappa_4=\{V,\phi^*w_4\}\) has at least two nontrivial tame residues: Riemann–Hurwitz gives at least 196 unramified preimages over its eight-point divisor, while \(\deg(V-1)=194\). Hence \(\kappa_4\ne0\) but \(\operatorname{Cor}(\kappa_4)=0\).
+
+12. **Tame-residue height formula.** For the family of norm-kernel symbols attached to divisors containing \(nT\), the tame residue at an unramified point \(x_{n,T}\) is \(V(x_{n,T})\). Functorial height theory gives
+\[
+\lim_{n\to\infty}\frac{h(V(x_{n,T}))}{n^2}
+=\frac{194}{40}\widehat h_E(T)
+=\frac{97}{40}(2\widehat h_E(T)).
+\]
+Polarization recovers the Néron–Tate bilinear pairing and hence \(\operatorname{Reg}(E/\mathbf Q)\). This is an exact residue-height realization of the regulator, not a comparison with \(L''(E,1)\).
+
+13. **Remaining reciprocity.** The K2 symbol is ramified, so the ordinary unramified Beilinson regulator does not apply directly. The missing theorem is a relative/secondary regulator identity comparing the tame-residue height determinant (with all archimedean and finite boundary terms) to the canonical third-order Gross–Zagier pairing. No global BSD or Sha-finiteness conclusion follows from the K2 result alone.
+
+See:
+- paper/bsd389_2026_12_06_K2_KERNEL_TRANSFER_AND_RESIDUE_HEIGHT_REGULATOR.md
+- verification/bsd389_k2_residue_symbol_exact.py
+- results/bsd389_k2_residue_symbol_and_height_PASS_2026-12-06.md
