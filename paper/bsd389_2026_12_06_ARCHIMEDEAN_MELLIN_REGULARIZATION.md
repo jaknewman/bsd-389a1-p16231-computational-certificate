@@ -269,3 +269,19 @@ The accompanying script numerically checks (3.1), (3.2), and (2.4)–(2.6) at se
 
 - S. Monroe, *Explicit Kolyvagin classes and the anticyclotomic Selmer module of the rank-two curve 389a1 at p=5*, version 15, 3 December 2026, §§16–19, Theorem 18.6, Corollary 18.7, Proposition 19.1, Conjecture 17.4.
 - F. Castella and T. Sano, *On the equivariant Heegner point main conjecture and refined conjectures of Birch–Swinnerton-Dyer type*, arXiv:2611.34704, §§3.1–3.2 for the Selmer-complex and regularized Heegner conventions.
+
+
+## 8. Scope correction: the local Mellin series is not the full pair coefficient
+
+There is an important distinction between the local divisor-weight sum in §5 and the full Heegner-pair coefficient. The exact counting identity of §17.1 contains the additional theta coefficient
+\[
+r(11m+389n)=\sum_{d\mid 11m+389n}\chi_{-11}(d).
+\]
+Thus the full archimedean contribution at Hecke index \(m\) has the shape
+\[
+\sum_{n\ge1}r(11m+389n)\,\sigma(n,s)\,
+W_\infty\!\left(\frac{389n}{11m},s\right),
+\]
+with the appropriate finite/definite terms added separately. The local Dirichlet series \(\mathcal D(z,s)=\sum_n\sigma(n,s)n^{-z}\) in §4 and its Mellin finite part in §5 do **not** contain this factor \(r(11m+389n)\). They are exact local-factor identities, but they are not by themselves a regularization of the complete pair coefficient and must not be identified with \(\mathcal K^{\rm pair}\).
+
+The full theta coefficient is retained automatically by working with the complete Rankin–Selberg input \(\Theta_K E_\chi\) and taking its cuspidal Petersson projection before removing the smoothing. The next note proves the corresponding cuspidal-first regularization statement. This corrects the scope of §§5–6; it does not invalidate the local Mellin transform or the local Abel-contour calculation.
