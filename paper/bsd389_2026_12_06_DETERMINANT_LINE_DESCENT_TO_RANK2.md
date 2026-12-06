@@ -1,0 +1,130 @@
+# BSD 389a1 — determinant-line descent from rank three over K to rank two over Q
+
+**Date:** 2026-12-06
+
+## 1. Integral Mordell–Weil decomposition
+
+Let \(K=\mathbf Q(\sqrt{-11})\), \(E=389a1\), and \(E^D=E^{-11}\). The explicit restriction-of-scalars map
+\[
+\Psi:E\times E^D\longrightarrow\operatorname{Res}_{K/\mathbf Q}E
+\]
+has image
+\[
+E(\mathbf Q)+\phi(E^D(\mathbf Q)).
+\]
+The exact index-one theorem proved in
+paper/bsd389_2026_12_06_RESTRICTION_OF_SCALARS_INDEX_ONE.md
+shows that this image is the entire free Mordell–Weil lattice.
+
+Cremona's generators give
+\[
+M_E=E(\mathbf Q)/E(\mathbf Q)_{\rm tors}
+=\mathbf ZP_1\oplus\mathbf ZP_2,
+\]
+\[
+M_D=E^D(\mathbf Q)/E^D(\mathbf Q)_{\rm tors}
+=\mathbf ZQ_D,
+\qquad Q_D=(-11/4,117/8).
+\]
+Writing \(S=\phi(Q_D)\), the rank-three lattice is
+\[
+M_K=E(K)/E(K)_{\rm tors}
+=\mathbf ZP_1\oplus\mathbf ZP_2\oplus\mathbf ZS.
+\]
+
+Thus there is an **integral**, not merely rational, determinant-line isomorphism
+\[
+\boxed{
+\det_{\mathbf Z}M_K
+\simeq
+\det_{\mathbf Z}M_E\otimes_{\mathbf Z}M_D,
+\qquad
+(P_1\wedge P_2\wedge S)
+\longleftrightarrow
+(P_1\wedge P_2)\otimes Q_D.
+}
+\tag{1}
+\]
+No unknown Mordell–Weil index occurs in this map.
+
+## 2. Canonical contraction to the rank-two determinant line
+
+Let \(Q_D^\vee\in\operatorname{Hom}_{\mathbf Z}(M_D,\mathbf Z)\) be the dual basis element, \(Q_D^\vee(Q_D)=1\). Define
+\[
+\operatorname{ctr}_{Q_D^\vee}:
+\det M_K\longrightarrow\det M_E
+\]
+by the isomorphism (1) followed by
+\[
+u\otimes Q_D\longmapsto Q_D^\vee(Q_D)\,u=u.
+\]
+This is an integral contraction. It is the natural way to remove the rank-one twist factor from any rank-three derived Heegner/determinant class over \(K\).
+
+At the level of height pairings, the \(+1\) and \(-1\) eigenspaces are orthogonal and the absolute Néron–Tate height is field-invariant. Consequently
+\[
+\operatorname{Reg}_K(E)=
+\operatorname{Reg}_{\mathbf Q}(E)\operatorname{Reg}_{\mathbf Q}(E^D).
+\]
+The discriminant-normalized BSD period is
+\[
+\Omega_{E/K}^{BSD}=\frac12\Omega_E^{BSD}\Omega_{E^D}^{BSD}.
+\]
+Thus contraction by \(Q_D^\vee\) removes exactly the rank-one regulator factor; no irrational \(\sqrt{11}\) remains.
+
+## 3. Analytic leading term contracts in the same way
+
+Since
+\[
+L(E/K,s)=L(E,s)L(E^D,s),\qquad
+\operatorname{ord}_{s=1}L(E,s)=2,\quad
+\operatorname{ord}_{s=1}L(E^D,s)=1,
+\]
+we have
+\[
+\boxed{
+\frac{L'''(E/K,1)}{3!}
+=
+\frac{L''(E,1)}{2!}L'(E^D,1).
+}
+\tag{2}
+\]
+The classical rank-one Gross–Zagier formula for \(E^D\) identifies the factor \(L'(E^D,1)\) with the height of the generator \(Q_D\), with its exact period and local normalization. Dividing (2) by that rank-one factor leaves precisely the rank-two leading coefficient \(L''(E,1)/2!\).
+
+Equations (1) and (2) show that a rank-three derived zeta element over \(K\), if constructed in the determinant line, should contract to a rank-two derived zeta element over \(\mathbf Q\). This gives a route to the rank-two BSD formula that does not require proving a new independent rank-three height formula over \(K\).
+
+## 4. The exact missing theorem
+
+Let \(C_f(E/\mathbf Q,T_p)\) denote the Bloch–Kato Selmer complex and \(\Delta_p(E)\) its determinant line. The required new theorem is:
+
+**Primitive determinant descent theorem (target).** There exists a canonical integral derived zeta element
+\[
+z_E^{(2)}\in\det_{\mathbf Z} C_f(E/\mathbf Q,\mathbf Z_p)
+\]
+for every prime \(p\), compatible under change of \(p\), such that:
+1. its \(p\)-adic realization is the contraction by \(Q_D^\vee\) of the rank-three derived Heegner class over \(K\);
+2. it is primitive in the integral determinant lattice;
+3. its real regulator is \(L''(E,1)/(2\Omega_E^{BSD})\), with the exact Tamagawa and torsion normalizations.
+
+The first two properties would force the finite Selmer quotient, hence \(\Sha(E/\mathbf Q)[p^\infty]\), to have the predicted finite order at every \(p\). Compatibility with the real regulator would give the exact rank-two BSD leading-term formula. Since the rank-one twist is already controlled by Gross–Zagier–Kolyvagin, this would close the global BSD formula over \(K\) as well.
+
+## 5. What the p=5 result contributes
+
+The previously proved p=5 specialization
+\[
+D_{5,K}\notin(5,T)M
+\]
+is an exact non-divisibility statement for the rank-three derived class, conditional only on the archived Stage XXVII arithmetic certificate. Since the restriction-of-scalars Mordell–Weil index is one and \(Q_D\) is a generator, its \(E(\mathbf Q)\)-component is an integral rank-two datum, not a rational projection with an unknown index.
+
+This supplies a genuine p=5 primitivity test for the rank-two descent. It does **not** by itself prove the compatible integral class exists over \(\mathbf Z\), nor does it establish primitivity for all primes.
+
+## 6. Final status
+
+The following are now closed exactly:
+- archimedean BSD period normalization;
+- exact trilogarithmic Green function;
+- two-cusp Eisenstein subtraction and ramified factor at 11;
+- canonical analytic order-three projection;
+- restriction-of-scalars Mordell–Weil index \(1\);
+- integral determinant-line decomposition of the Mordell–Weil lattices.
+
+The remaining global obstruction is one theorem: the **primitive integral rank-two derived zeta element** (or an equivalent rank-two Euler-system / Perrin–Riou leading-term comparison) for \(389a1/\mathbf Q\). This is the point at which the global Sha finiteness problem remains genuinely open. No further archimedean or small-prime calculation can replace it.
