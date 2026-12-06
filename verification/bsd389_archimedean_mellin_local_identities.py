@@ -49,6 +49,12 @@ for z in [mp.mpf("0.25"), mp.mpf("0.5"), mp.mpf("0.75")]:
     assert abs(lhs-rhs) < mp.mpf("1e-6")
     print("G0_MELLIN_PASS", z, mp.nstr(abs(lhs-rhs), 8))
 
+# Corrected 11-factor at n=22: chi_{-11}(2)=-1.
+sigma22 = lambda s: (mp.power(2, s)-mp.power(2, -s)) * (mp.power(11, s)+mp.power(11, -s))
+assert abs(sigma22(0)) < mp.mpf("1e-30")
+assert abs(mp.diff(sigma22, 0)-4*mp.log(2)) < mp.mpf("1e-25")
+print("CORRECTED_11_LOCAL_22_PASS", mp.nstr(mp.diff(sigma22, 0), 15))
+
 # Green-coordinate integral and exact trilogarithmic expression.
 for u in [mp.mpf("0.2"), mp.mpf("1"), mp.mpf("3"), mp.mpf("10")]:
     a, b = g2_integral(u), g2_polylog(u)
