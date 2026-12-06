@@ -213,35 +213,28 @@ where:
 2. the scalar coefficients \(b_\nu(X,\varepsilon)\) are the exact Mellin/scattering residues of those cusp constant terms, not fitted parameters;
 3. the remainder tends to zero after the exact cuspidal projection, uniformly in the full Hecke index \(m\), not merely for a fixed finite range \(m\le M\).
 
-Let
+The exact cutoff comparison must be established **coefficient by coefficient**, as Monroe v15, §16.4, explicitly warns that the projected finite, mixed, and archimedean pieces are not individually modular and that any geometric statement must be made about the coefficients \(m\) themselves.
+
+The required statement is therefore the following, through derivative order three. For every \(m\ge1\),
 \[
-\mathcal V^{(3)}
+\tag{H_m}
+c_m(X,\varepsilon)
 =
-S_2^+(\Gamma_0(389))
-\oplus \mathcal J_{\mathrm{Eis}}^{(3)}
-\oplus \mathcal J_{\mathrm{cusp}}^{(3)}
+c_m^{\mathrm{reg}}(\varepsilon)
++
+\sum_{\nu}b_{\nu,m}(X,\varepsilon)\,J_{\nu,m}
++
+R_{m,X}(\varepsilon),
 \]
-be the finite-dimensional coefficient-sequence space obtained once the four cusp-constant modules have been computed. The \(f\)-eigensystem is separated from the central Eisenstein character by \(a_2(f)=-2\ne3\). Define an exact coefficient functional \(\Lambda_f\) on this direct sum by
-\[
-\Lambda_f(f)=1,\qquad
-\Lambda_f(g)=0\ \text{for every other cuspidal eigensystem }g,
-\qquad
-\Lambda_f(\mathcal J_{\mathrm{Eis}}^{(3)}
-\oplus\mathcal J_{\mathrm{cusp}}^{(3)})=0.
-\]
-Once the cusp modules are explicit and disjoint from the \(f\)-line, such a functional exists. Because \(\mathcal V^{(3)}\) is finite-dimensional as a space of coefficient sequences, it is represented by a finite exact linear combination of coefficient evaluations \(c\mapsto c_m\). The coefficients of that linear combination are obtained by exact linear algebra; they are not fitted numerically.
+where:
+1. the complete theta factor \(r(11m+389n)\) is retained in the definition of \(c_m(X,\varepsilon)\);
+2. the nuisance coefficient sequences \(J_{\nu,m}\) are the exact two-parameter Eisenstein jets \(\mathcal J_{\mathrm{Eis}}^{(3)}\), together with any additional explicitly computed local cusp-constant terms;
+3. the scalar coefficients \(b_{\nu,m}(X,\varepsilon)\) are computed from the exact constant terms/scattering data at all four cusps of \(\Gamma_0(4279)\), not fitted;
+4. the remainder tends to zero uniformly in \(m\) in a topology strong enough to preserve the weight-two modular relations.
 
-If (H) is proved, then
-\[
-\lim_{X\to\infty}\Lambda_f\!\left(c^{(j)}(X,0)\right)
-=
-\Lambda_f\!\left(c_{\mathrm{can}}^{(j)}(0)\right),
-\qquad 0\le j\le3,
-\]
-and the limit is independent of the fitted nuisance coefficients. This is the exact finite-dimensional quotient formulation of the cutoff comparison. The simpler \(P_{f,3}\) is only a partial separator and must not be used on the full mixed jet module.
+If (H_m) is proved, then the coefficientwise finite part \(c_m^{\mathrm{reg}}(\varepsilon)\) is canonical. The resulting sequence must then be shown to satisfy the exact modular relations of the holomorphic projection; only after that step may one take its \(f_{389a1}\)-isotypic component. A finite linear functional annihilating the explicit nuisance module can be used as a final extraction tool, but it cannot replace (H_m).
 
-The first-order part of (H) is already verified by the explicit \(\sigma_1(m)\log X\) divergence. The complete mixed divisor-log basis is now identified algebraically with the two-parameter jet module \(\mathcal J_{\mathrm{Eis}}^{(3)}\). The exact local Hecke boundary formulas explain why a fixed-weight projector did not remove it. What remains is to compute the scalar polar coefficients from the four cusp constant terms, identify the additional \(X^rK(m)\log^i m\) terms in the same or an explicitly enlarged cusp-constant module, prove that these modules are disjoint from the \(f\)-line, and establish a remainder uniform in \(m\).
-
+The first-order part of (H_m) is known: its divergent term is \(-\frac{11}{389}\sigma_1(m)\log X\), an Eisenstein coefficient. The complete mixed divisor-log family is now identified algebraically with the two-parameter jet module \(\mathcal J_{\mathrm{Eis}}^{(3)}\). The exact local Hecke boundary formulas explain why a fixed-weight projector did not remove it. What remains is to compute the scalar polar coefficients from the four cusp constant terms, identify the additional \(X^rK(m)\log^i m\) terms in the same or an explicitly enlarged cusp-constant module, and prove the uniform coefficientwise remainder.
 ## 5. Why the old cusp-truncation argument does not prove (H)
 
 The cusp-first pairing is an integral over the modular quotient and is controlled by exponential decay of \(f\). The coefficientwise cutoff is a non-automorphic Fourier truncation at one cusp. Standard adjointness of holomorphic projection applies to the full automorphic family, not automatically to the non-automorphic truncated family.
@@ -261,7 +254,7 @@ Consequently, dominated convergence for \(\langle F_\varepsilon,f\rangle\) does 
 - derive the exact Rankin–Selberg unfolding and central scalar from the stated \(E_\chi\) normalization, rather than importing the numerical target;
 - only then identify the third derivative with the exact \(L'''(E/K,1)\) expression.
 
-The next calculation is therefore not another numerical cutoff run. It is the exact constant-term calculation at every cusp of the full theta–Eisenstein family, followed by the Hecke action on those constant-term jets. This is the one analytic task that can turn the empirical nuisance fit into an exact, canonical projection.
+The next calculation is therefore not another numerical cutoff run or another global projection. It is the exact constant-term calculation at every cusp of the full theta–Eisenstein family, followed by the coefficientwise Mellin expansion and the Hecke action on the resulting two-parameter jets. This is the task that can turn the empirical nuisance fit into an exact, canonical finite part at each (m).
 
 The arithmetic BSD comparison remains separate; no global BSD or global finiteness of \(\Sha\) is claimed by this note.
 
