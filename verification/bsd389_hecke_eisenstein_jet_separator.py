@@ -91,6 +91,26 @@ def hecke_ell(sequence, n: int, ell: int):
     )
 
 
+def local_eisenstein_factor(r: int, alpha, beta):
+    """Local p^r factor sum_{j=0}^r beta^j alpha^(r-j)."""
+    return sum(beta**j * alpha**(r-j) for j in range(r+1))
+
+
+def verify_two_parameter_hecke_recurrence():
+    alpha, beta = Symbol("alpha"), Symbol("beta")
+    for r in range(1, 8):
+        lhs = (
+            local_eisenstein_factor(r+1, alpha, beta)
+            + alpha*beta*local_eisenstein_factor(r-1, alpha, beta)
+            - (alpha+beta)*local_eisenstein_factor(r, alpha, beta)
+        )
+        assert expand(lhs) == 0, r
+    assert expand(
+        local_eisenstein_factor(1, alpha, beta)
+        - (alpha+beta)*local_eisenstein_factor(0, alpha, beta)
+    ) == 0
+
+
 def sigma1(n: int) -> int:
     return sum(divisors(n))
 
@@ -108,6 +128,8 @@ def verify_curve_a2() -> tuple[int, int]:
 
 
 def main():
+    verify_two_parameter_hecke_recurrence()
+
     point_count, a2 = verify_curve_a2()
     assert point_count == 5
     assert a2 == -2
@@ -148,6 +170,7 @@ def main():
     print("E_F2_POINTS", point_count)
     print("A2_389A1", a2)
     print("T2_SIGMA1_EIGENVALUE", 3)
+    print("TWO_PARAMETER_EISENSTEIN_HECKE_RELATION_PASS", "local exponents r=0..8")
     print("EISENSTEIN_JETS_KILLED", "orders=0..3", "m=1..50")
     print("MIXED_JET_COUNTEREXAMPLE", "(T2-3)^4 B_1,0(1) = -22 log(2)")
     print("MIXED_LOCAL_BOUNDARY_FORMULAS", "ell=2,3,5; m=ell^r*u: defects ell^(r+1)log(ell)*sigma1(u) and log(ell)*sigma1(u)")
