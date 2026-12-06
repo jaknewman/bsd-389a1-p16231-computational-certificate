@@ -105,7 +105,7 @@ for every prime \(p\), compatible under change of \(p\), such that:
 2. it is primitive in the integral determinant lattice;
 3. its real regulator is \(L''(E,1)/(2\Omega_E^{BSD})\), with the exact Tamagawa and torsion normalizations.
 
-The first two properties would force the finite Selmer quotient, hence \(\Sha(E/\mathbf Q)[p^\infty]\), to have the predicted finite order at every \(p\). Compatibility with the real regulator would give the exact rank-two BSD leading-term formula. Since the rank-one twist is already controlled by Gross–Zagier–Kolyvagin, this would close the global BSD formula over \(K\) as well.
+The first two properties, together with the determinant-line comparison, would determine the finite Selmer quotient and hence the exact order of \(\Sha(E/\mathbf Q)[p^\infty]\) at every \(p\) (in this example the numerical BSD prediction is order one). Compatibility with the real regulator would give the exact rank-two BSD leading-term formula. Since the rank-one twist is already controlled by Gross–Zagier–Kolyvagin, this would close the global BSD formula over \(K\) as well.
 
 ## 5. What the p=5 result contributes
 
@@ -113,9 +113,9 @@ The previously proved p=5 specialization
 \[
 D_{5,K}\notin(5,T)M
 \]
-is an exact non-divisibility statement for the rank-three derived class, conditional only on the archived Stage XXVII arithmetic certificate. Since the restriction-of-scalars Mordell–Weil index is one and \(Q_D\) is a generator, its \(E(\mathbf Q)\)-component is an integral rank-two datum, not a rational projection with an unknown index.
+is an exact non-divisibility statement for the rank-three derived class, conditional only on the archived Stage XXVII arithmetic certificate. Its finite-layer image is the Kummer class of \(P_1+2P_2\), which lies in the \(E(\mathbf Q)\)-part. The index-one decomposition therefore identifies the relevant rank-two component without an unknown Mordell–Weil denominator.
 
-This supplies a genuine p=5 primitivity test for the rank-two descent. It does **not** by itself prove the compatible integral class exists over \(\mathbf Z\), nor does it establish primitivity for all primes.
+This supplies a genuine p=5 non-divisibility test compatible with the rank-two descent. It does **not** by itself construct a determinant-line element, prove the existence of a compatible integral class over \(\mathbf Z\), or establish primitivity for all primes.
 
 ## 6. Final status
 
