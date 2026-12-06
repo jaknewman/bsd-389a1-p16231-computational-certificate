@@ -107,7 +107,7 @@ Combining this with the period and regulator identities,
 \boxed{
 \Omega_{E/K}^{BSD}\operatorname{Reg}_K(E)
 =
-\frac{4}{I^2}
+\frac{1}{2I^2}
 \left(\Omega_E^{BSD}\operatorname{Reg}_{\mathbf Q}(E)\right)
 \left(\Omega_{E^{-11}}^{BSD}\operatorname{Reg}_{\mathbf Q}(E^{-11})\right).
 }
