@@ -155,7 +155,7 @@ Under the complete-\(L\) convention, since \(\chi(389)=1\),
 \[
 c(u)=L(1+2u,\chi)(1-389^{-1-2u}).
 \]
-Writing \(L_1=L(1,\chi)\), its first three derivatives needed for the third jet are
+Writing \(L_1=L(1,\chi)\), its first four derivatives are
 \[
 \begin{aligned}
 c_0&=L_1(1-389^{-1}),\\
@@ -163,19 +163,28 @@ c_1&=2L'(1,\chi)(1-389^{-1})
 +2(\log389)389^{-1}L_1,\\
 c_2&=4L''(1,\chi)(1-389^{-1})
 +8(\log389)389^{-1}L'(1,\chi)
--4(\log389)^2 389^{-1}L_1.
+-4(\log389)^2 389^{-1}L_1,\\
+c_3&=8L^{(3)}(1,\chi)(1-389^{-1})
++24(\log389)389^{-1}L''(1,\chi)\\
+&\qquad-24(\log389)^2 389^{-1}L'(1,\chi)
++8(\log389)^3 389^{-1}L_1.
 \end{aligned}
 \tag{9}
 \]
-Consequently the exact Monroe third cusp jet is
+For either traced cusp \(C=C_\infty^{GZ}\) or \(C=C_0^{GZ}\), the exact Monroe third jet is
 \[
 \boxed{
-(cC_\infty^{GZ})^{(3)}(0)
-=c_0 C^{(3)}(0)+3c_1 C^{(2)}(0)+3c_2 C^{(1)}(0),
+(cC)^{(3)}(0)
+=c_0 C^{(3)}(0)+3c_1 C^{(2)}(0)
++3c_2 C^{(1)}(0)+c_3 C(0).
 }
 \tag{10}
 \]
-because \(C_\infty^{GZ}(0;y)=0\). Here \(C^{(1)},C^{(2)},C^{(3)}\) are the explicit polynomials obtained by differentiating (4); (7) gives the third one. No numerical fitting is involved.
+At infinity \(C_\infty^{GZ}(0;y)=0\), so the last term vanishes. At the zero cusp it does not: (17) gives
+\[
+C_0^{GZ}(0;y)=-\frac{11}{2\cdot389}L_1.
+\]
+The lower derivatives \(C^{(1)},C^{(2)}\) are obtained by differentiating the explicit expressions (4) and (17). Thus the scalar and all terms in both third-order cusp jets are exact; no numerical fitting is involved.
 
 The second cusp is obtained by applying Gross–Zagier's explicit transformation formula (2.2) to the two terms in (1). This is a two-cusp calculation after trace, not four unrelated normalizations at level \(4279\).
 
