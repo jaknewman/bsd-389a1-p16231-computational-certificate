@@ -205,3 +205,55 @@ Because the Mordell–Weil lattice has already been shown to have basis \(P_1,P_
 - The global arithmetic theta/height identity (5.1), independently of \(L\)-functions.
 
 The last item is the arithmetic higher Gross–Zagier theorem itself. Monroe states that, once the analytic identity is supplied, this comparison is equivalent to BSD for \(E/K\). The construction above makes its required rank-three geometry explicit; it does not claim that the global theorem has been proved.
+
+
+## 7. Clifford invariant: why the ordinary modular-surface cycle is insufficient for \(|S|=3\)
+
+Put \(\delta=389d\). The three vectors diagonalize as
+\[
+x_0=\gamma,\qquad x_1+x_2=2\alpha a,\qquad
+x_1-x_2=-2\beta a j.
+\]
+They are mutually orthogonal, with norms
+\[
+m,\qquad 44N(\alpha),\qquad 44\delta N(\beta).
+\]
+Thus
+\[
+L_\gamma\simeq\langle m,44N(\alpha),44\delta N(\beta)\rangle.
+\]
+For a diagonal ternary form \(\langle r_1,r_2,r_3\rangle\), its even Clifford algebra is
+\[
+C^+=(-r_1r_2,-r_1r_3).
+\]
+Consequently
+\[
+C^+(L_\gamma)
+=(-44mN(\alpha),-44\delta mN(\beta)).
+\]
+The quaternion identity \((u,v)\simeq(u+v,-uv)\) gives
+\[
+C^+(L_\gamma)
+\simeq(-11,-\delta N(\alpha)N(\beta)).
+\]
+Since \(N(\alpha)N(\beta)=N(\alpha\beta)\) is a norm from \(K=\mathbf Q(\sqrt{-11})\), the cyclic-algebra norm relation yields
+\[
+\boxed{C^+(L_\gamma)\simeq(-11,-389d)=B_S.}
+\tag{7.1}
+\]
+This is an exact invariant of the rank-three lattice.
+
+For the standard modular surface \(\mathcal M=\mathrm{Ell}\times\mathrm{Ell}\), Chen–Zhu define \(Z(T)\) by triples of homomorphisms with moment matrix \(T\). Their Lemma 8.2.2(d) says that a nonsingular rank-three cycle, if nonempty, is supported at the unique finite prime in
+\[
+\operatorname{Diff}(T)=\{p:T\text{ is not represented in }M_2(\mathbf Q_p)\}.
+\]
+For a positive-definite ternary form, this local obstruction set is the finite ramification set of its even Clifford algebra. By (7.1), for \(T=T_\gamma\) it is \(S\). Thus when \(|S|=3\), the ordinary cycle \(Z(T_\gamma)\) on \(\mathrm{Ell}\times\mathrm{Ell}\) is empty. It cannot produce Monroe's nonzero three-prime term.
+
+This also limits the direct use of the He–Zhu product-Drinfeld theorem: its special-homomorphism space is the split \(M_2(F)\). At a prime \(q\in S\), the ternary Clifford algebra is division, so the required local embedding is not supplied by that split model.
+
+**Geometric consequence.** The missing object must be a genuinely multi-place inner-form/relative derived class whose local quadratic data retain the full ramification set \(S\), rather than a single ordinary special cycle on the split modular surface. The local Euler characteristics must tensor across the three places; their first-order factors then give
+\[
+\left.\frac{d^3}{ds^3}\prod_{q\in S}(\ell_qs+O(s^3))\right|_{s=0}
+=6\prod_{q\in S}\ell_q.
+\]
+The global descent of this multi-place object, its real regulator, and its \(f\otimes f\) height identity remain to be constructed and proved.
