@@ -1,107 +1,108 @@
-# BSD 389a1 — rational BSD period and regulator normalization over Q(sqrt(-11))
+# BSD 389a1 — corrected rational BSD period and regulator comparison over Q(sqrt(-11))
 
-**Date:** 2026-12-06  
-**Scope:** exact archimedean volume and regulator comparison under restriction of scalars. The Mordell–Weil lattice index is now proved to be one; see paper/bsd389_2026_12_06_RESTRICTION_OF_SCALARS_INDEX_ONE.md.
+**Audit correction:** 2026-12-06. This replaces the earlier inconsistent use of the base-change-invariant regulator as though it were the standard BSD regulator.
 
-## 1. Discriminant-normalized BSD volume
+## 1. Period conventions
 
-Let \(K=\mathbf Q(\sqrt{-11})\), so \(|\operatorname{disc}K|=11\). The archimedean period part of the BSD volume (with the finite Tamagawa product kept separate) contains the global factor \(|\operatorname{disc}K|^{-1/2}\). At the unique complex place the standard measure is twice the area measure \((i/2)\omega_E\wedge\overline{\omega_E}\). Since the model is globally minimal over \(K\),
-\[
-\Omega_{E/K}^{BSD}
-=
-\frac{2}{\sqrt{11}}
-\int_{E(\mathbf C)}\frac{i}{2}\omega_E\wedge\overline{\omega_E}.
-\]
-The raw complex area alone is not the BSD volume.
-
-Write the period lattice as \((\Omega_E^+,\Omega_E^-)\), with \(\Omega_E^-\) purely imaginary. Then
+Let \(K=\mathbf Q(\sqrt{-11})\), so \(|D_K|=11\), and \(E^D=E^{-11}\). The raw complex area is
 \[
 \int_{E(\mathbf C)}\frac{i}{2}\omega_E\wedge\overline{\omega_E}
 =\Omega_E^+|\Omega_E^-|.
 \]
-Both \(E\) and its \(-11\)-twist have positive minimal discriminant, hence two real components. The twisting isomorphism satisfies
+The BSD volume over a number field includes the global discriminant factor \(|D_K|^{-1/2}\) and the standard factor \(2\) at the complex place. Hence
 \[
-\phi^*\omega_E=i\sqrt{11}\,\omega_{E^{-11}},
+\Omega_{E/K}^{BSD}
+=\frac{2}{\sqrt{11}}\Omega_E^+|\Omega_E^-|.
 \]
-so
+Both \(E\) and \(E^D\) have positive minimal discriminant, so their real BSD periods include both real components:
 \[
 \Omega_E^{BSD}=2\Omega_E^+,\qquad
-\Omega_{E^{-11}}^{BSD}=\frac{2|\Omega_E^-|}{\sqrt{11}}.
+\Omega_{E^D}^{BSD}=\frac{2|\Omega_E^-|}{\sqrt{11}},
 \]
-Therefore
+using \(\phi^*\omega_E=i\sqrt{11}\,\omega_{E^D}\). Therefore
 \[
-\boxed{
-\Omega_{E/K}^{BSD}
-=\frac{2\Omega_E^+|\Omega_E^-|}{\sqrt{11}}
-=\frac12\Omega_E^{BSD}\Omega_{E^{-11}}^{BSD}.
-}
+\boxed{\Omega_{E/K}^{BSD}
+=\frac12\Omega_E^{BSD}\Omega_{E^D}^{BSD}.}
 \]
-The earlier \(\sqrt{11}/2\) relation was for the raw complex area and omitted the global discriminant factor. It is not the BSD volume relation.
+The raw complex area without the discriminant factor is \(\frac{\sqrt{11}}2\Omega_E^{BSD}\Omega_{E^D}^{BSD}\); it is not the discriminant-normalized BSD volume.
 
-The discriminant factor and complex-place factor \(2\) are given in Brian Conrad's notes, formula (6.3). [Brian Conrad, notes on Néron models and BSD, §6, formula (6.3), pp. 21–22](https://math.stanford.edu/~conrad/BSDseminar/Notes/L3.pdf#page=21).
+## 2. Mordell–Weil lattice index and both regulator conventions
 
-## 2. Exact regulator factorization
-
-The restriction-of-scalars isogeny
+The exact restriction-of-scalars calculation is now recorded in
+paper/bsd389_2026_12_06_RESTRICTION_OF_SCALARS_INDEX_ONE.md:
 \[
-\Psi:E\times E^{-11}\longrightarrow\operatorname{Res}_{K/\mathbf Q}E
+E(K)_{\rm free}
+=E(\mathbf Q)_{\rm free}\oplus\phi(E^D(\mathbf Q)_{\rm free})
 \]
-has image on rational points \(E(\mathbf Q)+\phi(E^{-11}(\mathbf Q))\). The exact Mordell–Weil index is now proved to be one:
+integrally, with index exactly one. The generators are
 \[
-[E(K):E(\mathbf Q)+\phi(E^{-11}(\mathbf Q))]=1.
-\]
-The proof uses the Cremona all-generators rows for \(389a1\) and \(47069h1\), the dual-isogeny relation \(\widehat\Psi\Psi=[2]\), and seven exact 2-divisibility exclusions. See the dedicated proof note.
-
-The absolute Néron–Tate height is invariant under extension of the ground field. The \(+1\) and \(-1\) eigenspaces of complex conjugation are orthogonal. Since the index is one, the height matrix on \(E(K)\) is block diagonal with the rank-two \(E(\mathbf Q)\) height matrix and the rank-one \(E^{-11}(\mathbf Q)\) height. Thus
-\[
-\boxed{
-\operatorname{Reg}_{K}(E)
-=
-\operatorname{Reg}_{\mathbf Q}(E)
-\operatorname{Reg}_{\mathbf Q}(E^{-11}).
-}
+P_1=(0,0),\quad P_2=(1,0),\quad
+Q_D=(-11/4,117/8),\quad
+S=\phi(Q_D)=(1/4,-1/2+\sqrt{-11}/8).
 \]
 
-## 3. Exact factorization of the rank-three leading term
-
-The quadratic factorization gives
+The **absolute, base-change-invariant** Néron–Tate height satisfies
 \[
-L(E/K,s)=L(E,s)L(E^{-11},s).
+\operatorname{Reg}^{abs}_{K}(E)
+=\operatorname{Reg}_{\mathbf Q}(E)
+ \operatorname{Reg}_{\mathbf Q}(E^D),
+\]
+because the \(+1\) and \(-1\) eigenspaces are orthogonal and the integral index is one.
+
+The **standard BSD regulator over \(K\)** uses the non-normalized height. Every entry of the rank-three height matrix is twice the absolute height, so its determinant is multiplied by \(2^3=8\):
+\[
+\boxed{\operatorname{Reg}^{BSD}_{K}(E)
+=8\operatorname{Reg}_{\mathbf Q}(E)
+  \operatorname{Reg}_{\mathbf Q}(E^D).}
+\]
+Consequently,
+\[
+\boxed{\Omega_{E/K}^{BSD}\operatorname{Reg}^{BSD}_{K}(E)
+=4\,
+(\Omega_E^{BSD}\operatorname{Reg}_{\mathbf Q}(E))
+(\Omega_{E^D}^{BSD}\operatorname{Reg}_{\mathbf Q}(E^D)).}
+\]
+
+**Correction of the previous version:** it stated \(\operatorname{Reg}_K=\operatorname{Reg}_E\operatorname{Reg}_{E^D}\) and deduced \(B_K=2B_EB_{E^D}\). That regulator was the absolute/base-change-invariant regulator, not the standard BSD regulator. The factor \(2\) is withdrawn as a standard-BSD quotient formula.
+
+## 3. Conditional leading-term quotient identity
+
+Artin formalism gives
+\[
+L(E/K,s)=L(E,s)L(E^D,s).
 \]
 Since the analytic ranks are \(2\) and \(1\),
 \[
-\boxed{
 \frac{L'''(E/K,1)}{3!}
-=
-\frac{L''(E,1)}{2!}\,L'(E^{-11},1).
-}
+=\frac{L''(E,1)}{2!}L'(E^D,1).
 \]
-Combining this with the period and regulator identities,
+If the three BSD leading-term formulas hold and
 \[
-\boxed{
-\Omega_{E/K}^{BSD}\operatorname{Reg}_{K}(E)
-=
-\frac12
-\left(\Omega_E^{BSD}\operatorname{Reg}_{\mathbf Q}(E)\right)
-\left(\Omega_{E^{-11}}^{BSD}\operatorname{Reg}_{\mathbf Q}(E^{-11})\right).
-}
+B_F=\frac{|\Sha(F)|\prod_v c_v}{|E(F)_{\rm tors}|^2},
 \]
-Consequently the arithmetic BSD quotients must satisfy
+then the period-regulator identity above forces
 \[
-\boxed{
-B_K=2B_{\mathbf Q}(E)\,B_{\mathbf Q}(E^{-11}),
-}
+\boxed{B_K=\frac14 B_{\mathbf Q}(E)B_{\mathbf Q}(E^D).}
 \]
-where \(B_F=\#\Sha(F)\prod c_v/\#E(F)_{\rm tors}^2\).
+This is conditional on the three BSD formulas; it is not an unconditional relation between the finite Sha, Tamagawa, or torsion factors.
 
-## 4. Global consequence
+## 4. What this closes—and what it does not
 
-The archimedean volume, the Mordell–Weil regulator, and the restriction-of-scalars lattice index are now all fixed exactly. The rank-three BSD leading term over \(K\) is reduced to the product of the rank-two BSD leading term for \(E/\mathbf Q\) and the rank-one leading term for \(E^{-11}/\mathbf Q\), with the explicit rational factor \(2\) in the arithmetic quotient.
+Closed exactly:
+- the integral Mordell–Weil index in the restriction-of-scalars decomposition;
+- the rank-three determinant-line decomposition
+  \(\det M_K\simeq\det M_E\otimes M_D\);
+- the raw complex area versus discriminant-normalized BSD period;
+- the factor \(8\) in the standard BSD regulator and the resulting conditional quotient factor \(1/4\).
 
-The rank-one twist is the classical Gross–Zagier–Kolyvagin case. The remaining global obstruction is the rank-two BSD/Sha finiteness statement for \(E=389a1\) over \(\mathbf Q\). The archimedean calculation cannot prove that arithmetic finiteness statement.
+Not closed:
+- the 2-primary comparison of \(\Sha(E/K)\) with the two rational-field Sha groups (the degree-four isogeny is not prime to \(2\));
+- the rank-two BSD/Sha finiteness statement for \(E/\mathbf Q\);
+- the higher Gross–Zagier arithmetic determinant comparison.
+
+The exact index-one theorem removes the Mordell–Weil lattice ambiguity. It does not remove the finite Sha comparison or prove BSD.
 
 ## References
-
-- Brian Conrad, *Néron models, Tamagawa factors, and Tate–Shafarevich groups*, §6, especially (6.2)–(6.3).
-- John Cremona, ecdata, all-generators data for 389a1 and 47069h1.
-- Exact restriction-of-scalars index proof in paper/bsd389_2026_12_06_RESTRICTION_OF_SCALARS_INDEX_ONE.md.
+- paper/bsd389_2026_12_06_RESTRICTION_OF_SCALARS_INDEX_ONE.md
+- paper/bsd389_2026_12_06_DETERMINANT_LINE_DESCENT_TO_RANK2.md
+- Brian Conrad, notes on Néron models and BSD, §6, formula (6.3), for the discriminant and complex-place factors: https://math.stanford.edu/~conrad/BSDseminar/Notes/L3.pdf#page=21
