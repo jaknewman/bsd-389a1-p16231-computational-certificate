@@ -168,7 +168,7 @@ whose discriminant is \(2^4\cdot389\). It is irreducible over Q and its S_3 spli
 
 ## 6. What this closes and what it does not
 
-**Closed:** the twist model, its minimality and discriminant, the exact Néron-differential scaling, the plus/minus period exchange, the factor of 2 from the two real components, and the exact BSD period relation (4.1).
+**Closed:** the twist model, its minimality and discriminant, the exact Néron-differential scaling, the plus/minus period exchange, the factor of 2 from the two real components, and the raw-volume identity (4.1) and discriminant-normalized BSD period identity (4.2).
 
 **Still open:** identifying the period/determinant normalization in the third-order Heegner-pair identity with this BSD normalization, and comparing the integral 2-primary determinant/Tamagawa/torsion factors through \(\Psi\). The local period identity alone does not prove Conjecture 17.4(a), its arithmetic part, or BSD.
 
