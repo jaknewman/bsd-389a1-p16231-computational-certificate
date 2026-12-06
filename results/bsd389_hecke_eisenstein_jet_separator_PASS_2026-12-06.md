@@ -58,3 +58,10 @@ the same Hecke operator does not annihilate the full mixed divisor-log family. D
 \bigl((T_2-3)^4B_{1,0}\bigr)(1)=-22\log2\ne0.
 \]
 The reproducer now checks this exact counterexample as well. Thus the one-parameter Eisenstein-jet separator cannot be promoted to the complete nuisance fit without enlarging and identifying the relevant Hecke-stable module.
+
+
+The same exact divisor calculation gives, for \(m=2^r u\) with \(u\) odd,
+\[
+(T_2-3)B_{1,0}(m)=2^{r+1}\log2\,\sigma_1(u).
+\]
+The reproducer checks this identity for \(1\le m\le100\). This is the explicit local boundary defect that must be incorporated in any larger nuisance module; it is not killed by the simple fourth-power Eisenstein-jet operator.
