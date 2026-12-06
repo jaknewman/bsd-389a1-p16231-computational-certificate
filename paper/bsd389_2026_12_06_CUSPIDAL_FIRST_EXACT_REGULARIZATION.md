@@ -105,7 +105,15 @@ P_{f,3}:=\frac1{625}\,e_f(T_2-3)^4
 \]
 acts as identity on \(f\), since \((-5)^4=625\), and kills every other cuspidal eigensystem. It also kills every generalized Eisenstein vector known to lie in the \(T_2=3\) jet space of order at most three.
 
-This gives an exact replacement for numerical least-squares removal **once** the cutoff polar terms have been shown to lie in that generalized Eisenstein jet space.
+This gives an exact replacement for numerical least-squares removal **for the one-parameter jet subspace just described**. It does not automatically remove every mixed divisor-log nuisance term in Monroe's §16.2. In fact, for
+\[
+B_{1,0}(m)=\sum_{d\mid m}d\log d,
+\]
+a direct exact calculation gives
+\[
+\bigl((T_2-3)^4B_{1,0}\bigr)(1)=-22\log2\ne0.
+\]
+Thus the full mixed nuisance family is not automatically killed by this fourth-power operator. The Hecke-jet separator is a genuine partial reduction, not yet a complete cutoff projector.
 
 ## 4. The precise theorem now isolated
 
@@ -143,7 +151,7 @@ P_{f,3}\,c_{\mathrm{can}}^{(j)}(0),
 \]
 and the limit is independent of the fitted nuisance coefficients. This is the exact, Hecke-equivariant version of the regularization comparison.
 
-The first-order part of (H) is already verified by the explicit \(\sigma_1(m)\log X\) divergence. The one-parameter divisor-log jets displayed in §3 are also annihilated exactly. What has **not** yet been established is that every higher-order nuisance term in Monroe's §16.2—including the full mixed divisor-log family and the \(X^rK(m)\log^i m\) terms—belongs to this same generalized Eisenstein jet space, with a remainder uniform in \(m\).
+The first-order part of (H) is already verified by the explicit \(\sigma_1(m)\log X\) divergence. The one-parameter divisor-log jets displayed in §3 are also annihilated exactly. The mixed divisor-log family is a stricter obstruction: the explicit counterexample above shows that it is not contained in the simple \(T_2=3\) jet space killed by \((T_2-3)^4\). What has **not** yet been established is the correct larger Hecke-stable nuisance module containing every higher-order term in Monroe's §16.2, including the mixed divisor-log and \(X^rK(m)\log^i m\) terms, together with a remainder uniform in \(m\).
 
 ## 5. Why the old cusp-truncation argument does not prove (H)
 
