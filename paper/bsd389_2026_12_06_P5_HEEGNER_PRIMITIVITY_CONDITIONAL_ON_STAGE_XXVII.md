@@ -29,7 +29,7 @@ The first anticyclotomic layer K_1/K has degree 5 and H_25=H_5K_1, with H_5∩K_
 T^3Q_0=Q_3-3Q_2+3Q_1-Q_0.
 \]
 
-The arithmetic inputs quoted in Scott Monroe, version 15 (3 December 2026), Theorem 7.4 and Proposition 7.5, are:
+The arithmetic inputs quoted in Scott Monroe, version 15 (3 December 2026), Theorem 7.4 and Proposition 7.5, are: Theorem 7.4 reports an exact SymPy identity in K_1, checked independently modulo the eight split primes 47, 181, 353, 379, 467, 487, 907, 977. Proposition 7.5 reports the one-dimensional relation space from 33 inert primes q≤1187, with stabilization by q=227.
 
 \[
 [5]R=T^3Q_0+P_1+2P_2,\qquad R\in E(K_1),
@@ -140,9 +140,16 @@ M/TM\hookrightarrow H^1(C_0).
 \tag{C1}
 \]
 
-The augmentation of y_∞ is the Kummer class of y_K=0. By (C1), y_∞ is zero in M/TM, so y_∞=TD for some D∈M. Under the ordinary Heegner hypotheses used here, the cited Howard/Kataoka–Sano argument gives the rank-one Selmer module, and Castella–Sano use its torsion-free rank-one property; only T-torsion-freeness is needed for uniqueness. Thus D is unique. Even if one does not invoke uniqueness, the contradiction in §4 applies to every D satisfying y_∞=TD.
+Write z_∞ for the Castella–Sano regularized norm-compatible Heegner class (for L=K and m=1, their Remark 3.8 identifies it with z_{K_∞}). At the augmentation, the level-zero regularization in the split case is
+\[
+z_K=(1-\sigma_{\mathfrak p}\alpha^{-1}-\sigma_{\bar{\mathfrak p}}\alpha^{-1}+\alpha^{-2})y_K
+=(1-\alpha^{-1})^2y_K=0,
+\]
+because H_1=K and y_K=0. Thus the image of z_∞ in H^1(C_0) is zero. Exactness of (C1) gives z_∞=TD for some D∈M.
 
-**Terminology correction.** The relevant theorem gives a torsion-free rank-one module; it should not be paraphrased as “free rank one” without an additional projectivity/reflexivity argument. The proof below does not need freeness. Also, do not identify this compact Greenberg Selmer module with a separately defined Pontryagin-dual Iwasawa module without an explicit duality comparison.
+For uniqueness, use only residual surjectivity: E(K)[5]=0, hence H^0(G_{K,S},E[5])=0 and therefore H^0(G_{K,S},T_5(E))=0. The coefficient exact sequence above then shows that multiplication by T is injective on H^1(G_{K,S},𝒯), and hence on its Selmer subgroup M. Thus D is unique. No rank-one or freeness assertion is needed for this division argument.
+
+The regularized class and its membership in M are supplied by Castella–Sano, §§3.1–3.2 and Proposition 3.3: their definition puts the Λ-adic Heegner points in the Greenberg Selmer group and proves norm compatibility.
 
 ## 4. Primitivity at the closed point (5,T)
 
@@ -152,7 +159,7 @@ Suppose, for contradiction, that
 D\in(5,T)M.
 \]
 
-Then D=5A+TB for some A,B∈M. Since y_∞=TD,
+Then D=5A+TB for some A,B∈M. Since z_∞=TD,
 
 \[
 T^3y_\infty=T^4D=5T^4A+T^5B.
@@ -179,13 +186,13 @@ Consequently, after applying the Λ-equivariant map Φ_1 and reducing modulo 5, 
 \boxed{D_{5,\mathbf Q(\sqrt{-11})}\notin(5,T)M.}
 \]
 
-This proves the requested p=5 augmentation primitivity conditional on the arithmetic inputs (A1) and the uniqueness assertion in Proposition 7.5. It uses no finiteness of Sha(E/K)[5^∞].
+This proves the requested p=5 augmentation primitivity conditional on the published arithmetic inputs (A1) and Proposition 7.5. The proof does not use finiteness of Sha(E/K)[5^∞]. It uses no finiteness of Sha(E/K)[5^∞].
 
 ## 5. What is and is not independently certified
 
 **Reproduced here:** the coordinate vectors, the quotient-line argument, the ring-class degree arithmetic, α mod 5 and α^{-2} mod 5, the lower-conductor trace factor a_5−2=−5, and the group-ring identity T^5∈5Z_5[C_5]. The formal verifier prints an explicit PASS for each of these.
 
-**Not independently reproduced:** the actual algebraic point R, the exact identity (A1) in K_1, the explicit coordinates of Q_0, and the 33-prime relation-space computation behind Proposition 7.5. Monroe’s version-15 manuscript attributes these to the unpublished Stage-XXVII verification archive and says the scripts are available from the author; the manuscript does not include the coordinates or scripts. The separate verification archive advertised for Sections 15–19 is not, by itself, evidence that Stage XXVII has been deposited.
+**Not independently reproduced:** the actual algebraic point R, the raw coordinates of R and Q_0 and the scripts behind the exact identity (A1); the 33-prime relation-space computation behind Proposition 7.5 is reported as reduction data but is not independently rerun here. Monroe’s version-15 manuscript attributes these to the unpublished Stage-XXVII verification archive and says the scripts are available from the author; the manuscript does not include the coordinates or scripts. The separate verification archive advertised for Sections 15–19 is not, by itself, evidence that Stage XXVII has been deposited.
 
 Accordingly the exact verdict is:
 
