@@ -113,7 +113,12 @@ a direct exact calculation gives
 \[
 \bigl((T_2-3)^4B_{1,0}\bigr)(1)=-22\log2\ne0.
 \]
-Thus the full mixed nuisance family is not automatically killed by this fourth-power operator. The Hecke-jet separator is a genuine partial reduction, not yet a complete cutoff projector.
+Thus the full mixed nuisance family is not automatically killed by this fourth-power operator. More precisely, writing \(m=2^r u\) with \(u\) odd, an exact divisor calculation gives
+\[
+(T_2-3)B_{1,0}(m)
+=2^{r+1}\log2\,\sigma_1(u).
+\]
+The defect is a 2-adic boundary term depending on \(v_2(m)\); repeated applications generate further boundary-supported sequences. This explains why the simple generalized-eigenvector argument does not close the mixed family. The Hecke-jet separator is a genuine partial reduction, not yet a complete cutoff projector.
 
 ## 4. The precise theorem now isolated
 
