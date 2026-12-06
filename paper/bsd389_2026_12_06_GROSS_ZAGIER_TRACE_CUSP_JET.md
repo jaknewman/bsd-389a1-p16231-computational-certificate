@@ -224,54 +224,78 @@ Equations (4), (7), and (13)–(14) give both cusp constants of the level-\(11\)
 
 ## 6. The second cusp after the \(N=389\) trace
 
-The second cusp of the **traced level-\(389\) family** is not obtained by simply applying the full Fricke matrix to \(F_u(389z)\). The correct operator is the Atkin–Lehner involution for the exact divisor \(N=389\) at level \(M=N\delta=4279\), followed by the trace.
+The second cusp of the **traced level-\(389\) family** must be computed with the full trace over the \(12\) cosets of \(\Gamma_0(4279)\) in \(\Gamma_0(389)\). It is not just one transformed cusp term.
 
-Let \(F_u(z)=\mathcal E_u(z)\Theta_K(z)\), \(\delta=11\), and \(G_u(z)=F_u(Nz)\). Choose an exact-divisor Atkin–Lehner matrix
+Let \(F_u(z)=\mathcal E_u(z)\Theta_K(z)\), of weight two and level \(11\), and \(G_u(z)=F_u(389z)\). Choose an exact-divisor Atkin–Lehner matrix at level \(M=389\cdot11\):
 \[
 W_N^{(M)}=
 \begin{pmatrix}Na&b\\Mc&Nd\end{pmatrix},
-\qquad Nad-\delta bc=1.
+\qquad Nad-11bc=1.
 \]
 For \(G_u(z)=F_u(Nz)\), the induced matrix on the argument of \(F_u\) is
 \[
-\begin{pmatrix}Na&b\\\delta c&d\end{pmatrix}\in\Gamma_0(\delta).
+\begin{pmatrix}Na&b\\11c&d\end{pmatrix}\in\Gamma_0(11).
 \]
-Using the weight-two slash action and the modularity of \(F_u\) on \(\Gamma_0(\delta)\), one obtains the exact identity
+The weight-two slash action therefore gives
 \[
 \boxed{G_u|_2W_N^{(M)}=N^{-1}F_u.}
 \tag{15}
 \]
-The trace intertwines this Atkin–Lehner action with the full Fricke action \(W_N^{(N)}\) at level \(N\). Since the trace is \(U_\delta\) in (2), and
+The trace intertwines the source exact-divisor Atkin–Lehner operator with the target Fricke operator. Thus the constant term at the target cusp \(0\) is \(N^{-1}\) times the constant term at infinity of \(\operatorname{Tr}_{N}^{N\cdot11}(F_u)\).
+
+The coset space is \(\mathbb P^1(\mathbf F_{11})\): one coset maps infinity to the infinity cusp of \(\Gamma_0(11)\), and the other \(11\) cosets map to its zero cusp. With the normalized cusp-zero scaling matrix, the latter differ by translations by \(j/11\). Summing these translations kills all nonconstant Fourier modes and contributes \(11\) times the cusp-zero constant. Therefore
 \[
-U_\delta f(z)=\frac1\delta\sum_{j\bmod\delta}f\!\left(\frac{z+j}{\delta}\right),
+\operatorname{CT}_\infty\operatorname{Tr}_{N}^{N\cdot11}(F_u)
+=C_\infty^{pre}(u;y)+11C_0^{pre}(u;y),
 \]
-we get
+where
 \[
-\widetilde\Phi_u|_2W_N^{(N)}
-=N^{-1}U_\delta F_u.
+C_\infty^{pre}(u;y)=\frac12e_u(0,y),\qquad
+C_0^{pre}(u;y)=-\frac12L(1+2u,\chi)y^u
 \]
-The constant term of \(U_\delta F_u\) at infinity is the constant term of \(F_u\) evaluated at \(y/\delta\). Hence
+are (4) and (13) before the \(N\)-trace. Consequently
 \[
 \boxed{
 C_0^{GZ}(u;y)
-=\operatorname{CT}_0\widetilde\Phi_u(y)
-=\frac{1}{2N}e_u\!\left(0,\frac y\delta\right).
+=\frac1{389}\left(C_\infty^{pre}(u;y)+11C_0^{pre}(u;y)\right).
 }
 \tag{16}
 \]
-Using (3) and then the Dirichlet \(L\)-functional equation,
+Equivalently, using (3) and the Dirichlet \(L\)-functional equation,
 \[
 \boxed{
-C_0^{GZ}(u;y)
-=\frac{1}{2\cdot389}\left[
-L(1+2u,\chi)y^u
--\left(\frac{\pi}{11}\right)^{2u}
-\Gamma(1+u)\Gamma(1-u)L(1-2u,\chi)y^{-u}
-\right].
+\begin{aligned}
+C_0^{GZ}(u;y)=\frac1{2\cdot389}\bigg[&
+\big(11^u-11\big)L(1+2u,\chi)y^u\\
+&-\left(\frac{\pi}{11}\right)^{2u}
+\Gamma(1+u)\Gamma(1-u)L(1-2u,\chi)(11y)^{-u}
+\bigg].
+\end{aligned}
 }
 \tag{17}
 \]
-Thus both cusp constants of the traced family at level \(389\) are exact: (4)/(7) at infinity and (17) at zero. The third derivative at zero is \(1/389\) times the polynomial in (7), with \(t=\log y\) in place of \(t=\log(389y)\).
+This is the second cusp constant of the traced family. Its third derivative is obtained exactly from (16), namely
+\[
+\left(C_0^{GZ}\right)^{(3)}(0;y)
+=\frac1{389}\left[
+P(\log(11y))-\frac{11}{2}Q(\log y)
+\right],
+\tag{18}
+\]
+where
+\[
+\begin{aligned}
+P(t)={}&4L^{(3)}(1,\chi)
+-\frac{L(1,\chi)}2(g_3+3g_1g_2+g_1^3)\\
+&+\left(6L^{(2)}(1,\chi)+\frac{3L(1,\chi)}2(g_2+g_1^2)\right)t\\
+&+\left(3L^{(1)}(1,\chi)-\frac{3L(1,\chi)g_1}{2}\right)t^2
++L(1,\chi)t^3,
+\\
+Q(t)={}&8L^{(3)}(1,\chi)+12L^{(2)}(1,\chi)t
++6L^{(1)}(1,\chi)t^2+L(1,\chi)t^3,
+\end{aligned}
+\]
+and \(g_1,g_2,g_3\) are defined in (6). This explicitly records the contribution of all \(12\) trace cosets.
 
 ## 7. What this closes
 
