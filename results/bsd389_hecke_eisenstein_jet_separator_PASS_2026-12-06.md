@@ -65,3 +65,17 @@ The same exact divisor calculation gives, for \(m=2^r u\) with \(u\) odd,
 (T_2-3)B_{1,0}(m)=2^{r+1}\log2\,\sigma_1(u).
 \]
 The reproducer checks this identity for \(1\le m\le100\). This is the explicit local boundary defect that must be incorporated in any larger nuisance module; it is not killed by the simple fourth-power Eisenstein-jet operator.
+
+
+## Prime-by-prime mixed-log boundary formula
+
+For a prime \(\ell\nmid389\), write \(m=\ell^r u\) with \((u,\ell)=1\). Exact divisor splitting gives
+\[
+\begin{aligned}
+(T_\ell-(1+\ell))B_{1,0}(m)
+&=\ell^{r+1}\log\ell\,\sigma_1(u),\\
+(T_\ell-(1+\ell))B_{0,1}(m)
+&=\log\ell\,\sigma_1(u).
+\end{aligned}
+\]
+The reproducer checks both identities for \(\ell=2,3,5\) and \(1\le m\le100\). This exhibits the local boundary cocycle responsible for the failure of the simple Eisenstein-jet annihilator on mixed divisor-log terms.
