@@ -72,7 +72,17 @@ More generally, consider the formal Eisenstein coefficient family
 \[
 A_m(u)=\sum_{d\mid m}d^{\,1-u}(m/d)^u.
 \]
-Its Hecke relation at \(2\) is
+For \(m=2^r m_0\) with \(m_0\) odd, the divisor sum is multiplicative in \(m\), and its local factor is
+\[
+A_{2^r}(u)=\sum_{a=0}^{r}2^{a(1-u)}2^{(r-a)u}.
+\]
+This geometric sum satisfies
+\[
+A_{2^{r+1}}(u)+2A_{2^{r-1}}(u)
+=\bigl(2^u+2^{1-u}\bigr)A_{2^r}(u)
+\quad(r\ge1),
+\]
+with the same relation at \(r=0\) interpreted by \(A_2(u)=2^u+2^{1-u}\). Multiplicativity then gives the formal Hecke relation
 \[
 T_2 A(u)=\bigl(2^u+2^{1-u}\bigr)A(u).
 \]
