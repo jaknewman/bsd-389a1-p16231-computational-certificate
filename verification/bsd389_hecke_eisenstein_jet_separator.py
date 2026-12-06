@@ -41,7 +41,7 @@ def eisenstein_jet(n: int, order: int):
 
 @lru_cache(None)
 def hecke_jet(n: int, order: int, power: int):
-    """Apply (T_2-3)^power to an exact coefficient sequence."""
+    """Apply (T_2-3)^power to a one-parameter Eisenstein jet."""
     if power == 0:
         return eisenstein_jet(n, order)
     return expand(
@@ -52,6 +52,33 @@ def hecke_jet(n: int, order: int, power: int):
             else 0
         )
         - 3 * hecke_jet(n, order, power - 1)
+    )
+
+
+@lru_cache(None)
+def mixed_divisor_log(n: int, a: int, b: int):
+    """Sum_{d|n} d (log d)^a (log(n/d))^b, exactly."""
+    return expand(
+        sum(
+            Integer(d) * log_form(d) ** a * log_form(n // d) ** b
+            for d in divisors(n)
+        )
+    )
+
+
+@lru_cache(None)
+def mixed_hecke(n: int, a: int, b: int, power: int):
+    """Apply (T_2-3)^power to a mixed divisor-log sequence."""
+    if power == 0:
+        return mixed_divisor_log(n, a, b)
+    return expand(
+        mixed_hecke(2 * n, a, b, power - 1)
+        + (
+            2 * mixed_hecke(n // 2, a, b, power - 1)
+            if n % 2 == 0
+            else 0
+        )
+        - 3 * mixed_hecke(n, a, b, power - 1)
     )
 
 
@@ -84,11 +111,17 @@ def main():
         for n in range(1, 51):
             assert hecke_jet(n, order, 4) == 0, (order, n)
 
+    # The full mixed divisor-log family is not killed by the same operator.
+    log2 = log_form(2)
+    mixed_obstruction = sp_expand = expand(mixed_hecke(1, 1, 0, 4))
+    assert expand(mixed_obstruction + 22 * log2) == 0
+
     print("E_F2_POINTS", point_count)
     print("A2_389A1", a2)
     print("T2_SIGMA1_EIGENVALUE", 3)
     print("EISENSTEIN_JETS_KILLED", "orders=0..3", "m=1..50")
-    print("HECKE_JET_SEPARATOR_FINITE_CHECK_PASS")
+    print("MIXED_JET_COUNTEREXAMPLE", "(T2-3)^4 B_1,0(1) = -22 log(2)")
+    print("HECKE_JET_SEPARATOR_FINITE_CHECK_PASS_WITH_MIXED_OBSTRUCTION")
 
 
 if __name__ == "__main__":
