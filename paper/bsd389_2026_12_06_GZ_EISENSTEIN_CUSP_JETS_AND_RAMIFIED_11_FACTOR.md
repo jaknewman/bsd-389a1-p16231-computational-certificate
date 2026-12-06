@@ -316,10 +316,10 @@ These are exactly the finite and archimedean factors stated in Monroe §§18–1
 4. The finite and archimedean ramified \(11\)-factors directly from Gross–Zagier's Fourier divisor sum.
 5. The exact central scalar \(\sqrt{11}/(8\pi^2)\) in the third-derivative Rankin pairing.
 
-**Still not proved here**
-1. The equivalence of Monroe's specific finite exponential cutoff with the canonical Hecke/cusp-corrected finite part.
-2. The geometric higher Gross–Zagier determinant comparison in Monroe Question 17.5.
-3. The arithmetic comparison Conjecture 17.4(b), which the manuscript itself identifies with BSD over \(K\).
+**Status after the canonical Hecke construction**
+1. The canonical coefficientwise Hecke/cusp-corrected finite part and its exact f-isotypic third-derivative identity are proved in paper/bsd389_2026_12_06_CANONICAL_RANKIN_HECKE_REGULARIZATION.md.
+2. The equivalence of Monroe's particular finite exponential cutoff with that canonical finite part remains unproved; it is unnecessary if the canonical regularization replaces the cutoff in the definition.
+3. The geometric higher Gross–Zagier determinant comparison in Monroe Question 17.5 and arithmetic comparison Conjecture 17.4(b) remain open; the latter is the BSD leading-term obstruction over \(K\).
 
 Thus the Eisenstein-definition and ramified-local-normalization gaps are closed; the global BSD conclusion is not yet established.
 
