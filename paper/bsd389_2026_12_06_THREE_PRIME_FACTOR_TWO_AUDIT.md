@@ -1,4 +1,4 @@
-# BSD 389a1 — exact factor-two audit of the first three-prime term
+# BSD 389a1 — exact normalization audit of the first three-prime term
 
 **Date:** 2026-12-06  
 **Source:** Monroe v15, Proposition 17.2, Theorem 18.4(iii), and §18.3.
@@ -24,9 +24,9 @@ It gives
 \[
 r(1)=1,\qquad r(11)=1
 \]
-when \(r(t)\) counts norm-\(t\) elements modulo \(\{\pm1\}\): for norm \(1\), the only classes are represented by \(\pm1\); for norm \(11\), by \(\pm\sqrt{-11}\).
+when \(r(t)\) counts norm-\(t\) elements modulo \(\{\pm1\}\): for norm \(1\), the class is represented by \(\pm1\); for norm \(11\), by \(\pm\sqrt{-11}\).
 
-Since \(11\mid n\), \(\delta(n)=2\). Theorem 18.4(iii) therefore gives the exact count
+Since \(11\mid n\), \(\delta(n)=2\). Theorem 18.4(iii) therefore gives
 \[
 \boxed{
 \#\{\gamma\in R_S/\{\pm1\}:
@@ -40,49 +40,51 @@ The local weights in Proposition 17.2 are
 \[
 \ell_2=2\log2,\qquad
 \ell_7=2\log7,\qquad
-\ell_{11}=\log11.
+\ell_{11}=v_{11}(n)\log11=\log11.
 \]
 Put \(L=\ell_2\ell_7\ell_{11}\). Numerically,
 \[
-3L=77.6228702332\ldots,\qquad
-6L=155.2457404664\ldots,\qquad
-12L=310.4914809329\ldots.
+L=12.9371450389\ldots,\quad
+6L=77.6228702332\ldots,\quad
+12L=155.2457404664\ldots.
 \]
 
-## 2. The internal factor-two conflict
+## 2. The apparent factor-two discrepancy is resolved
 
-The three relevant statements in v15 are:
-
-1. **Proposition 17.2:** the third-order contribution *of a pair* for \(|S|=3\) is printed as \(6L\).
-2. **Theorem 18.4(iii):** the number of classes \(\gamma\in R_S/\{\pm1\}\) at \((m,n)=(5447,154)\) is exactly \(2\).
-3. **§18.3:** at \(m=5447\), there are “two pairs, each contributing \(3L\),” hence the total is \(6L=155.25\); the stated \(0.58\%\) proportion is computed from this total.
-
-If the “pair” in Proposition 17.2 is each of the two classes counted in (1), its formula gives total \(2\cdot6L=12L\), not \(6L\). The exact count and the explicit coefficient example therefore disagree by a factor of \(2\).
-
-This is not a rounding issue: all three values above are exact multiples of the same logarithmic product.
-
-## 3. What can and cannot be concluded
-
-The coefficient \(6=3!\) is the raw Leibniz coefficient when three vanishing local factors have first derivatives \(\ell_2,\ell_7,\ell_{11}\):
+Proposition 17.2 gives the third-order contribution **per pair**
 \[
-\left.\frac{d^3}{ds^3}(F_2(s)F_7(s)F_{11}(s))\right|_{s=0}
+6L=6(2\log2)(2\log7)(\log11).
+\]
+Section 18.3 says that there are two pairs, each contributing
+\[
+3(2\log2)(2\log7)(2\log11).
+\]
+These expressions are identical, because
+\[
+3(2\log2)(2\log7)(2\log11)
+=6(2\log2)(2\log7)(\log11)
+=6L.
+\]
+The extra factor \(2\) inside the page-36 display is already accounted for by its writing \(2\log11\), whereas the local convention in Proposition 17.2 defines \(\ell_{11}=\log11\). It must not be inserted a second time.
+
+Using the exact pair count (1), the aggregate is
+\[
+2\cdot6L=12L=155.2457404664\ldots,
+\]
+which is precisely the value \(155.25\) reported in §18.3. The stated \(0.58\%\) proportion is therefore consistent with the exact count and the local normalization.
+
+## 3. Leibniz coefficient
+
+The coefficient \(6=3!\) is also the raw Leibniz coefficient when three vanishing local factors have first derivatives \(\ell_2,\ell_7,\ell_{11}\):
+\[
+\left.\frac{d^3}{ds^3}
+(F_2(s)F_7(s)F_{11}(s))\right|_{s=0}
 =6F_2'(0)F_7'(0)F_{11}'(0).
 \]
-But this alone does not determine whether the global Heegner-pair sum uses ordered pairs, unordered pairs, or a half-weighted symmetrization.
+The ramified factor at \(11\) has first derivative \(\log11\), not \(2\log11\). With this convention, Proposition 17.2, Theorem 18.4, and the explicit §18.3 example agree.
 
-There are exactly two consistent repairs at the level of the displayed data:
+## 4. Status
 
-- keep the §18.3 total \(6L\) and assign \(3L\) to each of the two classes counted by Theorem 18.4; or
-- keep \(6L\) as an ordered-pair weight, but insert an explicit factor \(1/2\) when passing to the symmetric Hecke-pairing sum.
+**Closed:** the first \(|S|=3\) coefficient at \((m,n,S)=(5447,154,\{2,7,11\})\) has no factor-two inconsistency. The exact pair count is \(2\); the per-pair weight is \(6\ell_2\ell_7\ell_{11}\); the aggregate is \(155.2457\ldots\).
 
-Alternatively, if Proposition 17.2 is intended literally per class in \(R_S/\{\pm1\}\), then §18.3 must be corrected to total \(12L\) and its percentage doubled to \(1.16\%\).
-
-The manuscript does not state the orientation/automorphism convention needed to choose among these possibilities. The discrepancy must be resolved from the original kernel and the exact definition of the pair-sum, not by choosing the numerically preferred value.
-
-## 4. Why this is a genuine BSD blocker
-
-Conjecture 17.4(a) requires the exact normalization of the kernel and its coefficientwise regularization. A factor \(2\) in the first nonzero \(|S|=3\) coefficient changes the f-isotypic third derivative and therefore the constant in the proposed arithmetic comparison. It cannot be absorbed silently into the period, regulator, or a fitted cusp correction.
-
-The correct next derivation is to start from the normalized local Euler factors in the original kernel, keep the full ordered correspondence, and then pass explicitly to the quotient by pair reversal. The resulting coefficient must be compared with (1) and the §18.3 example. Until that is done, the three-prime contribution is not normalized well enough to enter a proof of Conjecture 17.4(a).
-
-**Status:** exact inconsistency isolated; no choice of correction is asserted as proved.
+This check does not solve the global moduli interpretation in Question 17.5, nor the coefficientwise analytic regularization in Conjecture 17.4(a). It removes one possible normalization objection and confirms that the ramified-\(11\) convention must be preserved exactly.
