@@ -60,16 +60,31 @@ u\otimes Q_D\longmapsto Q_D^\vee(Q_D)\,u=u.
 \]
 This is an integral contraction. It is the natural way to remove the rank-one twist factor from any rank-three derived Heegner/determinant class over \(K\).
 
-At the level of height pairings, the \(+1\) and \(-1\) eigenspaces are orthogonal and the absolute Néron–Tate height is field-invariant. Consequently
+At the level of the **base-change-invariant** Néron–Tate height, the \(+1\) and \(-1\) eigenspaces are orthogonal, so
 \[
-\operatorname{Reg}_K(E)=
+\operatorname{Reg}^{\rm abs}_K(E)=
 \operatorname{Reg}_{\mathbf Q}(E)\operatorname{Reg}_{\mathbf Q}(E^D).
+\]
+The regulator in the standard BSD formula uses the non-normalized height; over a degree-two field it is multiplied by \([K:\mathbf Q]^r=2^3\), since \(r=3\). Hence
+\[
+\boxed{
+\operatorname{Reg}^{\rm BSD}_K(E)
+=8\operatorname{Reg}_{\mathbf Q}(E)\operatorname{Reg}_{\mathbf Q}(E^D).
+}
 \]
 The discriminant-normalized BSD period is
 \[
-\Omega_{E/K}^{BSD}=\frac12\Omega_E^{BSD}\Omega_{E^D}^{BSD}.
+\Omega_{E/K}^{\rm BSD}=\frac12\Omega_E^{\rm BSD}\Omega_{E^D}^{\rm BSD}.
 \]
-Thus contraction by \(Q_D^\vee\) removes exactly the rank-one regulator factor; no irrational \(\sqrt{11}\) remains.
+Consequently
+\[
+\boxed{
+\Omega_{E/K}^{\rm BSD}\operatorname{Reg}^{\rm BSD}_K(E)
+=4\,\Omega_E^{\rm BSD}\operatorname{Reg}_{\mathbf Q}(E)
+\,\Omega_{E^D}^{\rm BSD}\operatorname{Reg}_{\mathbf Q}(E^D).
+}
+\]
+The integral contraction by \(Q_D^\vee\) removes the rank-one Mordell–Weil determinant factor, but it does not remove the factor \(2^3\) in the BSD regulator normalization.
 
 ## 3. Analytic leading term contracts in the same way
 
@@ -128,3 +143,15 @@ The following are now closed exactly:
 - integral determinant-line decomposition of the Mordell–Weil lattices.
 
 The remaining global obstruction is one theorem: the **primitive integral rank-two derived zeta element** (or an equivalent rank-two Euler-system / Perrin–Riou leading-term comparison) for \(389a1/\mathbf Q\). This is the point at which the global Sha finiteness problem remains genuinely open. No further archimedean or small-prime calculation can replace it.
+
+
+## Normalization audit addendum (2026-12-06)
+
+The raw complex-place volume and the discriminant-normalized BSD period are different:
+\[
+\Omega_{\infty}(E/K)=\frac{\sqrt{11}}2\Omega_E^{BSD}\Omega_{E^D}^{BSD},
+\qquad
+\Omega_{E/K}^{BSD}=\frac{\Omega_{\infty}(E/K)}{\sqrt{11}}
+=\frac12\Omega_E^{BSD}\Omega_{E^D}^{BSD}.
+\]
+For the standard non-normalized BSD regulator over \(K\), the height pairing is twice the base-change-invariant pairing; in rank three this multiplies the regulator by \(2^3\). Therefore the product of the BSD period and BSD regulator is four times the product of the two rational-field period-regulator products. Any use of Monroe v15, Conjecture 17.4(b), must reconcile its displayed factor 2 and its undefined \(\Omega_{E/K}\) convention with this normalization before asserting the arithmetic leading-term identity.
