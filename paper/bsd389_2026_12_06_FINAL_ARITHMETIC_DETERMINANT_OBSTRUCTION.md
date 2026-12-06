@@ -163,3 +163,11 @@ and a proved archimedean reciprocity identifying their rational normalizations w
 The p-adic comparison must control the *finite* Sha Fitting ideal, not only the rational Selmer corank or a primitive Mordell–Weil line. The archimedean comparison must be established independently of BSD, not inferred from the conjectural arithmetic side.
 
 **Final verdict:** the global Mordell–Weil determinant, its real Néron–Tate norm, the rank-three lattice index-one decomposition, and the primitive strict Selmer shadows are already constructed. The remaining work is not to construct another MW wedge. It is to prove the derived coefficient \(c_p^{DR}\) has the correct nonzero integral valuation uniformly in p, and to establish the higher Gross–Zagier archimedean reciprocity (including the coefficientwise identification of the original per-pair kernel). These are the exact unresolved BSD-level statements. No global Sha finiteness or complete BSD proof is claimed.
+
+
+## 8. Local archimedean special function now exact (2026-12-06)
+
+The local trilogarithmic Green function \(g_2\) is no longer an open special-function identity. Its closed form has been proved exactly from the hypergeometric differential equation and the \(O(u^{-2})\) boundary condition; see
+paper/bsd389_2026_12_06_EXACT_TRILOGARITHMIC_GREEN_PROOF.md.
+
+The remaining archimedean obstruction is therefore strictly global: construct the arithmetic/derived pairing independently of \(L\)-functions and prove that the complete sum of the now-explicit local terms (including the finite and three-prime terms) equals the Néron–Tate determinant. The paper's own §11.3 explains why products of derived divisors and the ordinary higher-Chow regulator do not supply this central comparison. This global comparison is the rank-two higher Gross–Zagier statement, equivalent here to the BSD leading-term identity after the rank-one twist is removed.
