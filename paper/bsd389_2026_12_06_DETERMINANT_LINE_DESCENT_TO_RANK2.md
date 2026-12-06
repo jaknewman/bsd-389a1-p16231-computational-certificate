@@ -122,6 +122,12 @@ for every prime \(p\), compatible under change of \(p\), such that:
 
 The first two properties, together with the determinant-line comparison, would determine the finite Selmer quotient and hence the exact order of \(\Sha(E/\mathbf Q)[p^\infty]\) at every \(p\) (in this example the numerical BSD prediction is order one). Compatibility with the real regulator would give the exact rank-two BSD leading-term formula. Since the rank-one twist is already controlled by Gross–Zagier–Kolyvagin, this would close the global BSD formula over \(K\) as well.
 
+For clarity, if (B_F=|Sha(F)|prod_v c_v/|E(F)_{m tors}|^2), the standard BSD conventions above imply, **conditional on the BSD leading-term formulas for all three fields**,
+[
+oxed{B_K=rac14 B_{mathbf Q}(E)B_{mathbf Q}(E^D).}
+]
+Indeed (Omega_{E/K}^{BSD}=rac12Omega_E^{BSD}Omega_{E^D}^{BSD}) and (operatorname{Reg}^{BSD}_K=8operatorname{Reg}_{mathbf Q}(E)operatorname{Reg}_{mathbf Q}(E^D)), so the period-regulator product over (K) is four times the product over (mathbf Q). This is a conditional consequence of the standard normalization, not an unconditional comparison of the Sha/Tamagawa/torsion factors.
+
 ## 5. What the p=5 result contributes
 
 The previously proved p=5 specialization
@@ -134,13 +140,13 @@ This supplies a genuine p=5 non-divisibility test compatible with the rank-two d
 
 ## 6. Final status
 
-The following are now closed exactly:
-- archimedean BSD period normalization;
+The following components are now closed exactly:
+- archimedean BSD period normalization, distinguishing raw complex volume from the discriminant-normalized BSD period;
 - exact trilogarithmic Green function;
-- two-cusp Eisenstein subtraction and ramified factor at 11;
-- canonical analytic order-three projection;
-- restriction-of-scalars Mordell–Weil index \(1\);
-- integral determinant-line decomposition of the Mordell–Weil lattices.
+- the ramified factor at 11 and the first three-prime coefficient normalization;
+- the canonical Gross–Zagier trace Eisenstein family and its level-11 cusp jets.
+
+The coefficientwise identification of Monroe's Mellin finite part with the traced family is **not** yet closed. Nor is the arithmetic higher Gross–Zagier comparison.
 
 The remaining global obstruction is one theorem: the **primitive integral rank-two derived zeta element** (or an equivalent rank-two Euler-system / Perrin–Riou leading-term comparison) for \(389a1/\mathbf Q\). This is the point at which the global Sha finiteness problem remains genuinely open. No further archimedean or small-prime calculation can replace it.
 
