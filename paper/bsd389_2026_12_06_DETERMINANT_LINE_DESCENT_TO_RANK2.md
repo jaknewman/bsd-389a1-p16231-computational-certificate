@@ -122,11 +122,22 @@ for every prime \(p\), compatible under change of \(p\), such that:
 
 The first two properties, together with the determinant-line comparison, would determine the finite Selmer quotient and hence the exact order of \(\Sha(E/\mathbf Q)[p^\infty]\) at every \(p\) (in this example the numerical BSD prediction is order one). Compatibility with the real regulator would give the exact rank-two BSD leading-term formula. Since the rank-one twist is already controlled by Gross–Zagier–Kolyvagin, this would close the global BSD formula over \(K\) as well.
 
-For clarity, if (B_F=|Sha(F)|prod_v c_v/|E(F)_{m tors}|^2), the standard BSD conventions above imply, **conditional on the BSD leading-term formulas for all three fields**,
-[
-oxed{B_K=rac14 B_{mathbf Q}(E)B_{mathbf Q}(E^D).}
-]
-Indeed (Omega_{E/K}^{BSD}=rac12Omega_E^{BSD}Omega_{E^D}^{BSD}) and (operatorname{Reg}^{BSD}_K=8operatorname{Reg}_{mathbf Q}(E)operatorname{Reg}_{mathbf Q}(E^D)), so the period-regulator product over (K) is four times the product over (mathbf Q). This is a conditional consequence of the standard normalization, not an unconditional comparison of the Sha/Tamagawa/torsion factors.
+For clarity, if
+\[
+B_F=\frac{|\Sha(F)|\prod_v c_v}{|E(F)_{\rm tors}|^2},
+\]
+the standard BSD conventions above imply, **conditional on the BSD leading-term formulas for all three fields**,
+\[
+\boxed{B_K=\frac14 B_{\mathbf Q}(E)B_{\mathbf Q}(E^D).}
+\]
+Indeed
+\[
+\Omega_{E/K}^{BSD}=\frac12\Omega_E^{BSD}\Omega_{E^D}^{BSD},
+\qquad
+\operatorname{Reg}^{BSD}_K
+=8\operatorname{Reg}_{\mathbf Q}(E)\operatorname{Reg}_{\mathbf Q}(E^D),
+\]
+so the period-regulator product over \(K\) is four times the product over \(\mathbf Q\). This is a conditional consequence of the standard normalization, not an unconditional comparison of the Sha/Tamagawa/torsion factors.
 
 ## 5. What the p=5 result contributes
 
