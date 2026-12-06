@@ -164,7 +164,14 @@ Then the Dirichlet series of the corrected weights, initially in its half-plane 
 }
 \tag{4.2}
 \]
-This follows by writing \(n=11^v n'\), summing the geometric series in v, and using the divisor definition of \(\sigma_0\). Formula (4.2) supplies a meromorphic continuation in z and s, including the corrected 11-factor; it avoids reverting to the superseded uncorrected factor.
+This follows by writing \(n=11^v n'\), summing the geometric series in v, and using the divisor definition of \(\sigma_0\). Formula (4.2) supplies a meromorphic continuation in z and s, including the corrected 11-factor; it avoids reverting to the superseded uncorrected factor. As a local check, for n=22 one has \(\chi(2)=-1\), hence
+\[
+\sigma(22,s)=(2^s-2^{-s})(11^s+11^{-s}),
+\qquad
+\sigma(22,0)=0,quad
+\sigma'(22,0)=4\log 2,
+\]
+which is exactly the corrected n=22 contribution reported in §19.
 
 ## 5. Candidate canonical regularization
 
