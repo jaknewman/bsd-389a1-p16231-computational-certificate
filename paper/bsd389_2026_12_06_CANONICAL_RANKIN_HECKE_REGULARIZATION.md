@@ -1,7 +1,7 @@
 # BSD 389a1 — canonical Rankin normalization and Hecke-regularized third projection
 
 **Date:** 2026-12-06  
-**Scope:** close the analytic third-derivative identity for a canonical cusp-corrected/Hecke-regularized definition of the pair kernel. This replaces the unproved finite exponential cutoff as the definition of the archimedean finite part. It does **not** prove the arithmetic determinant comparison or global BSD.
+**Scope:** construct a canonical cusp-corrected/Hecke holomorphic projection and compute its exact Rankin pairing. This is a new canonical regularization; it is not yet identified coefficient by coefficient with the specific per-pair pairing of Monroe v15 Definition 17.3 / Section 16 cutoff. It does **not** prove the arithmetic determinant comparison or global BSD.
 
 ## 1. Exact Rankin normalization
 
@@ -291,7 +291,7 @@ Define the canonical third-order pair coefficient to be the coefficient (4.1), w
 }
 \tag{6.1}
 \]
-Thus the analytic identity of Conjecture 17.4(a) is proved for the **canonical Hecke/cusp-corrected regularization**.
+Thus the Rankin identity is proved for the newly defined **canonical Hecke/cusp-corrected holomorphic projection**. This does **not** yet prove Monroe v15 Conjecture 17.4(a) as stated for the per-pair object \(\widehat h^{(3)}(c_f)\): the coefficientwise theorem identifying Definition 17.3 (including its finite local terms, ramified-11 signs, complete theta factor, three-prime terms and cusp constants) with the integral (4.1) has not been supplied. The finite-cutoff equivalence is one possible route, but an independent direct coefficientwise identification would also suffice.
 
 There is one deliberate scope distinction. Monroe's published numerical procedure uses a one-cusp exponential cutoff \(e^{-n/X_0}\) and fitted nuisance terms. That finite-\(X_0\) procedure is not automorphic. This note does not claim that its limit equals (4.1). It replaces that procedure by the canonical automorphic finite part. If one insists on retaining the original cutoff as the definition, the coefficientwise limit theorem comparing it to (4.1) is still required.
 
