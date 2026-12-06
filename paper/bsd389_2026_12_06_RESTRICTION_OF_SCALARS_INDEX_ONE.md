@@ -87,25 +87,38 @@ Therefore none of the seven nonzero classes is 2-divisible. Since the quotient i
 The exact SymPy certificate was executed successfully and is committed as
 verification/bsd389_resof2_index_exact.py.
 
-## 4. BSD regulator consequence
+## 4. Regulator normalization consequence
 
-The absolute Néron–Tate height is invariant under field extension. The \(+1\) and \(-1\) eigenspaces are orthogonal, so the index-one result gives
+The base-change-invariant (absolute) Néron–Tate height is field-invariant. The \(+1\) and \(-1\) eigenspaces are orthogonal, so the index-one result gives
 \[
-\boxed{\operatorname{Reg}_K(E)=
-\operatorname{Reg}_{\mathbf Q}(E)\operatorname{Reg}_{\mathbf Q}(E^{-11}).}
+\boxed{
+\operatorname{Reg}^{\rm abs}_K(E)=
+\operatorname{Reg}_{\mathbf Q}(E)
+\operatorname{Reg}_{\mathbf Q}(E^{-11}).
+}
 \]
-Together with the discriminant-normalized period identity
+The standard BSD regulator uses the non-normalized height. Over the degree-two field \(K\), every entry of the rank-three height matrix is multiplied by \(2\), hence its determinant by \(2^3=8\):
 \[
-\Omega_{E/K}^{BSD}=\frac12\Omega_E^{BSD}\Omega_{E^{-11}}^{BSD}
+\boxed{
+\operatorname{Reg}^{\rm BSD}_K(E)=
+8\operatorname{Reg}_{\mathbf Q}(E)
+\operatorname{Reg}_{\mathbf Q}(E^{-11}).
+}
 \]
-and
+The discriminant-normalized period is
 \[
-\frac{L'''(E/K,1)}{3!}
-=\frac{L''(E,1)}{2!}L'(E^{-11},1),
+\Omega_{E/K}^{BSD}=\frac12\Omega_E^{BSD}\Omega_{E^{-11}}^{BSD}.
 \]
-the BSD arithmetic quotients satisfy
-\[
-\boxed{B_K=2B_{\mathbf Q}(E)B_{\mathbf Q}(E^{-11}).}
-\]
+Thus the period-regulator product over \(K\) is four times the product of the two rational-field period-regulator products.
 
-This closes the Mordell–Weil lattice-index ambiguity. The remaining global obstruction is the rank-two Sha/BSD statement for \(E/\mathbf Q\), not an archimedean normalization.
+If
+\[
+B_F=\frac{|\Sha(F)|\prod_v c_v}{|E(F)_{\rm tors}|^2},
+\]
+then the three BSD leading-term formulas, **if all hold**, imply
+\[
+\boxed{B_K=\frac14 B_{\mathbf Q}(E)B_{\mathbf Q}(E^{-11}).}
+\]
+This is a conditional consequence of the standard BSD normalization. It is not an unconditional comparison of the Sha, Tamagawa, or torsion factors. In particular, the earlier factor \(2\) would correspond to using the base-change-invariant regulator in place of the standard BSD regulator and must not be called the standard BSD quotient relation.
+
+This closes the Mordell–Weil lattice-index ambiguity and fixes the regulator scaling. It does not prove the rank-two Sha/BSD statement for \(E/\mathbf Q\), nor the higher Gross–Zagier arithmetic comparison.
