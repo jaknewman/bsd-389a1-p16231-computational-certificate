@@ -192,3 +192,31 @@ where \(H(T)=2\widehat h_E(T)\). Polarization gives
 The height argument is functorial under base extension, so it applies to the \(K\)-rational basis \(P_1,P_2,S\). Consequently the iterated boundaries of the moving K3 family recover the entire rank-three Néron–Tate matrix and its determinant.
 
 This is the strongest arithmetic part already obtained from the K3 construction: its boundary regulator recovers the quadratic height independently of \(\Sha\). The remaining theorem is to show that the **full** relative regulator (all finite boundaries plus the real trilogarithmic current) is exactly Monroe's complete third-order pair sum, not merely that one iterated boundary recovers the height quadratic form.
+
+
+## 8. Exact iterated-integral shape of the archimedean regulator
+
+The proved differential identity for the trilogarithmic kernel, with \(x=1/u\), is
+\[
+\boxed{
+g_2(u)
+=
+-\int_0^{1/u}\operatorname{Li}_2(-t)\,d\log(1+t).
+}
+\tag{8.1}
+\]
+Indeed \(g_2(1/x)=F(x)\), \(F(0)=0\), and
+\[
+F'(x)=-\frac{\operatorname{Li}_2(-x)}{1+x}.
+\]
+Equation (8.1) is a weight-three iterated regulator: a weight-two dilogarithmic class is integrated against a weight-one logarithmic differential.
+
+This is structurally compatible with (1.2):
+\[
+\Xi_R=p_1^*\kappa_R\cup p_2^*\{V\},
+\qquad
+\kappa_R=\{V,\phi^*w_R\}.
+\]
+The remaining archimedean calculation is now specific: under the Heegner-pair parameter \(t\), identify the real regulator of \(\kappa_R\) with \(\operatorname{Li}_2(-t)\), identify the second-factor K1 regulator with \(d\log(1+t)\), and verify the endpoint/boundary terms. If these identifications hold, the regulator of the explicit K3 symbol gives exactly \(g_2\), not merely a function with the same differential equation.
+
+This is a concrete regulator computation still to be carried out; (8.1) alone does not establish that the modular-symbol regulator has the required parameterization.
