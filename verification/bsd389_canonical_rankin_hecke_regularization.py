@@ -59,9 +59,7 @@ assert sp.simplify(C1 - A0*q/(2*N)) == 0
 scale = sqrt11/(2*pi)
 scaled_C1 = sp.expand(scale * C1.subs(A0, pi/sqrt11))
 log_y_coefficient = sp.diff(scaled_C1, Y)
-assert sp.simplify(log_y_coefficient - 1/N) == 0
-# q=2Y+constant, so coefficient of log(y) is 2*1/(4N)=1/(2N).
-assert sp.simplify(log_y_coefficient/2 - 1/(2*N)) == 0
+assert sp.simplify(log_y_coefficient - 1/(2*N)) == 0
 
 # The two-cusp old-Eisenstein matrix and its inverse are exact.
 Cmat = sp.Matrix([[1, N**-2], [1, 1]])
