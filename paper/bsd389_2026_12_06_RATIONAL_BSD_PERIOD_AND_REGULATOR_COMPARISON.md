@@ -1,41 +1,34 @@
 # BSD 389a1 — rational BSD period and regulator normalization over Q(sqrt(-11))
 
 **Date:** 2026-12-06  
-**Scope:** compute the discriminant-normalized BSD volume and the exact regulator comparison under the restriction-of-scalars isogeny. This is an exact normalization result, not a proof of finiteness of Sha.
+**Scope:** exact archimedean volume and regulator comparison under restriction of scalars. The Mordell–Weil lattice index is now proved to be one; see paper/bsd389_2026_12_06_RESTRICTION_OF_SCALARS_INDEX_ONE.md.
 
-## 1. The BSD volume is not the raw complex area
+## 1. Discriminant-normalized BSD volume
 
-Let \(K=\mathbf Q(\sqrt{-11})\), so \(|\operatorname{disc}K|=11\). For a globally minimal Néron differential \(\omega_E\), the BSD volume factor over a number field contains
+Let \(K=\mathbf Q(\sqrt{-11})\), so \(|\operatorname{disc}K|=11\). The BSD volume over a number field contains the global factor \(|\operatorname{disc}K|^{-1/2}\). At the unique complex place the standard measure is twice the area measure \((i/2)\omega_E\wedge\overline{\omega_E}\). Since the model is globally minimal over \(K\),
 \[
-|\operatorname{disc}K|^{-1/2}
-\int_{E(K_\infty)}|\omega_E|_\infty.
-\]
-At the unique complex place, the standard complex measure is \(|\omega_E\wedge\overline{\omega_E}|\), i.e. twice the area measure \((i/2)\omega_E\wedge\overline{\omega_E}\). Therefore
-\[
-\boxed{
 \Omega_{E/K}^{BSD}
 =
 \frac{2}{\sqrt{11}}
 \int_{E(\mathbf C)}\frac{i}{2}\omega_E\wedge\overline{\omega_E}.
-}
 \]
-The factor \(11^{-1/2}\) is essential. The raw complex area alone is not the BSD volume.
+The raw complex area alone is not the BSD volume.
 
-Write the period lattice of \(E=389a1\) as \((\Omega_E^+,\Omega_E^-)\), with \(\Omega_E^-\) purely imaginary and positive absolute value. Then
+Write the period lattice as \((\Omega_E^+,\Omega_E^-)\), with \(\Omega_E^-\) purely imaginary. Then
 \[
 \int_{E(\mathbf C)}\frac{i}{2}\omega_E\wedge\overline{\omega_E}
 =\Omega_E^+|\Omega_E^-|.
 \]
-Both \(E\) and its \(-11\)-twist have positive minimal discriminant, hence two real components. The real BSD periods are
+Both \(E\) and its \(-11\)-twist have positive minimal discriminant, hence two real components. The twisting isomorphism satisfies
+\[
+\phi^*\omega_E=i\sqrt{11}\,\omega_{E^{-11}},
+\]
+so
 \[
 \Omega_E^{BSD}=2\Omega_E^+,\qquad
-\Omega_{E^{-11}}^{BSD}=\frac{2|\Omega_E^-|}{\sqrt{11}},
+\Omega_{E^{-11}}^{BSD}=\frac{2|\Omega_E^-|}{\sqrt{11}}.
 \]
-because the twisting isomorphism satisfies
-\[
-\phi^*\omega_E=i\sqrt{11}\,\omega_{E^{-11}}.
-\]
-It follows that
+Therefore
 \[
 \boxed{
 \Omega_{E/K}^{BSD}
@@ -43,46 +36,27 @@ It follows that
 =\frac12\Omega_E^{BSD}\Omega_{E^{-11}}^{BSD}.
 }
 \]
-This is the rational normalization required by Artin formalism. The earlier formula with \(\sqrt{11}/2\) was the raw complex area relation and omitted the global discriminant factor; it is not the BSD volume relation.
+The earlier \(\sqrt{11}/2\) relation was for the raw complex area and omitted the global discriminant factor. It is not the BSD volume relation.
 
-The discriminant factor in the BSD volume is stated in Brian Conrad's notes, formula (6.3), with the factor \(2\) at complex places explicitly specified. <Cite refs={["turn846800view0","turn846800view1"]}/>
+The discriminant factor and complex-place factor \(2\) are given in Brian Conrad's notes, formula (6.3). <Cite refs={["turn846800view0","turn846800view1"]}/>
 
-## 2. Restriction-of-scalars isogeny and regulator
+## 2. Exact regulator factorization
 
-Let \(A=\operatorname{Res}_{K/\mathbf Q}E\). The twisting isomorphism \(\phi:E^{-11}\to E\) defines a \(\mathbf Q\)-isogeny
+The restriction-of-scalars isogeny
 \[
-\Psi:E\times E^{-11}\longrightarrow A,\qquad
-(P,Q)\longmapsto P+\phi(Q).
+\Psi:E\times E^{-11}\longrightarrow\operatorname{Res}_{K/\mathbf Q}E
 \]
-Over \(K\), since \(\phi^\sigma=[-1]\phi\), this is
+has image on rational points \(E(\mathbf Q)+\phi(E^{-11}(\mathbf Q))\). The exact Mordell–Weil index is now proved to be one:
 \[
-(P,Q)\longmapsto(P+\phi(Q),P-\phi(Q)).
+[E(K):E(\mathbf Q)+\phi(E^{-11}(\mathbf Q))]=1.
 \]
-Its kernel is \(E[2]\), its degree is \(4\), and its dual satisfies
-\[
-\widehat\Psi\Psi=[2],\qquad \Psi\widehat\Psi=[2].
-\]
-In particular, the cokernel on Mordell–Weil groups is killed by \(2\).
+The proof uses the Cremona all-generators rows for \(389a1\) and \(47069h1\), the dual-isogeny relation \(\widehat\Psi\Psi=[2]\), and seven exact 2-divisibility exclusions. See the dedicated proof note.
 
-Let
-\[
-I=\left[E(K):
-E(\mathbf Q)+\phi(E^{-11}(\mathbf Q))\right]
-\]
-on the free parts. Since \(E(K)\) has rank \(3=2+1\), this is finite and \(I\mid 2^3\), so \(I\in\{1,2,4,8\}\).
-
-The \(+1\) and \(-1\) eigenspaces of complex conjugation are orthogonal for the Néron–Tate pairing. For \(P\in E(\mathbf Q)\) and \(Q\in E^{-11}(\mathbf Q)\),
-\[
-\langle P,\phi(Q)\rangle_K
-=\langle P^\sigma,\phi(Q)^\sigma\rangle_K
-=-\langle P,\phi(Q)\rangle_K=0.
-\]
-The absolute Néron–Tate height is invariant under extension of the ground field: for \(P\in E(\mathbf Q)\), \(\widehat h_K(P)=\widehat h_{\mathbf Q}(P)\). The same holds for twist points transported by \(\phi\), since \(\phi\) is an isomorphism over \(K\). Thus the height matrix on the sublattice \(E(\mathbf Q)\oplus E^{-11}(\mathbf Q)\) is block diagonal with blocks \(H_E\) and \(H_{E^{-11}}\). Its determinant is \(\operatorname{Reg}_{\mathbf Q}(E)\operatorname{Reg}_{\mathbf Q}(E^{-11})\). Passing to the full lattice of index \(I\) gives
+The absolute Néron–Tate height is invariant under extension of the ground field. The \(+1\) and \(-1\) eigenspaces of complex conjugation are orthogonal. Since the index is one, the height matrix on \(E(K)\) is block diagonal with the rank-two \(E(\mathbf Q)\) height matrix and the rank-one \(E^{-11}(\mathbf Q)\) height. Thus
 \[
 \boxed{
 \operatorname{Reg}_{K}(E)
 =
-\frac{1}{I^2}
 \operatorname{Reg}_{\mathbf Q}(E)
 \operatorname{Reg}_{\mathbf Q}(E^{-11}).
 }
@@ -94,7 +68,7 @@ The quadratic factorization gives
 \[
 L(E/K,s)=L(E,s)L(E^{-11},s).
 \]
-Since the analytic ranks are \(2\) and \(1\), respectively,
+Since the analytic ranks are \(2\) and \(1\),
 \[
 \boxed{
 \frac{L'''(E/K,1)}{3!}
@@ -105,38 +79,29 @@ Since the analytic ranks are \(2\) and \(1\), respectively,
 Combining this with the period and regulator identities,
 \[
 \boxed{
-\Omega_{E/K}^{BSD}\operatorname{Reg}_K(E)
+\Omega_{E/K}^{BSD}\operatorname{Reg}_{K}(E)
 =
-\frac{1}{2I^2}
+\frac12
 \left(\Omega_E^{BSD}\operatorname{Reg}_{\mathbf Q}(E)\right)
 \left(\Omega_{E^{-11}}^{BSD}\operatorname{Reg}_{\mathbf Q}(E^{-11})\right).
 }
 \]
-Thus the archimedean and regulator normalizations over \(K\) reduce exactly to the product of the rank-two and rank-one normalizations over \(\mathbf Q\), with a single finite index \(I\), a power of \(2\).
-
-Equivalently, if \(B_F\) denotes the arithmetic BSD quotient \(\#\Sha(F)\prod c_v/\#E(F)_{\rm tors}^2\), the rank-three BSD formula over \(K\) is equivalent to
+Consequently the arithmetic BSD quotients must satisfy
 \[
 \boxed{
-B_K=2I^2 B_{\mathbf Q}(E)\,B_{\mathbf Q}(E^{-11}).
+B_K=2B_{\mathbf Q}(E)\,B_{\mathbf Q}(E^{-11}),
 }
 \]
-The isogeny has degree \(4\), so the odd-primary comparisons are isomorphisms; the remaining isogeny discrepancy is \(2\)-primary.
+where \(B_F=\#\Sha(F)\prod c_v/\#E(F)_{\rm tors}^2\).
 
-## 4. Consequence for the global objective
+## 4. Global consequence
 
-The archimedean normalization is now rational and exact:
-\[
-\Omega_{E/K}^{BSD}=\frac12\Omega_E^{BSD}\Omega_{E^{-11}}^{BSD}.
-\]
-The rank-three regulator is also reduced exactly to the product of the rank-two and rank-one regulators, up to \(I^2\).
+The archimedean volume, the Mordell–Weil regulator, and the restriction-of-scalars lattice index are now all fixed exactly. The rank-three BSD leading term over \(K\) is reduced to the product of the rank-two BSD leading term for \(E/\mathbf Q\) and the rank-one leading term for \(E^{-11}/\mathbf Q\), with the explicit rational factor \(2\) in the arithmetic quotient.
 
-The remaining global arithmetic obstruction is therefore not an archimedean period or a new real metric. It is:
-1. the rank-two BSD/Sha statement for \(E/\mathbf Q\);
-2. the finite \(2\)-isogeny index \(I\) and the associated \(2\)-primary Sha/torsion/Tamagawa comparison.
-
-The rank-one twist \(E^{-11}/\mathbf Q\) is the classical Gross–Zagier–Kolyvagin case. No further archimedean kernel computation can by itself prove the missing rank-two Sha finiteness.
+The rank-one twist is the classical Gross–Zagier–Kolyvagin case. The remaining global obstruction is the rank-two BSD/Sha finiteness statement for \(E=389a1\) over \(\mathbf Q\). The archimedean calculation cannot prove that arithmetic finiteness statement.
 
 ## References
 
-- Brian Conrad, *Néron models, Tamagawa factors, and Tate–Shafarevich groups*, §6, especially (6.2)–(6.3), for the discriminant-normalized BSD volume.
-- The explicit \(\mathbf Q\)-isogeny \(\Psi:E\times E^{-11}\to\operatorname{Res}_{K/\mathbf Q}E\) and differential scaling \(\phi^*\omega_E=i\sqrt{11}\omega_{E^{-11}}\).
+- Brian Conrad, *Néron models, Tamagawa factors, and Tate–Shafarevich groups*, §6, especially (6.2)–(6.3).
+- John Cremona, ecdata, all-generators data for 389a1 and 47069h1.
+- Exact restriction-of-scalars index proof in paper/bsd389_2026_12_06_RESTRICTION_OF_SCALARS_INDEX_ONE.md.
