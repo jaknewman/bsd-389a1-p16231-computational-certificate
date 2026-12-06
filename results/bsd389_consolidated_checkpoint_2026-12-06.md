@@ -123,3 +123,18 @@ Therefore the standard rank-three special cycle on \(\mathrm{Ell}\times\mathrm{E
 
 This rules out the naive ordinary special-cycle construction. The desired object must be a genuinely multi-place inner-form/relative derived class retaining all three ramified places. The full Clifford calculation and the exact scope limitation of the He–Zhu split local model are recorded in
 paper/bsd389_2026_12_06_ARITHMETIC_COMPARISON_RANK3_SPECIAL_CYCLES.md.
+
+
+## 2026-12-06 — multi-place motivic comparison target
+
+The ordinary rank-three special cycle on \(\mathrm{Ell}\times\mathrm{Ell}\) is insufficient for \(|S|=3\): Chen–Zhu Theorem 14.2.1 gives \(g(T,y)=0\) for positive-definite rank-three \(T\), and if \(Z(T)=\varnothing\) the arithmetic degree is zero. Our \(T_\gamma\) is positive definite and has \(C^+(T_\gamma)=B_S\). Thus the nonzero three-prime term requires a genuinely relative/multi-place object.
+
+A precise candidate is a relative \(K_3\)/weight-three higher-Chow class on the arithmetic threefold \(Y=\mathcal X_0(389)^2\), with vertical \(K_2\)-boundaries at all \(q\in S\), archimedean regulator \(g_2\) (and the compact angular term), and an \(f\otimes f\) regulator equal to \(3!\det H_{\rm NT,K}\). The earlier norm-kernel \(K_2\) symbol \(\kappa_4\) supplies candidate boundary data, but the global lift and its primitivity are not proved.
+
+The determinant expansion gives an exact sub-target: write the local Néron height matrices \(H_v\) on the basis \(P_1,P_2,S\), so \(H_{\rm NT}=\sum_vH_v\). The fully mixed contribution of three rank-one local forms \(H_{q_i}=\ell_{q_i}u_{q_i}u_{q_i}^t\) to \(3!\det H_{\rm NT}\) is
+\[
+6\ell_{q_1}\ell_{q_2}\ell_{q_3}\det[u_{q_1},u_{q_2},u_{q_3}]^2.
+\]
+Thus Monroe's \(6\prod\ell_q\) predicts a local rank-one primitivity/unimodularity condition on the three local directions. This condition is not yet proved.
+
+Full formulation: paper/bsd389_2026_12_06_MULTIPLACE_RELATIVE_K3_REGULATOR_TARGET.md.
