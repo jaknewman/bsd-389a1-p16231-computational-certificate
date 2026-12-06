@@ -132,9 +132,10 @@ The exact first-order normalization is fixed by the classical Gross–Zagier for
 W_{\rm fin}(t,0)=1,\qquad
 \partial_\varepsilon W_\infty(t,0)=g_0(t),
 \]
-and the corrected finite local factor at \(11\) gives the Gross–Zagier local decomposition. With \(u_K=1\), this fixes the central scalar in the normalization of Conjecture 17.4(a) to
+and the corrected finite local factor at \(11\) gives the Gross–Zagier local decomposition. The standard Gross–Zagier scalar is \(u_K^2\sqrt{|D|}/(8\pi^2(f,f))\). Here \(u_K=1\) and \(|D|=11\), so this fixes the central scalar in the normalization of Conjecture 17.4(a) to
 \[
-C_f(1)=\frac{\sqrt{11}}{8\pi^2(f,f)}.
+C_f(1)=\frac{u_K^2\sqrt{|D|}}{8\pi^2(f,f)}
+=\frac{\sqrt{11}}{8\pi^2(f,f)}.
 \tag{5.2}
 \]
 No derivative of \(C_f(s)\) contributes to the third derivative, because the first three Taylor coefficients of \(L(E/K,s)\) below degree three vanish. Therefore
