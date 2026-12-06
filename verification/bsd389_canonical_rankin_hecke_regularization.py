@@ -28,10 +28,12 @@ F = H * G
 
 q = 2*Y + 2*lam1 - r
 S = r - 2*lam1 - 2*d
-H0 = N/(N-1)
-H1 = -2*d*N/(N-1)**2
-H2 = 4*d**2*N*(N+1)/(N-1)**3
-K0 = sqrt11/(4*pi*N)
+# In the cusp exponential, N=exp(d); keep this relation exact.
+Nexp = sp.exp(d)
+H0 = Nexp/(Nexp-1)
+H1 = -2*d*Nexp/(Nexp-1)**2
+H2 = 4*d**2*Nexp*(Nexp+1)/(Nexp-1)**3
+K0 = sqrt11/(4*pi*Nexp)
 
 # Check the first three normalized cusp jets.
 expected = [
