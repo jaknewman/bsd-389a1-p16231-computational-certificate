@@ -57,32 +57,42 @@ Hence
 \]
 This is an exact \(K_3\) lift of the same norm-kernel mechanism that produced \(\kappa_4\).
 
-## 3. A nontrivial horizontal boundary
+## 3. Horizontal boundary formula and a nonzero moving family
 
-Let \(x\in X(\overline{\mathbf Q})\) be an unramified point above a simple zero or pole \(R\) of \(w_4\), and assume \(V(x)\ne0,\infty\). Along the divisor \(D_x=\{x\}\times X\), the tame boundary formula gives
+For any non-torsion \(R\in E(K)\), choose fixed \(P,Q\in E(\mathbf Q)\) and put
 \[
-\partial_{D_x}\Xi_0
-=
-\{V(x),V\}^{\operatorname{ord}_x(\phi^*w_4)}
+C_R=-(R+P+Q),\qquad D_R=[R]+[P]+[Q]+[C_R]-4[O].
+\]
+Choose \(g_R\) with \(\operatorname{div}(g_R)=D_R\), and set
+\[
+w_R(U)=\frac{g_R(U)}{g_R(-U)}.
+\]
+For \(R\) outside the finite collision set, \(w_R\) has a simple zero at \(R\). Define
+\[
+\Xi_R=\{p_1^*V,\ p_1^*(\phi^*w_R),\ p_2^*V\}.
+\]
+If \(x\) is an unramified point above \(R\), then along \(D_x=\{x\}\times X\),
+\[
+\partial_{D_x}\Xi_R=\{V(x),V\}
 \in K_2^M(\overline{\mathbf Q}(X)).
 \tag{3.1}
 \]
-At the cusp \(0\) on the second factor, its next tame symbol is
+At the cusp \(0\) on the second factor,
 \[
 \partial_0\{V(x),V\}=V(x)^{194}.
 \tag{3.2}
 \]
-For sufficiently large multiples \(x=x_{n,T}\) in the height construction of the K2 note,
+For \(R=nT\) and \(x=x_{n,T}\) as in the K2 height construction,
 \[
 h(V(x_{n,T}))=
-\frac{97}{40}n^2\widehat h_E(T)+O(n),
+\frac{97}{40}n^2\widehat h_E(T)+O(n).
 \]
-so \(V(x_{n,T})\) is not a root of unity. Therefore (3.2) is nontrivial, and
+Thus \(V(x_{n,T})\) is not a root of unity for all sufficiently large \(n\), so (3.2) is nontrivial and
 \[
-\boxed{\Xi_0\ne0.}
+\boxed{\Xi_{nT}\ne0\quad\text{for all sufficiently large }n.}
 \tag{3.3}
 \]
-Thus \(\Xi_0\) is a nonzero transfer-kernel \(K_3\) symbol with explicitly controlled horizontal K2 boundaries.
+The fixed symbol \(\Xi_0\) in (1.2), built from \(w_4\), is the specialization \(R=2P\); its transfer identity is exact, but its nonvanishing is not inferred from the moving-height argument alone.
 
 ## 4. Why this is the right motivic degree
 
