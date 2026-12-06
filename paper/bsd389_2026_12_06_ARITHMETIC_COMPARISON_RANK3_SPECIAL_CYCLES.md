@@ -257,3 +257,11 @@ This also limits the direct use of the He–Zhu product-Drinfeld theorem: its sp
 =6\prod_{q\in S}\ell_q.
 \]
 The global descent of this multi-place object, its real regulator, and its \(f\otimes f\) height identity remain to be constructed and proved.
+
+
+## 8. Correction on the arithmetic completion of the ordinary cycle
+
+The fact that the algebraic cycle is empty is not, in general, enough to conclude that an arithmetic cycle class vanishes. In this specific rank-three positive-definite case, however, Chen–Zhu Theorem 14.2.1 proves more: the Green current \(g(T,y)\) is zero for positive-definite \(T\); if \(Z(T)=\varnothing\), both sides of their arithmetic-degree formula vanish. Thus the ordinary arithmetic class on the split modular surface really does not supply the \(|S|=3\) term.
+
+This rules out using the Chen–Zhu genus-three class as the direct solution. The multi-place relative \(K_3\)/higher-Chow target and its local-height determinant polarization are formulated separately in
+paper/bsd389_2026_12_06_MULTIPLACE_RELATIVE_K3_REGULATOR_TARGET.md.
