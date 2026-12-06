@@ -157,3 +157,38 @@ h(V(x_{n,T}))=
 this value is not a root of unity for all sufficiently large \(n\). Hence \(\Xi_{nT}\ne0\) for all sufficiently large \(n\).
 
 The fixed \(w_4\) is the specialization \(R=2P\) (with the \(S\) of the K2 note equal to \(C_{2P}\)); the moving family is what supplies the rigorous height-growth nonvanishing argument. The global determinant construction must use the corresponding family for the three basis directions \(P_1,P_2,S\), then polarize.
+
+
+## 7. The iterated boundary already recovers the Néron–Tate quadratic form
+
+For \(R=nT\) and \(x=x_{n,T}\), the two successive boundaries in (3.1)–(3.2) give
+\[
+\partial_0\partial_{D_x}\Xi_{nT}=V(x_{n,T})^{194}.
+\]
+Therefore the height limit from the K2 residue-height construction becomes an iterated-boundary identity:
+\[
+\boxed{
+\mathcal B(T):=
+\lim_{n\to\infty}
+\frac{1}{194n^2}
+h\!\left(\partial_0\partial_{D_{x_{n,T}}}\Xi_{nT}\right)
+=
+\frac{194}{40}\widehat h_E(T)
+=
+\frac{97}{40}H(T),
+}
+\tag{7.1}
+\]
+where \(H(T)=2\widehat h_E(T)\). Polarization gives
+\[
+\boxed{
+\langle P,Q\rangle_{\mathrm{NT}}
+=
+\frac{10}{97}
+\big(\mathcal B(P+Q)-\mathcal B(P)-\mathcal B(Q)\big).
+}
+\tag{7.2}
+\]
+The height argument is functorial under base extension, so it applies to the \(K\)-rational basis \(P_1,P_2,S\). Consequently the iterated boundaries of the moving K3 family recover the entire rank-three Néron–Tate matrix and its determinant.
+
+This is the strongest arithmetic part already obtained from the K3 construction: its boundary regulator recovers the quadratic height independently of \(\Sha\). The remaining theorem is to show that the **full** relative regulator (all finite boundaries plus the real trilogarithmic current) is exactly Monroe's complete third-order pair sum, not merely that one iterated boundary recovers the height quadratic form.
