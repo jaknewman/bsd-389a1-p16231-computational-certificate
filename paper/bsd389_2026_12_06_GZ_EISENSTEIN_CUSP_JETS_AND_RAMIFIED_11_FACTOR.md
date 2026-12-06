@@ -71,7 +71,7 @@ Consequently the exact constant term at either cusp is
 \boxed{
 (\Phi_t|_2\alpha_{N_1})(z)
 =
-\frac{1}{2N_2}
+\frac{1}{2N}
 \left[
 A(t)e^{t(Y-d)}
 -
@@ -101,15 +101,15 @@ Let \(P_j(N_1;y)=\partial_t^j(\Phi_t|_2\alpha_{N_1})(z)|_{t=0}\) denote the cons
 P_0=0,
 \]
 \[
-\boxed{P_1(N_1;y)=\frac{A_0}{2N_2}\,q,}
+\boxed{P_1(N_1;y)=\frac{A_0}{2N}\,q,}
 \]
 \[
-\boxed{P_2(N_1;y)=\frac{A_0}{2N_2}\,(r-2d)\,q,}
+\boxed{P_2(N_1;y)=\frac{A_0}{2N}\,(r-2d)\,q,}
 \]
 and
 \[
 \boxed{
-P_3(N_1;y)=\frac{A_0}{2N_2}
+P_3(N_1;y)=\frac{A_0}{2N}
 \left[
 \frac{q^3}{4}
 +3q\left(d^2-dr+\lambda_2+\frac{r^2}{4}\right)
@@ -129,7 +129,7 @@ These are exact polynomial expressions in \(\log y\), with coefficients expresse
 
 As a normalization check, the first derivative, after multiplying by the Gross–Zagier factor \(\sqrt{11}/(2\pi)\), has cusp coefficients
 \[
-A(N_1)=\frac{N_1}{2\cdot389},
+A(N_1)=\frac{1}{2\cdot389},
 \qquad
 \frac{B(N_1)}{A(N_1)}
 =
@@ -137,6 +137,96 @@ A(N_1)=\frac{N_1}{2\cdot389},
 -\gamma+2\frac{L'}{L}(1,\chi),
 \]
 exactly Gross–Zagier Proposition (6.8).
+
+## 3.1 Exact normalization against Monroe §11.2
+
+The preceding cusp formula is for the unnormalized GZ trace with the factor \(N^{-t}\) included. The exact Rankin identity of GZ Proposition (1.2), specialized to \(k=1\), is
+\[
+(f,\Phi_t)=\frac{\Gamma(1+t)}{(4\pi)^{1+t}}
+L^{(389)}(1+2t,\chi)L(E,1+t)L(E^{-11},1+t),
+\]
+where \(\Phi_t=N^{-t}\operatorname{Tr}_{N}^{11N}(\Theta_K E_t^{(1)}(Nz))\). This is precisely Monroe's §11.2 unfolding normalization.
+
+Define the **BSD-normalized** family
+\[
+\boxed{
+\mathscr F_t=
+\frac{\sqrt{11}}{2\pi\,L^{(389)}(1+2t,\chi)}\,\Phi_t.
+}
+\tag{11}
+\]
+Then
+\[
+\boxed{
+(f,\mathscr F_t)=
+\frac{\sqrt{11}}{2\pi}
+\frac{\Gamma(1+t)}{(4\pi)^{1+t}}
+L(E,1+t)L(E^{-11},1+t).
+}
+\tag{12}
+\]
+Because the two elliptic factors have orders \(2\) and \(1\), their product has order \(3\) at \(t=0\). Therefore derivatives of the scalar prefactor do not contribute to the third derivative:
+\[
+\boxed{
+(f,\mathscr F^{(3)}_0)
+=\frac{\sqrt{11}}{8\pi^2}L'''(E/K,1).
+}
+\tag{13}
+\]
+Dividing by \((f,f)\) gives exactly the analytic coefficient in Monroe's Conjecture 17.4(a). This scalar is fixed by unfolding and the classical Gross–Zagier normalization; it is not fitted to the 37a1 numerical test.
+
+The normalized cusp constant is obtained by multiplying the formula in §2 by \(\sqrt{11}/(2\pi L^{(389)}(1+2t,\chi))\). Since
+\[
+L^{(389)}(1+2t,\chi)=A(t)(1-389^{-1-2t}),
+\]
+it is
+\[
+\boxed{
+\mathscr C_{N_1}(t;y)=
+\frac{\sqrt{11}}{4\pi N(1-N^{-1-2t})}
+\left[
+e^{t(Y-d)}
+-R(t)\frac{A(-t)}{A(t)}e^{-t(Y+d)}
+\right].
+}
+\tag{14}
+\]
+Here \(N=389\), \(N_2=N/N_1\), \(Y=\log(N_1y/N_2)\), and \(d=\log N\). In particular \(\mathscr C_{N_1}(0;y)=0\).
+
+For a compact exact expression for its first three jets, put
+\[
+\lambda_1=2\frac{L'}{L}(1,\chi),\qquad
+\lambda_3=8(\log L)'''(1,\chi),\qquad
+r=2\left(\log\frac{\pi}{11}+\gamma\right),
+\]
+\[
+q=2Y+2\lambda_1-r,\qquad
+S=r-2\lambda_1-2d,\qquad
+K_0=\frac{\sqrt{11}}{4\pi N},
+\]
+and
+\[
+H_0=\frac{N}{N-1},\quad
+H_1=-\frac{2dN}{(N-1)^2},\quad
+H_2=\frac{4d^2N(N+1)}{(N-1)^3}.
+\]
+Direct differentiation of (14) gives
+\[
+\boxed{\mathscr C'_{N_1}(0;y)=K_0H_0q,}
+\]
+\[
+\boxed{\mathscr C''_{N_1}(0;y)=K_0q(H_0S+2H_1),}
+\]
+\[
+\boxed{
+\mathscr C'''_{N_1}(0;y)=K_0\left\{
+H_0\left[\frac{q(q^2+3S^2)}4+2\lambda_3-4\zeta(3)\right]
++3H_1qS+3H_2q
+\right\}.
+}
+\tag{15}
+\]
+The absence of \(\lambda_2\) is a consequence of dividing by \(A(t)\): the second logarithmic derivative of \(A(-t)/A(t)\) vanishes at zero.
 
 ## 4. Exact two-cusp correction matrix
 
@@ -220,15 +310,16 @@ These are exactly the finite and archimedean factors stated in Monroe §§18–1
 ## 6. What this closes and what remains
 
 **Closed exactly here**
-1. The defining weight-one Eisenstein series and its scalar normalization matching Monroe's Rankin integral.
-2. The two cusp constant terms of the traced family through the third derivative.
+1. The defining weight-one Eisenstein series and the normalized Rankin family.
+2. The two traced cusp constant terms and their jets through order three, with the prefactor checked against Gross–Zagier Proposition (6.8).
 3. The invertibility of the relevant two-cusp correction system.
 4. The finite and archimedean ramified \(11\)-factors directly from Gross–Zagier's Fourier divisor sum.
+5. The exact central scalar \(\sqrt{11}/(8\pi^2)\) in the third-derivative Rankin pairing.
 
-**Still not proved**
-1. The coefficient-by-coefficient identity between the exact Mellin/Abel finite part of the full theta-weighted kernel and its holomorphic projection after the cusp-jet subtraction.
+**Still not proved here**
+1. The equivalence of Monroe's specific finite exponential cutoff with the canonical Hecke/cusp-corrected finite part.
 2. The geometric higher Gross–Zagier determinant comparison in Monroe Question 17.5.
-3. The arithmetic comparison Conjecture 17.4(b), which the manuscript itself identifies with BSD over \(K\), once the analytic part is established.
+3. The arithmetic comparison Conjecture 17.4(b), which the manuscript itself identifies with BSD over \(K\).
 
 Thus the Eisenstein-definition and ramified-local-normalization gaps are closed; the global BSD conclusion is not yet established.
 
