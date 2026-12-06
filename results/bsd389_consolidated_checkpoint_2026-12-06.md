@@ -77,3 +77,33 @@ and imposing the \(O(u^{-2})\) boundary condition selected by the hypergeometric
 paper/bsd389_2026_12_06_EXACT_TRILOGARITHMIC_GREEN_PROOF.md.
 
 This removes the local special-function uncertainty. It does **not** prove the global arithmetic pairing of Question 17.5, the equality of Monroe's original finite-cutoff regularization with the canonical Hecke finite part, or BSD.
+
+
+## 2026-12-06 — rank-three special-homomorphism construction
+
+A canonical rank-three quadratic lattice has now been extracted from each definite quaternionic pair. For
+\[
+B_S=K+Kj,\quad j^2=-389d,\quad
+\gamma=\alpha+\beta j,\quad
+m=N(\alpha)+389dN(\beta),\quad
+A=N(\alpha)-389dN(\beta),
+\]
+the three elements \(\gamma,\gamma\sqrt{-11},\sqrt{-11}\gamma\) have Gram matrix
+\[
+T_\gamma=
+\begin{pmatrix}
+m&0&0\\
+0&11m&11A\\
+0&11A&11m
+\end{pmatrix},
+\qquad
+\det T_\gamma=44\cdot389\,m\,n\,N(\alpha).
+\]
+Here \(n=11dN(\beta)\). This is the explicit rank-three quadratic datum for the desired derived Heegner intersection.
+
+A new exact local input is available: He–Zhu, arXiv:2612.03101, prove that on the product of two Drinfeld spaces, the derived intersection of the three special divisors attached to any nondegenerate rank-three lattice equals the derivative of the corresponding local representation density (Theorem 1.2.1(ii)). This is the correct kind of local geometry for a rank-three comparison at odd ramified places.
+
+The construction and the precise unproved dictionary/global identity are documented in
+paper/bsd389_2026_12_06_ARITHMETIC_COMPARISON_RANK3_SPECIAL_CYCLES.md.
+
+Still open: global moduli realization of \(L_\gamma\), local integral embeddings and matching to Monroe's factors (including 2 and 11), archimedean Green-current identification, and the global \(f\otimes f\) arithmetic theta/height identity. No BSD conclusion is claimed.
