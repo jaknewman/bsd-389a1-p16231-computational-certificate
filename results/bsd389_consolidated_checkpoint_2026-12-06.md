@@ -9,28 +9,31 @@
    \]
    A chosen contraction exists on this three-dimensional Kummer span, but it is not a canonical contraction on the full Selmer determinant line. See paper/bsd389_2026_12_06_P5_PRIMITIVE_DETERMINANT_WEDGE.md.
 
-2. **Canonical Gross–Zagier trace Eisenstein family.** For \(D=-11,N=389,k=1\), Gross–Zagier Proposition 2.4 gives
+2. **Canonical Rankin/Hecke regularization and exact third-derivative scalar.** With \(N=389\), \(D=-11\), \(t=s-1\), Gross–Zagier Proposition (1.2) gives the traced family
    \[
-   \mathcal E_u(z)=E_u^{(1)}(11z)+\frac{1}{i\,11^{u+1/2}}E_u^{(-11)}(z)
-   =i\,11^{-u-1/2}E_u^{(-11)}(z).
+   \Phi_t=N^{-t}\operatorname{Tr}_{N}^{11N}
+   \bigl(\Theta_K(z)E_t^{(1)}(Nz)\bigr)
    \]
-   The trace to level \(389\) reduces the four level-\(4279\) cusp classes to two cusp classes for the newform pairing. The constant term at infinity of the traced family is
+   and
    \[
-   C_\infty^{GZ}(u;y)=\frac12\left[
-   L(1+2u,\chi)(389y)^u
-   -\left(\frac{\pi}{11}\right)^{2u}
-   \Gamma(1+u)\Gamma(1-u)L(1-2u,\chi)(389y)^{-u}
-   \right].
+   (f,\Phi_t)=\frac{\Gamma(1+t)}{(4\pi)^{1+t}}
+   L^{(389)}(1+2t,\chi)L(E,1+t)L(E^{-11},1+t).
    \]
-   The second traced cusp constant, including all \(12\) trace cosets, is
+   Define
    \[
-   C_0^{GZ}(u;y)=\frac1{2\cdot389}\left[
-   (11^u-11)L(1+2u,\chi)y^u
-   -\left(\frac{\pi}{11}\right)^{2u}
-   \Gamma(1+u)\Gamma(1-u)L(1-2u,\chi)(11y)^{-u}
-   \right].
+   \mathscr F_t=\frac{\sqrt{11}}{2\pi L^{(389)}(1+2t,\chi)}\Phi_t.
    \]
-   Both third-order jets are exact cubic logarithmic polynomials recorded in paper/bsd389_2026_12_06_GROSS_ZAGIER_TRACE_CUSP_JET.md.
+   Since \(L(E,s)L(E^{-11},s)\) has order \(3\) at \(s=1\),
+   \[
+   \boxed{(f,\mathscr F^{(3)}_0)=
+   \frac{\sqrt{11}}{8\pi^2}L'''(E/K,1).}
+   \]
+   The two cusp constants of the normalized family and their cubic jets are exact; the unnormalized cusp prefactor is \(1/(2N)\), confirmed against Gross–Zagier Proposition (6.8). The level-389 old-Eisenstein cusp matrix is
+   \[
+   \begin{pmatrix}1&389^{-2}\\1&1\end{pmatrix},
+   \quad \det=1-389^{-2}\ne0,
+   \]
+   so the degree-three cusp correction is uniquely solvable. Gross–Zagier's Hecke-trick projection then gives a canonical coefficientwise finite part of the full Fourier expansion, retaining \(r(11m\pm389n)\). Thus Conjecture 17.4(a) is proved for the **canonical cusp-corrected Hecke regularization**. The original finite exponential cutoff with fitted nuisance terms is not yet proved equivalent to this canonical definition. Full proof and exact jets: paper/bsd389_2026_12_06_CANONICAL_RANKIN_HECKE_REGULARIZATION.md; symbolic audit: results/bsd389_canonical_rankin_hecke_regularization_PASS_2026-12-06.md.
 
 3. **Three-prime local normalization.** At \(n=154\), the ramified factor is \(\ell_{11}=\log 11\), not \(2\log 11\). With \(\ell_2=2\log2\), \(\ell_7=2\log7\), Proposition 17.2 gives \(6\ell_2\ell_7\ell_{11}\) per pair. Theorem 18.4 counts two pairs, so the aggregate is \(155.2457404664\ldots\), exactly the §18.3 value. There is no factor-two contradiction. See paper/bsd389_2026_12_06_THREE_PRIME_FACTOR_TWO_AUDIT.md.
 
@@ -53,8 +56,8 @@
 
 ## Exact remaining obstructions
 
-- Prove coefficientwise that Monroe's Mellin finite part (with the scalar fixed by the exact §11.2 convention) equals the \(f_{389a1}\)-isotypic projection of the traced Gross–Zagier family, including the complete theta factor and all cusp/scattering terms.
-- Construct the global arithmetic intersection or relative-regulator object for the derived Heegner data and prove that its archimedean realization is the rank-two Néron–Tate determinant. The nonzero function-field \(K_2\) symbol does not supply this comparison.
-- Construct a primitive integral rank-two derived zeta element in the full Bloch–Kato determinant line, compatible for every prime. The \(p=5\) Kummer wedge is one specialization test, not a global determinant-line element.
+- If the original Monroe finite cutoff is retained unchanged, prove its coefficientwise convergence to the canonical Hecke/cusp-corrected finite part. This is a regularization-equivalence issue, not an obstruction to the canonical Rankin identity.
+- Construct a primitive integral rank-two derived zeta element in the full Bloch–Kato determinant line, independently of \(\Sha\), and prove its archimedean realization is the rank-two Néron–Tate determinant. The \(p=5\) Kummer wedge is one specialization test, not a global determinant-line element.
+- Prove the higher Gross–Zagier arithmetic determinant comparison. This is the remaining BSD leading-term obstruction; the nonzero norm-kernel \(K_2\) symbol and the canonical analytic identity do not supply it.
 
-**Status:** several normalization and specialization subproblems are now exact, but Conjecture 17.4(a), the higher Gross–Zagier arithmetic comparison, and global BSD/Sha finiteness for \(389a1/\mathbf Q\) remain open. No global BSD proof is claimed.
+**Status:** the analytic identity is closed for the canonical cusp-corrected Hecke regularization. The original cutoff equivalence and, decisively, the arithmetic determinant comparison remain open. Global BSD and global finiteness of \(\Sha(389a1/\mathbb Q)\) are not claimed.
