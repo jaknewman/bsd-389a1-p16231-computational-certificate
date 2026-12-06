@@ -64,3 +64,16 @@
 The exact frontier is recorded in paper/bsd389_2026_12_06_FINAL_ARITHMETIC_DETERMINANT_OBSTRUCTION.md.
 
 **Status:** the canonical Rankin pairing, global Mordell–Weil determinant, index-one base-change lattice and primitive strict Selmer shadows are established in their stated scopes. The original per-pair analytic identification, derived coefficient/Fitting comparison, higher Gross–Zagier reciprocity, all-prime Sha finiteness and complete BSD remain open.
+
+
+## 2026-12-06 addendum — exact local Green function
+
+The trilogarithmic closed form for the archimedean coefficient \(g_2\), which Monroe v15 §18.5 had marked as a numerical identification, is now proved exactly by differentiating the polylogarithmic expression, using the dilogarithm identity
+\[
+\operatorname{Li}_2\!\left(\frac{x}{1+x}\right)
+=-\operatorname{Li}_2(-x)-\frac12\log^2(1+x),
+\]
+and imposing the \(O(u^{-2})\) boundary condition selected by the hypergeometric family. The exact proof is committed in
+paper/bsd389_2026_12_06_EXACT_TRILOGARITHMIC_GREEN_PROOF.md.
+
+This removes the local special-function uncertainty. It does **not** prove the global arithmetic pairing of Question 17.5, the equality of Monroe's original finite-cutoff regularization with the canonical Hecke finite part, or BSD.
