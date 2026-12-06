@@ -43,6 +43,8 @@ Exact source data:
 - [Cremona allgens, conductors 0–9999](https://github.com/JohnCremona/ecdata/blob/master/allgens/allgens.00000-09999), row 389a1.
 - [Cremona allgens, conductors 40000–49999](https://github.com/JohnCremona/ecdata/blob/master/allgens/allgens.40000-49999), row 47069h1.
 
+The index-one conclusion is conditional only on the certified Mordell–Weil rank/generator assertions in these all-generators rows. The subsequent 2-saturation argument is an independent exact algebraic proof; it does not use a numerical regulator or a local Selmer computation.
+
 ## 2. The quotient is killed by 2
 
 The restriction-of-scalars isogeny
