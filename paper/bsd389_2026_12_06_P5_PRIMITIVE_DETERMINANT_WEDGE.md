@@ -1,7 +1,7 @@
-# BSD 389a1 — primitive determinant wedge at the first anticyclotomic layer
+# BSD 389a1 — primitive rank-three Kummer wedge at the first anticyclotomic layer
 
 **Date:** 2026-12-06  
-**Scope:** an exact rank-three Mordell–Weil determinant specialization at \(p=5\), followed by integral contraction to the rank-two determinant over \(\mathbf Q\). This is conditional on the exact Stage XXVII identity and the relation-space computation in Monroe v15, Proposition 7.5. It is not a full Selmer-complex determinant or a BSD proof.
+**Scope:** an exact rank-three Mordell–Weil determinant specialization at \(p=5\), followed by a chosen linear contraction on its three-dimensional Kummer span. This is conditional on the exact Stage XXVII identity and the relation-space computation in Monroe v15, Proposition 7.5. It is not a full Selmer-complex determinant or a BSD proof.
 
 ## 1. Input data
 
@@ -65,7 +65,7 @@ If it equals \(\lambda r\), its \(Q_0\)-coordinate gives \(0=-\lambda\), hence \
 \]
 The Kummer map is injective, so their Kummer images are independent as well.
 
-## 3. The determinant wedge
+## 3. The primitive determinant wedge
 
 Define
 \[
@@ -93,30 +93,35 @@ Thus
 \]
 This is an exact primitive specialization of the rank-three Mordell–Weil determinant direction. It does not use finiteness of \(\Sha(E/K)[5^\infty]\); it uses only the exact division identity, the relation-space assertion, and Kummer injectivity.
 
-## 4. Integral contraction to rank two
+## 4. A chosen contraction on the Kummer span
 
 The restriction-of-scalars index-one certificate identifies
 \[
 E(K)_{\mathrm{free}}
 =E(\mathbf Q)_{\mathrm{free}}\oplus\mathbf ZP_3,
 \]
-with \(P_1,P_2\) a \(\mathbf Z\)-basis of \(E(\mathbf Q)_{\mathrm{free}}\) and \(P_3\) the twist generator. Let \(P_3^\vee\) be the integral dual functional with \(P_3^\vee(P_3)=1\). Then
+with \(P_1,P_2\) a \(\mathbf Z\)-basis of \(E(\mathbf Q)_{\mathrm{free}}\) and \(P_3\) the twist generator.
+
+Let
 \[
-\operatorname{ctr}_{P_3^\vee}
-(P_1\wedge P_2\wedge P_3)
-=P_1\wedge P_2.
+W_5=\langle\kappa_1(P_1),\kappa_1(P_2),\kappa_1(P_3)\rangle_{\mathbf F_5}.
 \]
-Applying the same contraction to (8) gives
+By (7), \(W_5\) has dimension three. There is a unique functional
+\(\ell_3\in W_5^\vee\) with
+\[
+\ell_3(\kappa_1(P_1))=\ell_3(\kappa_1(P_2))=0,\qquad
+\ell_3(\kappa_1(P_3))=1.
+\]
+Its interior product satisfies
 \[
 \boxed{
-\operatorname{ctr}_{P_3^\vee}(\mathfrak d_5)
+\iota_{\ell_3}(\mathfrak d_5)
 =\kappa_1(P_1)\wedge\kappa_1(P_2)\ne0.
 }
 \tag{9}
 \]
-So the first-layer \(p=5\) class does more than detect one nonzero vector: after adjoining the two fixed Mordell–Weil directions and contracting the rank-one twist factor, it detects the primitive rank-two determinant direction modulo \(5\).
 
-**Scope:** (9) is a primitive \(p=5\) specialization in the Kummer image of the Mordell–Weil lattice. It is not yet a canonical element of the full determinant line of the Bloch–Kato Selmer complex. In particular it does not control a finite torsion factor in that determinant line, does not give compatibility for all \(p\), and does not prove the real regulator comparison.
+This is a valid linear contraction **inside the three-dimensional Kummer span**. It is not a canonical contraction on all of \(H^1(K_1,E[5])\), nor is it induced automatically by the integral dual \(P_3^\vee\) on the full Selmer complex. The index-one Mordell–Weil decomposition justifies the arithmetic choice of \(P_3\), but does not extend \(\ell_3\) to a canonical functional on the Selmer determinant line.
 
 ## 5. Exact shape of the three-prime local term
 
@@ -139,13 +144,13 @@ The coefficient \(6=3!\) is exactly the Leibniz coefficient for three distinct l
 =3!\prod_{q\in S}F_q'(0).
 \tag{10}
 \]
-Thus the three-prime contribution is already an exact product of three local arithmetic lengths. This is the precise local form a codimension-three intersection construction must reproduce.
+The explicit example at \(n=154\) is consistent with the ramified convention \(\ell_{11}=\log11\).
 
 What is **not** proved is the global moduli interpretation of \(\gamma\in R_S\) as a pair of CM/quaternionic objects with a canonical quasi-isogeny, nor the existence of a global arithmetic intersection theory whose local degrees are (10) and whose total value is the Néron–Tate determinant. Monroe explicitly lists that moduli interpretation and Question 17.5 as open.
 
 ## 6. Remaining global theorem
 
-The exact new conclusion is the \(p=5\) determinant-wedge statement (8)–(9). The remaining archimedean theorem is still the higher Gross–Zagier comparison:
+The exact new conclusion is the \(p=5\) determinant-wedge statement (8), together with the chosen contraction (9) on its Kummer span. The remaining archimedean theorem is still the higher Gross–Zagier comparison:
 \[
 \text{intrinsic arithmetic intersection on derived Heegner data}
 \stackrel{?}{=}
