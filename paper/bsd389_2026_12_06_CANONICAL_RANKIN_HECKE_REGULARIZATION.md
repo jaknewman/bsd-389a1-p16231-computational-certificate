@@ -257,7 +257,7 @@ This is a canonical, coefficientwise regularization. It is defined by the automo
 
 Gross–Zagier Proposition (3.2) gives the Fourier expansion before holomorphic projection:
 \[
-\Phi_t(z)=
+\Phi_t(z)=389^{-t}
 \sum_{\substack{n\in\mathbb Z,\ \ell\ge0\\389n+\ell\equiv0\pmod{11}}}
 e_t\!\left(n,\frac{389y}{11}\right)
 r(\ell)e^{-2\pi\ell y/11}
