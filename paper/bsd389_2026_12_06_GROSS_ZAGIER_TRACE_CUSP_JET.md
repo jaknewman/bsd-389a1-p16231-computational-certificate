@@ -306,7 +306,58 @@ Q(t)={}&8L^{(3)}(1,\chi)+12L^{(2)}(1,\chi)t
 \]
 and \(g_1,g_2,g_3\) are defined in (6). This explicitly records the contribution of all \(12\) trace cosets.
 
-## 7. What this closes
+## 7. The exact two-pole Mellin comparison still to prove
+
+The local Mellin calculation already gives an explicit Dirichlet series. Put
+\[
+\zeta^{(11)}(w)=(1-11^{-w})\zeta(w),
+\quad
+D_0(z,u)=L(z+u,\chi)\zeta^{(11)}(z-u),
+\]
+\[
+D_\chi(z,u)=\zeta^{(11)}(z+u)L(z-u,\chi).
+\]
+Then
+\[
+\mathcal D(z,u)
+=D_0(z,u)
++\frac{11^{u-z}}{1-11^{-z}}D_0(z,u)
+-\frac{11^{-u-z}}{1-11^{-z}}D_\chi(z,u).
+\tag{19}
+\]
+Its only two polar lines in the relevant strip are \(z=1+u\) and \(z=1-u\). Since
+\[
+\operatorname{Res}_{w=1}\zeta^{(11)}(w)=\frac{10}{11},
+\]
+their residues are exactly
+\[
+\boxed{
+r_+(u)=
+\frac{10}{11}
+\frac{1-11^{-1-u}+11^{-1}}{1-11^{-1-u}}
+L(1+2u,\chi),
+}
+\tag{20}
+\]
+\[
+\boxed{
+r_-(u)=
+-\frac{10}{121}
+\frac{L(1-2u,\chi)}{1-11^{-1+u}}.
+}
+\tag{21}
+\]
+These are exact algebraic residues, not fitted constants. Under the complete-\(L\) normalization of Monroe §11.2, the corresponding full-family residues are multiplied by the scalar \(c(u)\) from (8).
+
+The remaining analytic statement is now a **two-pole identity**: after applying the exact Mellin transform
+\[
+\widehat W_\infty(z,u)=
+\frac{u\,\Gamma(z+u)\Gamma(z-u)\Gamma(1-z)}
+{\Gamma(1+u)\Gamma(z+1)}
+\]
+and retaining the full theta coefficient \(r(11m+389n)\), the two polar contributions (20)–(21) must equal the Mellin transforms of the two traced cusp constants (4) and (17), with the same scalar \(c(u)\). This is the exact replacement for the four independent fitted cusp constants. It has not yet been proved coefficient by coefficient; the full theta-weighted remainder and its uniformity in \(m\) remain part of the proof.
+
+## 8. What this closes
 
 - The canonical Gross–Zagier Eisenstein family at \(D=-11,N=389,k=1\) is explicit.
 - The trace reduces the four level-\(4279\) cusp classes to the two cusp classes at level \(389\) for the newform pairing.
