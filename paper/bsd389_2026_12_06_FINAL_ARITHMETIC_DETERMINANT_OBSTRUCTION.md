@@ -212,3 +212,18 @@ Its even Clifford algebra is exactly \(B_S=(-11,-389d)\). Thus its finite local 
 
 This is a genuine no-go for the naive geometric construction and sharpens the target: construct a multi-place inner-form/relative derived Heegner object with local factors at every \(q\in S\), tensor them, and prove that its real regulator and \(f\otimes f\) projection give the Néron–Tate determinant. The exact calculation is in
 paper/bsd389_2026_12_06_ARITHMETIC_COMPARISON_RANK3_SPECIAL_CYCLES.md.
+
+
+## 10. Relative motivic lift and determinant polarization (2026-12-06)
+
+The ordinary split rank-three arithmetic special cycle does not solve \(|S|=3\): for positive-definite \(T_\gamma\), Chen–Zhu's Theorem 14.2.1 gives zero Green current, and if the algebraic cycle is empty the full arithmetic degree is zero. A new relative/multi-place object is required.
+
+The concrete target is an integral relative \(K_3\)/higher-Chow class on \(\mathcal X_0(389)^2\), with \(K_2\)-boundaries at all \(q\in S\), exact trilogarithmic regulator \(g_2\), and \(f\otimes f\) regulator \(3!\det H_{\mathrm{NT},K}\). The existing norm-kernel \(K_2\) symbol \(\kappa_4\) is candidate boundary data, not yet a lift.
+
+The determinant identity itself has a precise local expansion: if \(H_v\) are local Néron height matrices and \(H_{\rm NT}=\sum_v H_v\), then the contribution of three distinct rank-one places is
+\[
+6\ell_{q_1}\ell_{q_2}\ell_{q_3}
+\det[u_{q_1},u_{q_2},u_{q_3}]^2.
+\]
+The three-prime term in Monroe therefore predicts a unimodular local-direction condition. Proving that condition and constructing the relative motivic lift are the two concrete steps in the arithmetic comparison. See
+paper/bsd389_2026_12_06_MULTIPLACE_RELATIVE_K3_REGULATOR_TARGET.md.
