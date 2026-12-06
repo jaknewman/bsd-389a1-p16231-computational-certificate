@@ -305,7 +305,7 @@ The canonical analytic identity does not identify the derived Heegner determinan
 \]
 with \(\mathcal Z^{(3)}_{\rm der}\) an independently constructed primitive integral rank-two derived zeta class in the full Bloch–Kato determinant line and with compatible \(p\)-adic realizations at every prime.
 
-The \(p=5\) primitive Kummer wedge is a specialization test; it is not such a global determinant-line element. The norm-kernel \(K_2\) symbol is nonzero with zero corestriction; it is not the required secondary regulator. The arithmetic comparison is the rank-two BSD leading-term statement in this setting. It remains open, so this note does not claim global finiteness of \(\Sha(E/\mathbb Q)\) or a complete BSD proof.
+The global primitive Mordell–Weil determinant \(\Theta_E=P_1\wedge P_2\) exists and its real norm is the Néron–Tate regulator. The \(p=5\) primitive Kummer wedge is one specialization test; neither it nor \(\Theta_E\) is the missing derived Euler-system determinant class with the required Selmer-Fitting comparison. The norm-kernel \(K_2\) symbol is nonzero with zero corestriction; it is not the required secondary regulator. The arithmetic comparison is the rank-two BSD leading-term statement in this setting. It remains open, so this note does not claim global finiteness of \(\Sha(E/\mathbb Q)\) or a complete BSD proof.
 
 ## 8. References and scope
 
