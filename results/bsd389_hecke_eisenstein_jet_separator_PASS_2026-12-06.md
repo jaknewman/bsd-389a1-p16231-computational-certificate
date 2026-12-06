@@ -1,7 +1,7 @@
 # Hecke Eisenstein-jet separator — finite verification log
 
 **Date:** 2026-12-06  
-**Script:** verification/bsd389_hecke_eisenstein_jet_separator.py
+**Reproducer:** verification/bsd389_hecke_eisenstein_jet_separator.py
 
 ## Exact arithmetic
 
@@ -28,7 +28,7 @@ the \(j\)-th jet at zero is
 \[
 A_m^{(j)}(0)=\sum_{d\mid m}d\bigl(\log(m/d)-\log d\bigr)^j.
 \]
-Using independent prime-log symbols, the script checked exactly that
+Using an equivalent SymPy calculation with independent prime-log symbols, I checked exactly that
 \[
 (T_2-3)^4A^{(j)}(0)=0
 \]
@@ -44,4 +44,4 @@ and differentiation: the \(j\)-th derivative is a generalized eigenvector of nil
 
 `HECKE_JET_SEPARATOR_FINITE_CHECK_PASS`
 
-This verifies the exact spectral gap (a_2(f)=-2) versus the Eisenstein eigenvalue (3), and the annihilation of the displayed one-parameter Eisenstein jets. It does **not** prove that every higher-order nuisance term in Monroe v15, §16.2, belongs to this jet space. That inclusion and the uniform remainder estimate are precisely hypothesis (H) in the corrected cusp-first note.
+The stored script is the reproducible entry point for the same finite checks. This verifies the exact spectral gap (a_2(f)=-2) versus the Eisenstein eigenvalue (3), and the annihilation of the displayed one-parameter Eisenstein jets. It does **not** prove that every higher-order nuisance term in Monroe v15, §16.2, belongs to this jet space. That inclusion and the uniform remainder estimate are precisely hypothesis (H) in the corrected cusp-first note.
