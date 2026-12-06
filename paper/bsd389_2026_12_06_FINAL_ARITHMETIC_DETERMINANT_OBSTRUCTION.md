@@ -200,3 +200,15 @@ The remaining comparison is to realize \(T_\gamma\) as the integral special-homo
 paper/bsd389_2026_12_06_ARITHMETIC_COMPARISON_RANK3_SPECIAL_CYCLES.md.
 
 This is a sharper construction of the missing arithmetic object, not yet a proof of the global identity.
+
+
+## 9. Multi-place Clifford obstruction (2026-12-06)
+
+For the rank-three lattice \(L_\gamma=\langle\gamma,\gamma a,a\gamma\rangle\), \(a=\sqrt{-11}\), the diagonal form is
+\[
+\langle m,44N(\alpha),44\cdot389d\,N(\beta)\rangle.
+\]
+Its even Clifford algebra is exactly \(B_S=(-11,-389d)\). Thus its finite local obstruction set is the full set \(S\), not a singleton. Chen–Zhu's rank-three special cycle on the ordinary split surface \(\mathrm{Ell}\times\mathrm{Ell}\) is therefore empty for \(|S|=3\). The He–Zhu split product-Drinfeld local theorem cannot simply be applied at those places without an inner-form modification.
+
+This is a genuine no-go for the naive geometric construction and sharpens the target: construct a multi-place inner-form/relative derived Heegner object with local factors at every \(q\in S\), tensor them, and prove that its real regulator and \(f\otimes f\) projection give the Néron–Tate determinant. The exact calculation is in
+paper/bsd389_2026_12_06_ARITHMETIC_COMPARISON_RANK3_SPECIAL_CYCLES.md.
