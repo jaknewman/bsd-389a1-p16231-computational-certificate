@@ -72,3 +72,12 @@ Branch: research/bsd389-archimedean-mellin-2026-12-06
 - Exact trilogarithmic Green function: paper/bsd389_2026_12_06_EXACT_TRILOGARITHMIC_GREEN_FUNCTION.md
 - Rational period/regulator comparison: paper/bsd389_2026_12_06_RATIONAL_BSD_PERIOD_AND_REGULATOR_COMPARISON.md
 - Restriction-of-scalars index one: paper/bsd389_2026_12_06_RESTRICTION_OF_SCALARS_INDEX_ONE.md
+
+
+10. **Integral determinant-line descent.** Since the Mordell–Weil index is one and \(Q_D=(-11/4,117/8)\) is a generator of \(E^{-11}(\mathbf Q)\), there is an integral isomorphism
+\[
+\det E(K)\simeq \det E(\mathbf Q)\otimes E^{-11}(\mathbf Q).
+\]
+Contraction by the dual of \(Q_D\) reduces a rank-three derived class over \(K\) to a rank-two determinant class over \(\mathbf Q\). This bypasses the need for a separate rank-three higher Gross–Zagier formula merely to formulate the final BSD problem. The exact target theorem is the existence and all-prime primitivity of this integral rank-two derived zeta element, equivalently a rank-two Euler-system / Perrin–Riou leading-term comparison.
+
+See paper/bsd389_2026_12_06_DETERMINANT_LINE_DESCENT_TO_RANK2.md.
