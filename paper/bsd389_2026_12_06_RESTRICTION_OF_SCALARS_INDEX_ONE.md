@@ -73,11 +73,11 @@ verification/bsd389_resof2_index_exact.py.
 The seven cases and their reduction certificates are:
 - \(S\): \(F_S\bmod3=X^4-X^3-1\), irreducible.
 - \(P_2\): \(F_{P_2}\bmod3=X^4-X^3-1\), irreducible.
-- \(P_2+S\): norm polynomial mod \(23\) factors into two irreducible quartics.
+- \(P_2+S\): norm polynomial mod \(23\) factors as \((X^4+3X^3+7X^2-8X-2)(X^4-4X^3+6X+2)\), with both quartics irreducible.
 - \(P_1\): \(F_{P_1}\bmod23=X^4+4X^2-2X+3\), irreducible.
-- \(P_1+S\): norm polynomial mod \(23\) factors into two irreducible quartics.
+- \(P_1+S\): norm polynomial mod \(23\) factors as \((X^4+3X^3+7X^2-8X-2)(X^4-3X^3+X^2+4X+8)\), with both quartics irreducible.
 - \(P_1+P_2\): \(F_{P_1+P_2}\bmod3=X^4-X^3-1\), irreducible.
-- \(P_1+P_2+S\): norm polynomial mod \(29\) is the square of an irreducible quartic.
+- \(P_1+P_2+S\): norm polynomial mod \(29\) is \((X^4-7X^3+10X^2+13X-11)^2\), with the quartic irreducible.
 
 Therefore none of the seven nonzero classes is 2-divisible. Since the quotient is killed by \(2\),
 \[
