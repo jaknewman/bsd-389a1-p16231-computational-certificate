@@ -108,6 +108,7 @@ for abc, p in certificates.items():
         Pz, factors, degrees = reduce_factor_degrees(Gq.as_expr(), p)
         assert all(d >= 3 for d in degrees), (abc, Pz, factors, degrees)
     print(abc, "R=", R, "xR=", xR, "p=", p,
-          "rational_x=", rational_x, "factor_degrees=", degrees)
+          "rational_x=", rational_x, "factor_degrees=", degrees,
+          "irreducible_factors=", [str(f) for f, e in factors])
 
 print("PASS: none of the seven nonzero lattice classes is 2-divisible in E(K).")
