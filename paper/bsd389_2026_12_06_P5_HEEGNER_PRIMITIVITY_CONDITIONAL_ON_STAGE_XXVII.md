@@ -144,9 +144,9 @@ M/TM\hookrightarrow H^1(C_0).
 Write z_∞ for the Castella–Sano regularized norm-compatible Heegner class (for L=K and m=1, their Remark 3.8 identifies it with z_{K_∞}). At the augmentation, the level-zero regularization in the split case is
 \[
 z_K=(1-\sigma_{\mathfrak p}\alpha^{-1}-\sigma_{\bar{\mathfrak p}}\alpha^{-1}+\alpha^{-2})y_K
-=(1-\alpha^{-1})^2y_K=0,
+=(1-\alpha^{-1})^2y_K,
 \]
-because H_1=K. Since y_K is torsion of order prime to 5, its image in the 5-adic Kummer module is zero. Thus the image of z_∞ in H^1(C_0) is zero. Exactness of (C1) gives z_∞=TD for some D∈M.
+because H_1=K. The point y_K is torsion by Gross–Zagier and the analytic order three; residual surjectivity gives E(K)[5]=0, so its order is prime to 5 and its image in the 5-adic Kummer module is zero. Thus the Kummer class of z_K is zero. Thus the image of z_∞ in H^1(C_0) is zero. Exactness of (C1) gives z_∞=TD for some D∈M.
 
 For uniqueness, use only residual surjectivity: E(K)[5]=0, hence H^0(G_{K,S},E[5])=0 and therefore H^0(G_{K,S},T_5(E))=0. The coefficient exact sequence above then shows that multiplication by T is injective on H^1(G_{K,S},𝒯), and hence on its Selmer subgroup M. Thus D is unique. No rank-one or freeness assertion is needed for this division argument.
 
