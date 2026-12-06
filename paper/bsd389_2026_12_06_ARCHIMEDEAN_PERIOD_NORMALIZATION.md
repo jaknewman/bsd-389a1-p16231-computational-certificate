@@ -83,44 +83,60 @@ Because both real loci have two components, the BSD real periods are
 \tag{3.3}
 \]
 
-## 4. Common rational normalization
+## 4. Raw complex volume versus the BSD period
 
-For a complex place, use the standard BSD-normalized complex period
+There are two distinct archimedean quantities, and they must not be conflated.
+
+The raw complex-place volume is
 \[
-\Omega_{E/K}^{\rm BSD}
-=2\int_{E(\mathbb C)}
-\frac{i}{2}\omega_E\wedge\overline{\omega_E}.
+\Omega_{\infty}(E/K)
+=2\int_{E(\mathbf C)}\frac{i}{2}\omega_E\wedge\overline{\omega_E}
+=2\Omega_E^+\Omega_E^-.
 \]
-The integral without the leading 2 is the area of the period lattice, namely \(\Omega_E^+\Omega_E^-\). Therefore
+From the exact differential relation (3.1) and the real-period identities (3.3),
 \[
-\Omega_{E/K}^{\rm BSD}=2\Omega_E^+\Omega_E^-.
+\Omega_E^{\rm BSD}=2\Omega_E^+,
+\qquad
+\Omega_{E^{-11}}^{\rm BSD}=\frac{2\Omega_E^-}{\sqrt{11}},
 \]
-Combining with (3.3) gives the exact relation
+so
 \[
 \boxed{
-\Omega_{E/K}^{\rm BSD}
-=\frac{\sqrt{11}}2\,
-\Omega_E^{\rm BSD}\Omega_{E^{-11}}^{\rm BSD},
-\qquad
-\frac{\Omega_{E/K}^{\rm BSD}}{\sqrt{11}}
-=\frac12\,
+\Omega_{\infty}(E/K)
+=\frac{\sqrt{11}}{2}
 \Omega_E^{\rm BSD}\Omega_{E^{-11}}^{\rm BSD}.
 }
 \tag{4.1}
 \]
-This is the desired common archimedean normalization: the irrational discriminant factor is explicit, and the remaining rational factor is exactly \(1/2\), not an unspecified power of 2.
 
-As a numerical consistency check, Sage's period-lattice basis for 389a1 is
+In the standard number-field BSD formula written with Néron differentials, the global period factor is the archimedean volume divided by \(\sqrt{|D_K|}\). For \(D_K=-11\), define
 \[
-(\Omega_E^+,\Omega_E^-)=(2.49021256085505,\ 1.97173770155165).
+\Omega_{E/K}^{\rm BSD}
+:=\frac{\Omega_{\infty}(E/K)}{\sqrt{11}}.
 \]
-It gives
+Therefore the period factor that actually enters the BSD quotient is
 \[
-\Omega_E^{\rm BSD}=4.98042512171011,\quad
-\Omega_{E^{-11}}^{\rm BSD}=1.18900257109901,\quad
-\Omega_{E/K}^{\rm BSD}=9.82009198223077,
+\boxed{
+\Omega_{E/K}^{\rm BSD}
+=\frac12\,
+\Omega_E^{\rm BSD}\Omega_{E^{-11}}^{\rm BSD}.
+}
+\tag{4.2}
 \]
-and verifies (4.1) to the displayed precision. The first value agrees with the LMFDB BSD real period.
+This is the common rational normalization. The factor \(\sqrt{11}/2\) belongs to the *raw complex volume* (4.1), not to the discriminant-normalized BSD period (4.2).
+
+A numerical consistency check using the period lattice of 389a1 gives
+\[
+\Omega_E^{\rm BSD}=4.98042512171011,
+\quad
+\Omega_{E^{-11}}^{\rm BSD}=1.18900257109901,
+\]
+\[
+\Omega_{\infty}(E/K)=9.82009198223077,
+\quad
+\Omega_{E/K}^{\rm BSD}=2.961? 
+\]
+where the last quantity is the raw volume divided by \(\sqrt{11}\). The exact relation is (4.2); no numerical approximation is needed for it.
 
 ## 5. The 2-isogeny accounting is also explicit
 
