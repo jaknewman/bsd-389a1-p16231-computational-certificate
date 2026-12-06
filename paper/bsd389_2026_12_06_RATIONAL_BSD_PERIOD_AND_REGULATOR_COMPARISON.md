@@ -1,7 +1,7 @@
 # BSD 389a1 — rational BSD period and regulator normalization over Q(sqrt(-11))
 
 **Date:** 2026-12-06  
-**Scope:** correct the archimedean BSD volume by the number-field discriminant factor, and compute the exact regulator comparison under the restriction-of-scalars isogeny. This replaces the earlier raw-complex-area comparison. It is an exact normalization result, not a proof of finiteness of Sha.
+**Scope:** compute the discriminant-normalized BSD volume and the exact regulator comparison under the restriction-of-scalars isogeny. This is an exact normalization result, not a proof of finiteness of Sha.
 
 ## 1. The BSD volume is not the raw complex area
 
@@ -10,7 +10,7 @@ Let \(K=\mathbf Q(\sqrt{-11})\), so \(|\operatorname{disc}K|=11\). For a globall
 |\operatorname{disc}K|^{-1/2}
 \int_{E(K_\infty)}|\omega_E|_\infty.
 \]
-At the unique complex place, the standard complex measure is the traditional \(|\omega_E\wedge\overline{\omega_E}|\), i.e. twice the area measure \((i/2)\omega_E\wedge\overline{\omega_E}\). Therefore
+At the unique complex place, the standard complex measure is \(|\omega_E\wedge\overline{\omega_E}|\), i.e. twice the area measure \((i/2)\omega_E\wedge\overline{\omega_E}\). Therefore
 \[
 \boxed{
 \Omega_{E/K}^{BSD}
@@ -77,12 +77,12 @@ The \(+1\) and \(-1\) eigenspaces of complex conjugation are orthogonal for the 
 =\langle P^\sigma,\phi(Q)^\sigma\rangle_K
 =-\langle P,\phi(Q)\rangle_K=0.
 \]
-The height pairing on points defined over \(\mathbf Q\) doubles after extension to \(K\). The same holds for the twist points transported by \(\phi\). Thus the height matrix on the sublattice \(E(\mathbf Q)\oplus E^{-11}(\mathbf Q)\) is block diagonal with blocks \(2H_E\) and \(2H_{E^{-11}}\). Its determinant is \(2^3\operatorname{Reg}_{\mathbf Q}(E)\operatorname{Reg}_{\mathbf Q}(E^{-11})\). Passing to the full lattice of index \(I\) gives
+The absolute Néron–Tate height is invariant under extension of the ground field: for \(P\in E(\mathbf Q)\), \(\widehat h_K(P)=\widehat h_{\mathbf Q}(P)\). The same holds for twist points transported by \(\phi\), since \(\phi\) is an isomorphism over \(K\). Thus the height matrix on the sublattice \(E(\mathbf Q)\oplus E^{-11}(\mathbf Q)\) is block diagonal with blocks \(H_E\) and \(H_{E^{-11}}\). Its determinant is \(\operatorname{Reg}_{\mathbf Q}(E)\operatorname{Reg}_{\mathbf Q}(E^{-11})\). Passing to the full lattice of index \(I\) gives
 \[
 \boxed{
 \operatorname{Reg}_{K}(E)
 =
-\frac{8}{I^2}
+\frac{1}{I^2}
 \operatorname{Reg}_{\mathbf Q}(E)
 \operatorname{Reg}_{\mathbf Q}(E^{-11}).
 }
@@ -112,12 +112,12 @@ Combining this with the period and regulator identities,
 \left(\Omega_{E^{-11}}^{BSD}\operatorname{Reg}_{\mathbf Q}(E^{-11})\right).
 }
 \]
-Thus the archimedean and regulator normalizations over \(K\) reduce exactly to the product of the rank-two and rank-one normalizations over \(\mathbf Q\), with a single finite index \(I\) (a power of \(2\)).
+Thus the archimedean and regulator normalizations over \(K\) reduce exactly to the product of the rank-two and rank-one normalizations over \(\mathbf Q\), with a single finite index \(I\), a power of \(2\).
 
 Equivalently, if \(B_F\) denotes the arithmetic BSD quotient \(\#\Sha(F)\prod c_v/\#E(F)_{\rm tors}^2\), the rank-three BSD formula over \(K\) is equivalent to
 \[
 \boxed{
-B_K=\frac{I^2}{4}\,B_{\mathbf Q}(E)\,B_{\mathbf Q}(E^{-11}).
+B_K=2I^2 B_{\mathbf Q}(E)\,B_{\mathbf Q}(E^{-11}).
 }
 \]
 The isogeny has degree \(4\), so the odd-primary comparisons are isomorphisms; the remaining isogeny discrepancy is \(2\)-primary.
@@ -134,7 +134,7 @@ The remaining global arithmetic obstruction is therefore not an archimedean peri
 1. the rank-two BSD/Sha statement for \(E/\mathbf Q\);
 2. the finite \(2\)-isogeny index \(I\) and the associated \(2\)-primary Sha/torsion/Tamagawa comparison.
 
-The rank-one twist \(E^{-11}/\mathbf Q\) is the classical Gross–Zagier–Kolyvagin case. No amount of further archimedean kernel computation can by itself prove the missing rank-two Sha finiteness.
+The rank-one twist \(E^{-11}/\mathbf Q\) is the classical Gross–Zagier–Kolyvagin case. No further archimedean kernel computation can by itself prove the missing rank-two Sha finiteness.
 
 ## References
 
