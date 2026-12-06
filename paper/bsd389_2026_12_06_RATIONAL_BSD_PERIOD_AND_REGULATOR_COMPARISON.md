@@ -5,7 +5,7 @@
 
 ## 1. Discriminant-normalized BSD volume
 
-Let \(K=\mathbf Q(\sqrt{-11})\), so \(|\operatorname{disc}K|=11\). The BSD volume over a number field contains the global factor \(|\operatorname{disc}K|^{-1/2}\). At the unique complex place the standard measure is twice the area measure \((i/2)\omega_E\wedge\overline{\omega_E}\). Since the model is globally minimal over \(K\),
+Let \(K=\mathbf Q(\sqrt{-11})\), so \(|\operatorname{disc}K|=11\). The archimedean period part of the BSD volume (with the finite Tamagawa product kept separate) contains the global factor \(|\operatorname{disc}K|^{-1/2}\). At the unique complex place the standard measure is twice the area measure \((i/2)\omega_E\wedge\overline{\omega_E}\). Since the model is globally minimal over \(K\),
 \[
 \Omega_{E/K}^{BSD}
 =
@@ -38,7 +38,7 @@ Therefore
 \]
 The earlier \(\sqrt{11}/2\) relation was for the raw complex area and omitted the global discriminant factor. It is not the BSD volume relation.
 
-The discriminant factor and complex-place factor \(2\) are given in Brian Conrad's notes, formula (6.3). <Cite refs={["turn846800view0","turn846800view1"]}/>
+The discriminant factor and complex-place factor \(2\) are given in Brian Conrad's notes, formula (6.3). [Brian Conrad, notes on Néron models and BSD, §6, formula (6.3), pp. 21–22](https://math.stanford.edu/~conrad/BSDseminar/Notes/L3.pdf#page=21).
 
 ## 2. Exact regulator factorization
 
