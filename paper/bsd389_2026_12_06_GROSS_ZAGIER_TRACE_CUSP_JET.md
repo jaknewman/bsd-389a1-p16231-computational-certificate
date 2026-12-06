@@ -277,7 +277,7 @@ Thus both cusp constants of the traced family at level \(389\) are exact: (4)/(7
 
 - The canonical Gross–Zagier Eisenstein family at \(D=-11,N=389,k=1\) is explicit.
 - The trace reduces the four level-\(4279\) cusp classes to the two cusp classes at level \(389\) for the newform pairing.
-- The two cusp constants of the level-\(11\) factor, their signs, and the third-order logarithmic jets are exact.
-- The complete third-order constant at infinity of the traced family is given by (7), with the Monroe scalar determined conditionally by (8)–(10).
+- Both cusp constants of the traced level-\(389\) family, their signs, and their third-order logarithmic jets are exact: (4), (7), and (17).
+- Under the complete-(L) convention in §4, the scalar multiplying the canonical family is explicitly (c(u)=L^{(389)}(1+2u,\chi)); the third jet is then (10).
 
-What remains is to push the second-cusp constant through the \(N=389\) trace with its exact scaling, verify the coefficientwise equality between the Mellin finite part and the \(f\)-projection of the traced family, and then prove the higher Gross–Zagier arithmetic comparison with the Néron–Tate determinant.
+What remains is the coefficientwise equality between the Mellin finite part and the \(f\)-projection of the traced family, with this scalar and both cusp terms included, and then the higher Gross–Zagier arithmetic comparison with the Néron–Tate determinant.
