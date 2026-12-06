@@ -110,6 +110,18 @@ Combining with (3.3) gives the exact relation
 \]
 This is the desired common archimedean normalization: the irrational discriminant factor is explicit, and the remaining rational factor is exactly \(1/2\), not an unspecified power of 2.
 
+As a numerical consistency check, Sage's period-lattice basis for 389a1 is
+\[
+(\Omega_E^+,\Omega_E^-)=(2.49021256085505,\ 1.97173770155165).
+\]
+It gives
+\[
+\Omega_E^{\rm BSD}=4.98042512171011,\quad
+\Omega_{E^{-11}}^{\rm BSD}=1.18900257109901,\quad
+\Omega_{E/K}^{\rm BSD}=9.82009198223077,
+\]
+and verifies (4.1) to the displayed precision. The first value agrees with the LMFDB BSD real period.
+
 ## 5. The 2-isogeny accounting is also explicit
 
 Let \(A=\operatorname{Res}_{K/\mathbb Q}E\). The map
