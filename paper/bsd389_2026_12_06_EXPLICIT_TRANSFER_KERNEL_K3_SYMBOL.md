@@ -107,3 +107,43 @@ The explicit symbol (1.2) is a candidate, not yet the required integral class. F
 \]
 
 The construction (1.2), the transfer identity (2.1), and the nonzero boundary (3.1)–(3.3) are exact. The vertical, archimedean, integral-lift and determinant identities remain open. This is the concrete next object for the arithmetic comparison.
+
+
+## 6. Nonvanishing correction: use the full moving-divisor family
+
+For a fixed \(w_4\), the height-growth argument for arbitrary \(x_{n,T}\) does not apply, because the divisor of \(w_4\) is fixed. The rigorous nonvanishing statement is instead made for the moving family already constructed in the K2 residue-height argument.
+
+For a non-torsion \(R\in E(K)\), choose fixed \(P,Q\in E(\mathbf Q)\) and put
+\[
+C_R=-(R+P+Q),\qquad
+D_R=[R]+[P]+[Q]+[C_R]-4[O].
+\]
+Choose \(g_R\) with \(\operatorname{div}(g_R)=D_R\), and set
+\[
+w_R(U)=\frac{g_R(U)}{g_R(-U)}.
+\]
+For \(R\) outside the finite collision set, \(w_R\) has a simple zero at \(R\). Define
+\[
+\boxed{
+\Xi_R=
+\{p_1^*V,\ p_1^*(\phi^*w_R),\ p_2^*V\}.
+}
+\tag{6.1}
+\]
+The transfer identity remains exact:
+\[
+\operatorname{Cor}_{\phi\times\mathrm{id}}(\Xi_R)
+=\{\operatorname{Norm}_\phi(V),w_R,V\}=0.
+\]
+For \(x_{n,T}\) above \(nT\), use \(R=nT\) in (6.1). At the horizontal divisor \(\{x_{n,T}\}\times X\),
+\[
+\partial\Xi_{nT}=\{V(x_{n,T}),V\},
+\]
+and its cusp tame symbol is \(V(x_{n,T})^{194}\). Since
+\[
+h(V(x_{n,T}))=
+\frac{97}{40}n^2\widehat h_E(T)+O(n),
+\]
+this value is not a root of unity for all sufficiently large \(n\). Hence \(\Xi_{nT}\ne0\) for all sufficiently large \(n\).
+
+The fixed \(w_4\) is the specialization \(R=2P\) (with the \(S\) of the K2 note equal to \(C_{2P}\)); the moving family is what supplies the rigorous height-growth nonvanishing argument. The global determinant construction must use the corresponding family for the three basis directions \(P_1,P_2,S\), then polarize.
