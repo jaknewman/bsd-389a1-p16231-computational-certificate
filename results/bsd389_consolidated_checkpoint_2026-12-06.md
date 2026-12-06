@@ -168,3 +168,15 @@ which is structurally compatible with the K2–K1 cup product defining \(\Xi_R\)
 
 The remaining comparison is now precise: compute the full relative regulator of \(\Xi_R\), including all vertical boundaries and endpoint corrections, identify its archimedean component with \(g_2\), and prove that its \(f\otimes f\) regulator is \(3!\det H_{\rm NT,K}\). See
 paper/bsd389_2026_12_06_EXPLICIT_TRANSFER_KERNEL_K3_SYMBOL.md.
+
+
+The exact comparison target is now expressed in the certified basis \(P_1,P_2,S\):
+\[
+H_{ij}=\frac{10}{97}\big(\mathcal B(P_i+P_j)-\mathcal B(P_i)-\mathcal B(P_j)\big)
+=\langle P_i,P_j\rangle_{\mathrm{NT},K},
+\]
+and the desired identity is
+\[
+\widehat h^{(3)}(c_f)\stackrel{?}{=}3!\det(H_{ij}).
+\]
+The right-hand determinant is fixed by the iterated-boundary height construction; the unproved step is the equality of the full relative K3 regulator (including vertical and archimedean terms) with Monroe's complete \(f\otimes f\)-projected pair sum.
