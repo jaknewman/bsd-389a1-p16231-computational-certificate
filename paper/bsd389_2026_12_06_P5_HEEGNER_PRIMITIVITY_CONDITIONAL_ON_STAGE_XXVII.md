@@ -100,7 +100,7 @@ H^1(G_{K,S},T_5(E)\otimes\Lambda)
 induced by Λ→Z_5[Γ_1] followed by Shapiro and reduction modulo 5. It is Λ-equivariant. It need not be injective; no injectivity of M_1 into finite-level cohomology is asserted or used. By (B2) and Kummer compatibility,
 
 \[
-\boxed{\Phi_1(T^3y_\infty)
+\boxed{\Phi_1(T^3z_\infty)
 =\kappa_5(\alpha^{-2}T^3Q_0)\ne0.}
 \tag{B3}
 \]
@@ -162,7 +162,7 @@ D\in(5,T)M.
 Then D=5A+TB for some A,B∈M. Since z_∞=TD,
 
 \[
-T^3y_\infty=T^4D=5T^4A+T^5B.
+T^3z_\infty=T^4D=5T^4A+T^5B.
 \tag{D1}
 \]
 
