@@ -84,6 +84,13 @@ def mixed_hecke(n: int, a: int, b: int, power: int):
     )
 
 
+def hecke_ell(sequence, n: int, ell: int):
+    """Weight-two T_ell action on a coefficient sequence."""
+    return sequence(ell*n) + (
+        ell * sequence(n//ell) if n % ell == 0 else 0
+    )
+
+
 def sigma1(n: int) -> int:
     return sum(divisors(n))
 
@@ -119,21 +126,31 @@ def main():
     assert expand(mixed_obstruction + 22 * log2) == 0
 
     # Exact local boundary formula for B_{1,0}(m)=sum_{d|m} d log(d).
-    for n in range(1, 101):
-        u = n
-        valuation = 0
-        while u % 2 == 0:
-            u //= 2
-            valuation += 1
-        rhs = Integer(2) ** (valuation + 1) * log2 * sigma1(u)
-        assert expand(mixed_hecke(n, 1, 0, 1) - rhs) == 0, n
+    for ell in (2, 3, 5):
+        for n in range(1, 101):
+            u = n
+            valuation = 0
+            while u % ell == 0:
+                u //= ell
+                valuation += 1
+            logell = log_form(ell)
+            b10 = lambda k: mixed_divisor_log(k, 1, 0)
+            b01 = lambda k: mixed_divisor_log(k, 0, 1)
+            rhs10 = Integer(ell) ** (valuation + 1) * logell * sigma1(u)
+            rhs01 = logell * sigma1(u)
+            assert expand(
+                hecke_ell(b10, n, ell) - (1+ell)*b10(n) - rhs10
+            ) == 0, ("B10", ell, n)
+            assert expand(
+                hecke_ell(b01, n, ell) - (1+ell)*b01(n) - rhs01
+            ) == 0, ("B01", ell, n)
 
     print("E_F2_POINTS", point_count)
     print("A2_389A1", a2)
     print("T2_SIGMA1_EIGENVALUE", 3)
     print("EISENSTEIN_JETS_KILLED", "orders=0..3", "m=1..50")
     print("MIXED_JET_COUNTEREXAMPLE", "(T2-3)^4 B_1,0(1) = -22 log(2)")
-    print("MIXED_2_ADIC_BOUNDARY_FORMULA", "m=2^r*u, u odd: (T2-3)B_1,0=2^(r+1)log(2)*sigma1(u)")
+    print("MIXED_LOCAL_BOUNDARY_FORMULAS", "ell=2,3,5; m=ell^r*u: defects ell^(r+1)log(ell)*sigma1(u) and log(ell)*sigma1(u)")
     print("HECKE_JET_SEPARATOR_FINITE_CHECK_PASS_WITH_MIXED_OBSTRUCTION")
 
 
