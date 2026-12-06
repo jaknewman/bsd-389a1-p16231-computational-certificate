@@ -1,4 +1,6 @@
-# BSD 389a1 — exact archimedean kernel and Mellin regularization candidate
+# BSD 389a1 — exact archimedean kernel and Mellin identities
+
+> **Audit correction (2026-12-06).** The local Dirichlet series in §4 uses the finite-term ramified factor \(11^{vs}-\chi(n')11^{-vs}\). The archimedean \(n<0\) terms use the opposite sign \(11^{vs}+\chi(n')11^{-vs}\), and every full coefficient also carries \(r(11m+389n)\). Therefore the contour in the old §5 and its two residues are **not** a regularization of the full archimedean pair coefficient. Those full-coefficient residue claims are withdrawn. The local Mellin transform (3.1) and the trilogarithm formula (2.6) remain valid local identities. The exact full-theta canonical regularization is now proved by the Hecke/cusp-corrected construction in paper/bsd389_2026_12_06_CANONICAL_RANKIN_HECKE_REGULARIZATION.md.
 
 **Date:** 2026-12-06  
 **Scope:** second property only: archimedean realization for E=389a1 and K=Q(sqrt(-11)). The p=5 first-layer primitivity proof is preserved on the parent branch. This note does not claim BSD or the global third-order Gross–Zagier identity has been proved.
@@ -173,97 +175,36 @@ This follows by writing \(n=11^v n'\), summing the geometric series in v, and us
 \]
 which is exactly the corrected n=22 contribution reported in §19.
 
-## 5. Candidate canonical regularization
+## 5. Superseded local-only contour candidate (not the full pair coefficient)
 
-For
+The contour written in the earlier draft,
 \[
-c_m=\frac{N}{m|D|}=\frac{389}{11m},
+\frac1{2\pi i}\int_{(\sigma)}
+\widehat W_\infty(z,s)c_m^{-z}\mathcal D(z,s)\,dz,
 \]
-fix \(0<\sigma<1\) and restrict s to a neighbourhood of 0 with
-\[
-|\operatorname{Re}s|<\min(\sigma,1-\sigma).
-\]
-The poles of \(\mathcal D(z,s)\) at \(z=1\pm s\) then lie to the right of the contour \(\operatorname{Re}z=\sigma\). Define
-\[
-\boxed{
-\mathcal A_m^{\mathrm{Mellin}}(s)
-:=\frac1{2\pi i}
-\int_{\operatorname{Re}z=\sigma}
-\widehat W_\infty(z,s)c_m^{-z}\mathcal D(z,s)\,dz.
-}
-\tag{5.1}
-\]
-The gamma factors in (3.1) give exponential decay on vertical lines, while the Dirichlet factors have polynomial growth. Thus (5.1) is an absolutely convergent contour integral and defines a holomorphic germ at s=0. It is independent of the choice of \(\sigma\) as long as the contour is moved without crossing a pole.
+uses the Dirichlet series \(\mathcal D(z,s)\) of the finite local divisor weights from §4. It does not contain the archimedean ramified-\(11\) plus-sign factor and it does not contain the shifted theta coefficient \(r(11m+389n)\). It is therefore **not** the Mellin finite part of Monroe's full archimedean coefficient. The old formulas for its residues \(r_\pm(s)\), and any identification of those residues with the four cusp/scattering terms, are withdrawn for the full BSD problem.
 
-In fact, (5.1) is not merely a formal prescription: it is the exact constant term of an Abel-damped sum after two explicit polar contributions are removed. Put
-\[
-S_{m,X}(s)=\sum_{n\ge1}\sigma(n,s)W_\infty(c_m n,s)e^{-n/X}.
-\]
-Choose \(a\) with \(|\Re s|<a<1-|\Re s|\), and choose \(b>1+|\Re s|-a\). Insert the Mellin inversions for \(W_\infty\) and \(e^{-x}\), and use the absolutely convergent Dirichlet series on the line \(\Re(z+w)=a+b\). This gives
-\[
-S_{m,X}(s)=\frac1{(2\pi i)^2}
-\int_{(a)}\int_{(b)}
-\widehat W_\infty(z,s)c_m^{-z}\Gamma(w)X^w
-\mathcal D(z+w,s)\,dw\,dz.
-\]
-Shift the w-contour to \(\Re w=-\delta\), with \(0<\delta<a\); this keeps \(\Re(z+w)>0\) and avoids the artificial denominator poles at \(11^{-(z+w)}=1\). The crossed poles are w=0 and w=1\pm s-z. The residue at w=0 is exactly (5.1). The other two residues are explicit:
-\[
-r_+(s)=\operatorname{Res}_{z=1+s}\mathcal D(z,s)
-=\frac{10}{11}
-\frac{1-11^{-1-s}+11^{-1}}{1-11^{-1-s}}
-L(1+2s,\chi),
-\]
-\[
-r_-(s)=\operatorname{Res}_{z=1-s}\mathcal D(z,s)
-=-\frac{10}{121}
-\frac{L(1-2s,\chi)}{1-11^{-1+s}}.
-\]
-Consequently,
-\[
-\boxed{
-S_{m,X}(s)=\mathcal A_m^{\mathrm{Mellin}}(s)
-+\sum_{\varepsilon=\pm1}r_\varepsilon(s)
-\frac1{2\pi i}\int_{(a)}
-\widehat W_\infty(z,s)c_m^{-z}
-\Gamma(1+\varepsilon s-z)X^{1+\varepsilon s-z}\,dz
-+O(X^{-\delta}).
-}
-\tag{5.2}
-\]
-The error is uniform for s in a sufficiently small compact neighbourhood of 0. The two polar terms are interpreted together by analytic continuation at s=0, where their poles coalesce. Thus (5.1) is the exact Abel finite part after subtracting the two explicitly determined polar contributions; the resulting third derivative has no arbitrary cutoff parameter.
+The local transform (3.1) remains correct. What fails is the attempted substitution of the finite local Dirichlet series for the complete shifted theta-weighted series. The complete series is a shifted convolution and its continuation must be taken from the automorphic family, not from the Euler product of \(\sigma(n,s)\) alone.
 
-**Remaining comparison:** Monroe's numerical implementation uses a finite cutoff and fitted constant-term shapes. One must still prove that its particular subtraction agrees with the Abel finite part (5.2), or replace it by (5.2) throughout the pair-kernel definition. The latter is a mathematically canonical option, but the global modular-projection identity still has to be proved.
+## 6. Exact full-theta regularization now available
 
-## 6. The global closure theorem still required
+The missing automorphic continuation is supplied by the canonical Rankin/Hecke construction in
+paper/bsd389_2026_12_06_CANONICAL_RANKIN_HECKE_REGULARIZATION.md.
 
-Let \(\mathcal K^{\mathrm{pair}}(s)\) denote the q-series whose m-th coefficient is the sum of the finite-prime terms and the regularized archimedean pair terms of §§17–18. Let \(\mathcal K^{\mathrm{RS}}(s)\) be the holomorphic projection of the Rankin–Selberg product
-\[
-f_E(z)\Theta_K(z)E_\chi(z,s-1).
-\]
-The decisive statement is the exact equality
-\[
-\boxed{
-\mathcal K^{\mathrm{pair}}(s)
-=\mathcal K^{\mathrm{RS}}(s)
-}
-\tag{6.1}
-\]
-as meromorphic modular-form-valued families near the central point, with the same cusp normalization. Unfolding then identifies the f-component with the explicit Rankin–Selberg product
-\[
-L(E,s)L(E^K,s)L^{(389)}(\chi,2s-1)
-\]
-times its gamma and elementary local factors. Taking the third derivative gives the exact analytic identity of Conjecture 17.4(a).
+That construction:
+1. fixes the exact scalar from Monroe §11.2 and Gross–Zagier Proposition (1.2);
+2. computes both traced cusp polynomials through order three and checks the first jet against Gross–Zagier Proposition (6.8);
+3. subtracts the unique degree-three Eisenstein cusp-jet correction using the invertible \(2\times2\) level-389 cusp matrix;
+4. applies Gross–Zagier's Hecke-trick holomorphic projection coefficient by coefficient to the complete Fourier expansion, retaining \(r(11m\pm389n)\);
+5. gives the exact f-isotypic identity for the resulting **canonical cusp-corrected regularization**.
 
-The proof of (6.1) splits into two tasks:
+The original one-cusp exponential cutoff \(e^{-n/X_0}\) with fitted nuisance terms is not proved equal to this canonical finite part. If the original cutoff itself is retained as the definition, that equivalence remains an additional coefficientwise theorem. The canonical regularization is a mathematically exact replacement.
 
-1. Prove the Mellin finite-part/cutoff comparison in §5, including the residues and cusp constants.
-2. Prove that the resulting coefficient family is exactly the holomorphic projection of the Rankin–Selberg product, not merely numerically modular after truncation.
-
-Only after (6.1) is proved is the archimedean part closed. Conjecture 17.4(b) remains a separate arithmetic statement equivalent to BSD for E/K; this note makes no claim about it.
+The arithmetic higher Gross–Zagier determinant comparison remains open and is not supplied by this analytic result.
 
 ## 7. Reproduction
 
-The accompanying script numerically checks (3.1), (3.2), and (2.4)–(2.6) at several non-singular test points. These tests are consistency checks for the exact formulas; they are not a proof of (6.1).
+The accompanying script numerically checks the local identities (3.1), (3.2), and (2.4)–(2.6). These are local consistency checks only; the full automorphic projection theorem is proved separately in the canonical Rankin/Hecke note.
 
 ## References
 
