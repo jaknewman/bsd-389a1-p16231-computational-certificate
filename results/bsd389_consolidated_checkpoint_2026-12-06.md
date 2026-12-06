@@ -22,7 +22,15 @@
    \Gamma(1+u)\Gamma(1-u)L(1-2u,\chi)(389y)^{-u}
    \right].
    \]
-   Its third derivative is the exact cubic logarithmic polynomial recorded in paper/bsd389_2026_12_06_GROSS_ZAGIER_TRACE_CUSP_JET.md. The second cusp of the level-\(11\) factor is also explicit by Fricke transformation.
+   The second traced cusp constant, including all \(12\) trace cosets, is
+   \[
+   C_0^{GZ}(u;y)=\frac1{2\cdot389}\left[
+   (11^u-11)L(1+2u,\chi)y^u
+   -\left(\frac{\pi}{11}\right)^{2u}
+   \Gamma(1+u)\Gamma(1-u)L(1-2u,\chi)(11y)^{-u}
+   \right].
+   \]
+   Both third-order jets are exact cubic logarithmic polynomials recorded in paper/bsd389_2026_12_06_GROSS_ZAGIER_TRACE_CUSP_JET.md.
 
 3. **Three-prime local normalization.** At \(n=154\), the ramified factor is \(\ell_{11}=\log 11\), not \(2\log 11\). With \(\ell_2=2\log2\), \(\ell_7=2\log7\), Proposition 17.2 gives \(6\ell_2\ell_7\ell_{11}\) per pair. Theorem 18.4 counts two pairs, so the aggregate is \(155.2457404664\ldots\), exactly the §18.3 value. There is no factor-two contradiction. See paper/bsd389_2026_12_06_THREE_PRIME_FACTOR_TWO_AUDIT.md.
 
