@@ -1,5 +1,7 @@
 # BSD 389a1 — canonical cuspidal pairing and the exact cutoff obstruction
 
+> **Update 2026-12-06.** The exact analytic identity for a *canonical cusp-corrected Hecke regularization* is now proved in paper/bsd389_2026_12_06_CANONICAL_RANKIN_HECKE_REGULARIZATION.md. The earlier finite exponential cutoff \(e^{-n/X_0}\) with fitted nuisance terms is still not proved equivalent to that canonical finite part. The arithmetic higher Gross–Zagier determinant comparison remains open. Sections below concerning the old cutoff obstruction remain valid for that particular cutoff; the old statement that the analytic Rankin/Hecke projection itself is still open is superseded.
+
 **Date:** 2026-12-06  
 **Scope:** the archimedean third-order kernel for \(E=389a1\) and \(K=\mathbb Q(\sqrt{-11})\). This is an audit and correction of the earlier draft of this note. It does **not** claim that Monroe's coefficientwise regularization, or Conjecture 17.4(a), has been proved.
 
@@ -249,12 +251,15 @@ Consequently, dominated convergence for \(\langle F_\varepsilon,f\rangle\) does 
 - the level-389 spectral gap is exactly \(a_2(f)=-2\) versus \(1+2=3\);
 - the explicit operator \(P_{f,3}\) isolates \(f\) and kills third-order generalized Eisenstein jets.
 
-**Still open:**
-- prove (H) for the complete theta-weighted pair coefficient, including every higher-order nuisance term and a uniform Hecke-index remainder;
-- derive the exact Rankin–Selberg unfolding and central scalar from the stated \(E_\chi\) normalization, rather than importing the numerical target;
-- only then identify the third derivative with the exact \(L'''(E/K,1)\) expression.
+**Now closed for the canonical regularization:**
+- the exact Rankin normalization and central scalar are derived from GZ Proposition (1.2) and Monroe §11.2;
+- the two traced cusp jets are corrected against GZ Proposition (6.8), and the degree-three cusp correction is uniquely solvable;
+- the Hecke-trick holomorphic projection of the complete theta-weighted family gives the exact third-derivative f-component.
 
-The next calculation is therefore not another numerical cutoff run or another global projection. It is the exact constant-term calculation at every cusp of the full theta–Eisenstein family, followed by the coefficientwise Mellin expansion and the Hecke action on the resulting two-parameter jets. This is the task that can turn the empirical nuisance fit into an exact, canonical finite part at each (m).
+**Still open for the original numerical cutoff:**
+- prove that the particular finite exponential cutoff (e^{-n/X_0}) and its fitted nuisance subtraction converge coefficientwise to the canonical Hecke finite part. This is not needed if the canonical regularization replaces the cutoff in the definition.
+
+The exact cusp constants and the Hecke-trick projection are now recorded in the canonical Rankin/Hecke note. The only analytic task left, if one insists on retaining Monroe's numerical implementation unchanged, is the coefficientwise proof that its fitted cutoff converges to that canonical finite part.
 
 The arithmetic BSD comparison remains separate; no global BSD or global finiteness of \(\Sha\) is claimed by this note.
 
@@ -262,7 +267,7 @@ The arithmetic BSD comparison remains separate; no global BSD or global finitene
 
 Monroe v15, §9.3, explicitly rules out the two tempting shortcuts considered there: products of derived Heegner divisors have trivial Albanese image, and the standard higher-Chow regulator route naturally concerns a non-central value rather than the central leading term. The paper's conclusion is that no new archimedean metric enters: the real metric remains the Néron–Tate pairing on \(E(\mathbb Q)\). Its open geometric problem is to interpret the third derivative of the kernel in a way analogous to the higher Gross–Zagier formulas over function fields.
 
-Accordingly, even after the coefficientwise analytic theorem \((H_m)\) is proved, the final arithmetic comparison is not automatic. One must still prove that the geometrically regularized third-order kernel has the determinant-line realization dictated by the Néron–Tate regulator (with the already-fixed period, isogeny, torsion, and Tamagawa normalizations). This is the higher Gross–Zagier/determinant comparison; it is not supplied by the existence of the cusp-first integral or by the numerical projection.
+Even after the canonical analytic theorem is established, the final arithmetic comparison is not automatic. One must still prove that the geometrically regularized third-order kernel has the determinant-line realization dictated by the Néron–Tate regulator (with the already-fixed period, isogeny, torsion, and Tamagawa normalizations). This is the higher Gross–Zagier/determinant comparison; it is not supplied by the existence of the cusp-first integral or by the numerical projection.
 
 The source itself identifies the determinant conjecture with the BSD leading-term formula in its rank-two setting. Therefore no global BSD or global finiteness of \(\Sha\) follows from the analytic regularization alone.
 
