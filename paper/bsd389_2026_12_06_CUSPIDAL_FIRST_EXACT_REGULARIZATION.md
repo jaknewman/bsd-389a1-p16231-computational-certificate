@@ -113,12 +113,26 @@ a direct exact calculation gives
 \[
 \bigl((T_2-3)^4B_{1,0}\bigr)(1)=-22\log2\ne0.
 \]
-Thus the full mixed nuisance family is not automatically killed by this fourth-power operator. More precisely, writing \(m=2^r u\) with \(u\) odd, an exact divisor calculation gives
+Thus the full mixed nuisance family is not automatically killed by this fourth-power operator. More precisely, for any prime \(\ell\nmid389\), write \(m=\ell^r u\) with \((u,\ell)=1\). Exact divisor splitting gives
 \[
-(T_2-3)B_{1,0}(m)
-=2^{r+1}\log2\,\sigma_1(u).
+\begin{aligned}
+(T_\ell-(1+\ell))B_{1,0}(m)
+&=\ell^{r+1}\log\ell\,\sigma_1(u),\\
+(T_\ell-(1+\ell))B_{0,1}(m)
+&=\log\ell\,\sigma_1(u),
+\end{aligned}
 \]
-The defect is a 2-adic boundary term depending on \(v_2(m)\); repeated applications generate further boundary-supported sequences. This explains why the simple generalized-eigenvector argument does not close the mixed family. The Hecke-jet separator is a genuine partial reduction, not yet a complete cutoff projector.
+where
+\[
+B_{1,0}(m)=\sum_{d\mid m}d\log d,\qquad
+B_{0,1}(m)=\sum_{d\mid m}d\log(m/d).
+\]
+For the local factors \(S_r=\sum_{j=0}^r j\ell^j\) and \(C_r=\sum_{j=0}^r(r-j)\ell^j\), the two defects are exactly
+\[
+S_{r+1}+\ell S_{r-1}-(1+\ell)S_r=\ell^{r+1},\qquad
+C_{r+1}+\ell C_{r-1}-(1+\ell)C_r=1.
+\]
+At \(r=0\), the same formulas hold with the absent lower-index term set to zero. The defect is therefore a prime-by-prime boundary term depending on \(v_\ell(m)\); repeated applications generate further boundary-supported sequences. This explains why the simple generalized-eigenvector argument does not close the mixed family. The Hecke-jet separator is a genuine partial reduction, not yet a complete cutoff projector.
 
 ## 4. The precise theorem now isolated
 
