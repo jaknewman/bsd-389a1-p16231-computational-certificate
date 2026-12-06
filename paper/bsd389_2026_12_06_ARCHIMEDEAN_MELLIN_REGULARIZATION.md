@@ -188,13 +188,44 @@ The poles of \(\mathcal D(z,s)\) at \(z=1\pm s\) then lie to the right of the co
 \]
 The gamma factors in (3.1) give exponential decay on vertical lines, while the Dirichlet factors have polynomial growth. Thus (5.1) is an absolutely convergent contour integral and defines a holomorphic germ at s=0. It is independent of the choice of \(\sigma\) as long as the contour is moved without crossing a pole.
 
-We propose (5.1) as the canonical Mellin finite part of the formal divergent sum
+In fact, (5.1) is not merely a formal prescription: it is the exact constant term of an Abel-damped sum after two explicit polar contributions are removed. Put
 \[
-\sum_{n\ge1}\sigma(n,s)W_\infty(c_m n,s).
+S_{m,X}(s)=\sum_{n\ge1}\sigma(n,s)W_\infty(c_m n,s)e^{-n/X}.
 \]
-Its third derivative at s=0 is therefore an exact, reproducible candidate for the archimedean coefficient, with no numerical cutoff \(n\le X\).
+Choose \(a\) with \(|\Re s|<a<1-|\Re s|\), and choose \(b>1+|\Re s|-a\). Insert the Mellin inversions for \(W_\infty\) and \(e^{-x}\), and use the absolutely convergent Dirichlet series on the line \(\Re(z+w)=a+b\). This gives
+\[
+S_{m,X}(s)=\frac1{(2\pi i)^2}
+\int_{(a)}\int_{(b)}
+\widehat W_\infty(z,s)c_m^{-z}\Gamma(w)X^w
+\mathcal D(z+w,s)\,dw\,dz.
+\]
+Shift the w-contour to \(\Re w=-\delta\), with \(0<\delta<1\). The crossed poles are w=0 and w=1\pm s-z. The residue at w=0 is exactly (5.1). The other two residues are explicit:
+\[
+r_+(s)=\operatorname{Res}_{z=1+s}\mathcal D(z,s)
+=\frac{10}{11}
+\frac{1-11^{-1-s}+11^{-1}}{1-11^{-1-s}}
+L(1+2s,\chi),
+\]
+\[
+r_-(s)=\operatorname{Res}_{z=1-s}\mathcal D(z,s)
+=-\frac{10}{121}
+\frac{L(1-2s,\chi)}{1-11^{-1+s}}.
+\]
+Consequently,
+\[
+\boxed{
+S_{m,X}(s)=\mathcal A_m^{\mathrm{Mellin}}(s)
++\sum_{\varepsilon=\pm1}r_\varepsilon(s)
+\frac1{2\pi i}\int_{(a)}
+\widehat W_\infty(z,s)c_m^{-z}
+\Gamma(1+\varepsilon s-z)X^{1+\varepsilon s-z}\,dz
++O(X^{-\delta}).
+}
+\tag{5.2}
+\]
+The error is uniform for s in a sufficiently small compact neighbourhood of 0. The two polar terms are interpreted together by analytic continuation at s=0, where their poles coalesce. Thus (5.1) is the exact Abel finite part after subtracting the two explicitly determined polar/cusp contributions; the resulting third derivative has no arbitrary cutoff parameter.
 
-**Important logical boundary:** the contour definition alone does not prove that it equals the particular cutoff/constant-term regularization used in Monroe §16. The missing comparison is to show that the Mellin finite part (5.1), after the residues at \(z=1\pm s\) and the cusp terms are accounted for, equals that geometric regularization coefficient-by-coefficient. This is the precise analytic reciprocity lemma now isolated.
+**Remaining comparison:** Monroe's numerical implementation uses a finite cutoff and fitted constant-term shapes. One must still prove that its particular subtraction agrees with the Abel finite part (5.2), or replace it by (5.2) throughout the pair-kernel definition. The latter is a mathematically canonical option, but the global modular-projection identity still has to be proved.
 
 ## 6. The global closure theorem still required
 
