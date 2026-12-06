@@ -137,7 +137,7 @@ Each of the eight fibers in (5) has total degree \(40\). If a point in a fiber h
 \]
 If all their tame residues were trivial, all \(196\) points would be zeros of \(V-1\). But \(V-1\) has at most \(\deg(V)=194\) zeros. Contradiction.
 
-Therefore at least one tame residue is nontrivial. By (1)–(2), its Fricke partner is another unramified point over the negative target point and has inverse residue, also nontrivial. The eight target points are not \(2\)-torsion, so the partner is distinct. We have proved
+Therefore at least one tame residue is nontrivial. By (1)–(2), its Fricke partner is another unramified point over the negative target point and has the same residue, also nontrivial: at \(Wx\), the order of \(\phi^*w_4\) is \(-1\), while \(V(Wx)=V(x)^{-1}\), so the tame symbol is \(V(Wx)^{-1}=V(x)\). The eight target points are not \(2\)-torsion, so the partner is distinct. We have proved
 \[
 \boxed{
 \kappa_4\ne0,\qquad
