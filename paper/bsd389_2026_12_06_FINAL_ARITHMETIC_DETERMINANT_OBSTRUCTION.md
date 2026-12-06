@@ -1,86 +1,165 @@
-# BSD 389a1 — the single remaining arithmetic determinant obstruction
+# BSD 389a1 — exact remaining frontier after the 6 December audit
 
 **Date:** 2026-12-06  
-**Purpose:** state the exact arithmetic theorem still needed after the canonical analytic third-derivative identity.
+**Scope:** distinguish what is already constructed from the genuinely missing derived arithmetic comparison and the original higher Gross–Zagier pairing.
 
-## 1. Restriction of scalars removes no hidden Mordell–Weil index
+## 1. The global Mordell–Weil determinant already exists
 
-Let \(K=\mathbb Q(\sqrt{-11})\), \(E=389a1\), and \(E^{-11}\) be the quadratic twist. The natural isogeny
+Let
 \[
-\Psi:E\times E^{-11}\longrightarrow \operatorname{Res}_{K/\mathbb Q}E
+E/\mathbf Q:\ y^2+y=x^3+x^2-2x,\qquad K=\mathbf Q(\sqrt{-11}),
+\qquad E^D=E^{-11}.
 \]
-has geometric kernel \(E[2]\) and degree \(4\). The rational Mordell–Weil decomposition has index one:
+The saturated rational Mordell–Weil basis is
 \[
+P_1=(0,0),\qquad P_2=(1,0),\qquad E(\mathbf Q)_{\rm tors}=0.
+\]
+Thus the global integral Mordell–Weil determinant
+\[
+\boxed{\Theta_E=P_1\wedge P_2\in\det_{\mathbf Z}E(\mathbf Q)_{\rm free}}
+\]
+is already a primitive generator, independent of Sha. Its real Néron–Tate norm is exactly
+\[
+\boxed{\|\Theta_E\|_{\rm NT}^2
+=\det(\langle P_i,P_j\rangle)_{i,j=1}^2
+=\operatorname{Reg}_{\mathbf Q}(E)>0.}
+\]
+The regulator has an independently certified real interval. This is the **Mordell–Weil determinant**, not the missing derived Euler-system class. The equality between this regulator and the complex leading coefficient is not proved.
+
+## 2. The rank-three base-change lattice also has index exactly one
+
+The twist \(E^{-11}\) has rank one with generator
+\[
+Q_D=(-11/4,117/8),
+\]
+and its image is
+\[
+S=\phi(Q_D)=(1/4,-1/2+\sqrt{-11}/8),\qquad S^\sigma=-S.
+\]
+The exact 2-saturation argument in
+paper/bsd389_2026_12_06_RESTRICTION_OF_SCALARS_INDEX_ONE.md
+proves
+\[
+\boxed{
 E(K)_{\rm free}
-=E(\mathbb Q)_{\rm free}\oplus
-\phi(E^{-11}(\mathbb Q))_{\rm free}.
+=\mathbf ZP_1\oplus\mathbf ZP_2\oplus\mathbf ZS.
+}
 \]
-The ranks are \(2\) and \(1\), respectively. Thus the rank-three regulator over \(K\) is the product of the rank-two and rank-one regulators, with only the standard degree-two height scaling.
+Hence
+\[
+\det E(K)_{\rm free}
+\simeq \det E(\mathbf Q)_{\rm free}
+       \otimes E^{-11}(\mathbf Q)_{\rm free}
+\]
+integrally. The unknown Mordell–Weil index has been removed.
 
-## 2. Period and regulator factors are fixed
-
-With the standard BSD normalization,
+The period and regulator conventions are:
 \[
 \Omega_{E/K}^{BSD}
 =\frac12\Omega_E^{BSD}\Omega_{E^{-11}}^{BSD},
+\qquad
+\operatorname{Reg}_{K}^{BSD}(E)
+=8\operatorname{Reg}_{\mathbf Q}(E)
+  \operatorname{Reg}_{\mathbf Q}(E^{-11}).
 \]
-and
+Thus their product over \(K\) is four times the product of the two rational-field period-regulator products. Conditional on the three BSD formulas, this gives
 \[
-\operatorname{Reg}^{BSD}_{K}(E)
-=8\,\operatorname{Reg}_{\mathbb Q}(E)
-\operatorname{Reg}_{\mathbb Q}(E^{-11}).
+B_K=\frac14 B_{\mathbf Q}(E)B_{\mathbf Q}(E^{-11}),
+\quad
+B_F=\frac{|\Sha(F)|\prod_vc_v}{|E(F)_{\rm tors}|^2}.
 \]
-Consequently, if the three BSD leading-term formulas hold and
+This is a conditional quotient identity, not an unconditional comparison of Sha groups. The separate 2-primary Sha comparison is not supplied by the degree-four isogeny.
+
+## 3. A primitive strict Selmer line also exists—but it is not the derived Kato class
+
+For every good non-anomalous \(p\ge5\) for which \(E(\mathbf Q_p)[p]=0\), the actual rational generators give a primitive integral class
 \[
-B_F=\frac{|\Sha(F)|\prod_v c_v}{|E(F)_{\rm tors}|^2},
+Z_p\in\operatorname{Sel}_0(\mathbf Q,T_pE)
 \]
-then
+by taking the primitive kernel of the one-dimensional local Kummer map. This construction does not assume Sha finite. The exact formula and proof are in
+paper/bsd389_2026_12_04_PRIMITIVE_GLOBAL_MW_DETERMINANT_STRICT_SELmer_LINE_and_GENERALIZED_KATO_SCALAR.md.
+
+This proves that the global Mordell–Weil determinant has a genuine integral p-adic strict-Selmer shadow. It does **not** prove that the *special derived Euler/Kato class* is nonzero. A formal Selmer-complex countermodel already shows that a primitive determinant basis, generic nonvanishing and \(\mu=0\) do not force the first nonzero augmentation coefficient to be a p-adic unit:
+paper/bsd389_2026_12_04_HEEGNER_DETERMINANT_SPECIALIZATION_mu0_NOT_DERIVED_UNIT_COUNTERMODEL.md.
+
+## 4. The exact missing arithmetic scalar
+
+Under the precise auxiliary hypotheses of Castella–Hsieh / Castella for generalized Kato classes, the derived class lies on the strict Selmer line, so one may write
+\[
+\boxed{\kappa_p^{DR}(E,g)=c_p^{DR}\,Z_p.}
+\]
+The published comparison gives, under those hypotheses,
 \[
 \boxed{
-B_K=\frac14 B_{\mathbb Q}(E)B_{\mathbb Q}(E^{-11}).
+c_p^{DR}\ne0
+\quad\Longleftrightarrow\quad
+\Sha(E/\mathbf Q)[p^\infty]\text{ is finite}.
 }
-\tag{2.1}
 \]
-This is a conditional identity of BSD quotients; it is not an unconditional comparison of the Sha or Tamagawa factors.
+The hypotheses are prime-dependent (in particular the cited theorem is an ordinary-prime theorem with an auxiliary CM form and nonvanishing conditions); it is not a theorem for every p, and it does not automatically cover all supersingular or residual-exceptional primes.
 
-The earlier factor \(2\) was the result of using the base-change-invariant height regulator in place of the standard BSD regulator. It is not the standard BSD quotient relation.
+This identifies the precise gap:
 
-## 3. What the analytic theorem now supplies
+1. **Nonvanishing:** prove \(c_p^{DR}\ne0\) for every p outside a genuinely finite exceptional set. This would give cofinite p-primary finiteness.
+2. **Integral valuation:** determine \(v_p(c_p^{DR})\) in the correct determinant lattice, including Tamagawa and local-condition factors. Nonzero alone gives finiteness, not \(\Sha[p^\infty]=0\). To prove the predicted trivial Sha, the corrected leading coefficient must be a unit.
+3. **Uniformity:** make the construction compatible across p, including supersingular and residual-exceptional primes, and obtain a single arithmetic support bound. A finite list of p-primary certificates is not a global finiteness theorem.
 
-The canonical Rankin/Hecke construction proves
+At p=5, the first-layer primitivity result is conditional on the published Stage-XXVII arithmetic certificate. At p=2, the independent 2-descent gives \(\Sha(E/\mathbf Q)[2^\infty]=0\). Neither result supplies the all-prime comparison.
+
+The relevant published higher-rank Kato results prove nonvanishing under explicit Iwasawa hypotheses; they do not turn the primitive Mordell–Weil determinant into a uniformly primitive derived class. See BCGS and the generalized-Kato comparison:
+https://arxiv.org/abs/2312.09301
+https://arxiv.org/abs/2312.01481
+
+## 5. The exact missing archimedean reciprocity
+
+The real period and regulator are fixed, and the independent interval for
 \[
-\frac{(f,H^{(3)})}{(f,f)}
-=\frac{\sqrt{11}}{8\pi^2(f,f)}L'''(E/K,1)
+\Xi_E=\frac{L''(E,1)/2}{\Omega_E^{BSD}\operatorname{Reg}_{\mathbf Q}(E)}
 \]
-for the canonical cusp-corrected Hecke regularization. The archimedean normalization and all traced cusp jets are fixed. The \(p=5\) primitive Kummer wedge is also established conditionally on the exact Stage XXVII arithmetic certificate.
+is very close to \(1\). That interval is not an equality theorem and cannot establish integrality of \(\Xi_E\).
 
-These facts determine the analytic leading term and one \(p\)-adic specialization. They do not determine the finite global group \(\Sha(E/\mathbb Q)\).
+The missing archimedean statement is an independently defined arithmetic/derived regulator whose real realization is exactly the Néron–Tate determinant and whose complex period normalization is exactly the leading coefficient \(L''(E,1)/2\), with the finite Selmer/Fitting factor independently identified. This is the rank-two higher Gross–Zagier / Bloch–Kato determinant comparison. Merely naming the determinant line or choosing \(\Xi_E\) as its scalar would be circular.
 
-## 4. The one remaining theorem
+Over \(K\), Monroe v15 makes the target explicit in Question 17.5: an arithmetic intersection pairing on Heegner data, independent of L-functions, with:
+- the trilogarithmic Green term \(g_2\) at infinity;
+- the squared local Gross lengths and split-prime weights;
+- the definite quaternionic contributions for \(|S|=3\);
+- value equal to a \(3\times3\) Néron–Tate determinant.
 
-Because the rank-one twist is in the Gross–Zagier–Kolyvagin range, the unresolved global arithmetic content is the rank-two BSD determinant for \(E/\mathbb Q\). In determinant-line language, one must construct, independently of \(\Sha\), a primitive integral derived zeta element
+The counting identities for the definite orders are proved, but the moduli interpretation for \(|S|=3\) and the global arithmetic pairing are open. The paper itself states that Conjecture 17.4(b), given (a), is equivalent to BSD over \(K\). Thus this is not a consequence of the local counting theorem.
+
+## 6. Important analytic-scope correction
+
+The new Rankin/Hecke note constructs a canonical cusp-corrected holomorphic projection and computes its f-pairing exactly by unfolding. That is a valid analytic construction.
+
+It does **not yet** prove Monroe v15 Conjecture 17.4(a) for the per-pair object of Definition 17.3. The missing coefficientwise theorem must identify the actual pair decomposition—including the complete shifted theta factor, finite terms, the ramified-11 sign, archimedean terms, three-prime contributions and cusp constants—with the canonical Hecke projection. The original fitted exponential cutoff is also not proved equivalent to it.
+
+Therefore the precise status is:
+- exact Rankin pairing for the newly defined canonical projection: **proved**;
+- identity of that projection with Monroe's original per-pair regularization: **open**;
+- higher Gross–Zagier arithmetic pairing and determinant reciprocity: **open**.
+
+The canonical projection must not be used to claim that the manuscript's original Conjecture 17.4(a) has been proved.
+
+## 7. Exact closure theorem sought
+
+A complete proof for \(389a1/\mathbf Q\) would require a single coherent comparison package with three independent maps:
+
 \[
-\mathcal Z_E^{(2)}\in\Delta_{\rm mot}(E/\mathbb Q)\otimes_{\mathbb Q}\mathbb Q,
+\begin{array}{c}
+\text{Heegner / generalized-Kato derived class}\\
+\downarrow\ \text{integral leading-term comparison}\\
+\det_{\mathbf Z_p} C_f(E/\mathbf Q,T_pE)
+\end{array}
 \qquad
-\operatorname{real}_p(\mathcal Z_E^{(2)})
-\in\det_{\mathbb Z_p}C_f(E/\mathbb Q,\mathbb Z_p)^{-1}
-
+\begin{array}{c}
+\Theta_E=P_1\wedge P_2\\
+\downarrow\ \text{Néron--Tate realization}\\
+\operatorname{Reg}_{\mathbf Q}(E)
+\end{array}
 \]
-whose \(p\)-adic realizations are integral and primitive at every relevant prime and whose archimedean realization is the Néron–Tate determinant of a basis of \(E(\mathbb Q)\).
+and a proved archimedean reciprocity identifying their rational normalizations with \(L''(E,1)/2\).
 
-The required reciprocity statement is not merely nonvanishing:
-\[
-\operatorname{per}_\infty(\mathcal Z_E^{(2)})
-\quad\text{must equal the exact rank-two leading-term element,}
-\]
-with the already-fixed real period, Manin/isogeny, torsion, and Tamagawa normalizations. Its integral \(p\)-adic realizations must identify the finite cohomology of the Selmer complex, not just one specialization modulo \(5\).
+The p-adic comparison must control the *finite* Sha Fitting ideal, not only the rational Selmer corank or a primitive Mordell–Weil line. The archimedean comparison must be established independently of BSD, not inferred from the conjectural arithmetic side.
 
-If this theorem is proved, the determinant formula identifies the remaining finite Selmer factor and gives the rank-two BSD leading term. Conversely, proving the exact leading-term formula is precisely the arithmetic content of this theorem. It is therefore the higher Gross–Zagier/Bloch–Kato determinant comparison, not another local computation.
-
-## 5. What does not close it
-
-- The \(p=5\) class \(D_{5,K}\notin(5,T)M\) proves a primitive first-layer specialization, conditional on Stage XXVII. It does not construct a single global integral determinant-line element compatible at every prime.
-- The norm-kernel \(K_2\) symbol is nonzero and has zero corestriction, but its residue-height identity is not a map to the full Bloch–Kato determinant line.
-- The analytic third-derivative identity fixes the archimedean side but does not prove the arithmetic determinant comparison.
-
-**Conclusion:** the analytic half is now closed under the canonical Hecke/cusp-corrected definition. The remaining global BSD obstruction is exactly the primitive integral rank-two derived zeta element and its archimedean Néron–Tate reciprocity. No global Sha finiteness or complete BSD proof is claimed.
+**Final verdict:** the global Mordell–Weil determinant, its real Néron–Tate norm, the rank-three lattice index-one decomposition, and the primitive strict Selmer shadows are already constructed. The remaining work is not to construct another MW wedge. It is to prove the derived coefficient \(c_p^{DR}\) has the correct nonzero integral valuation uniformly in p, and to establish the higher Gross–Zagier archimedean reciprocity (including the coefficientwise identification of the original per-pair kernel). These are the exact unresolved BSD-level statements. No global Sha finiteness or complete BSD proof is claimed.
