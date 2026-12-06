@@ -312,3 +312,20 @@ The global primitive Mordell–Weil determinant \(\Theta_E=P_1\wedge P_2\) exist
 - Gross–Zagier, *Heegner points and derivatives of \(L\)-series*, Proposition (1.2), Proposition (3.2), Proposition (6.2), Proposition (6.8), and equations (6.3)–(6.7).
 - Monroe v15 supplied PDF, §§11.2, 16–19, Conjecture 17.4 and Question 17.5.
 - The local hypergeometric Mellin transform and trilogarithm formula are exact local identities; they are not substituted for the full theta-weighted automorphic projection.
+
+
+## 9. Exact proof of the local trilogarithmic Green function (2026-12-06 addendum)
+
+The closed form for \(g_2\), previously described in Monroe v15 §18.5 as a numerical identification, now has an exact proof from the differential equation and the hypergeometric boundary condition. In \(x=1/u\), \(G=\log(1+x)\), the candidate
+\[
+F(x)=\frac{G^3}{3}+\operatorname{Li}_2(-x)G
+-2\operatorname{Li}_3(-x)-2\operatorname{Li}_3(x/(1+x))
+\]
+satisfies
+\[
+F'(x)=-\frac{\operatorname{Li}_2(-x)}{1+x},\qquad
+\frac{d}{dx}((1+x)F'(x))=\frac{\log(1+x)}x.
+\]
+The dilogarithm identity needed for the cancellation follows by differentiating both sides and checking at \(x=0\). Since \(\Delta g_2=g_0/u\), this proves the required inhomogeneous equation. Also \(F(x)=x^2/2+O(x^3)\), while the hypergeometric family selects \(g_2=O(u^{-2})\); this boundary condition makes the solution unique. Hence the trilogarithmic expression is exact, not numerical. Full proof: [EXACT_TRILOGARITHMIC_GREEN_PROOF](bsd389_2026_12_06_EXACT_TRILOGARITHMIC_GREEN_PROOF.md).
+
+This closes the local special-function identity only. It does not close the coefficientwise identification with Monroe's original cutoff or the global arithmetic reciprocity of Question 17.5.
