@@ -107,3 +107,19 @@ The construction and the precise unproved dictionary/global identity are documen
 paper/bsd389_2026_12_06_ARITHMETIC_COMPARISON_RANK3_SPECIAL_CYCLES.md.
 
 Still open: global moduli realization of \(L_\gamma\), local integral embeddings and matching to Monroe's factors (including 2 and 11), archimedean Green-current identification, and the global \(f\otimes f\) arithmetic theta/height identity. No BSD conclusion is claimed.
+
+
+### Clifford invariant and standard-cycle obstruction
+
+The ternary lattice \(L_\gamma\) diagonalizes as
+\[
+\langle m,44N(\alpha),44\cdot389d\,N(\beta)\rangle.
+\]
+Its even Clifford algebra is exactly
+\[
+C^+(L_\gamma)\simeq(-11,-389d)=B_S.
+\]
+Therefore the standard rank-three special cycle on \(\mathrm{Ell}\times\mathrm{Ell}\) has local obstruction set \(S\); Chen–Zhu's Lemma 8.2.2(d) allows a nonempty rank-three cycle only when this set is a singleton. For \(|S|=3\), the ordinary split modular-surface cycle is empty and cannot account for the nonzero \(6\prod_{q\in S}\ell_q\) contribution.
+
+This rules out the naive ordinary special-cycle construction. The desired object must be a genuinely multi-place inner-form/relative derived class retaining all three ramified places. The full Clifford calculation and the exact scope limitation of the He–Zhu split local model are recorded in
+paper/bsd389_2026_12_06_ARITHMETIC_COMPARISON_RANK3_SPECIAL_CYCLES.md.
