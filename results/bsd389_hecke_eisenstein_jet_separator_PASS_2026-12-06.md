@@ -45,3 +45,16 @@ and differentiation: the \(j\)-th derivative is a generalized eigenvector of nil
 `HECKE_JET_SEPARATOR_FINITE_CHECK_PASS`
 
 The stored script is the reproducible entry point for the same finite checks. This verifies the exact spectral gap (a_2(f)=-2) versus the Eisenstein eigenvalue (3), and the annihilation of the displayed one-parameter Eisenstein jets. It does **not** prove that every higher-order nuisance term in Monroe v15, §16.2, belongs to this jet space. That inclusion and the uniform remainder estimate are precisely hypothesis (H) in the corrected cusp-first note.
+
+
+## Important limitation: mixed divisor-log obstruction
+
+For
+\[
+B_{1,0}(m)=\sum_{d\mid m}d\log d,
+\]
+the same Hecke operator does not annihilate the full mixed divisor-log family. Directly from the coefficient formula,
+\[
+\bigl((T_2-3)^4B_{1,0}\bigr)(1)=-22\log2\ne0.
+\]
+The reproducer now checks this exact counterexample as well. Thus the one-parameter Eisenstein-jet separator cannot be promoted to the complete nuisance fit without enlarging and identifying the relevant Hecke-stable module.
