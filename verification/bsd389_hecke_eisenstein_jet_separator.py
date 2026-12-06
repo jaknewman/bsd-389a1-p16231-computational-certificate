@@ -10,9 +10,12 @@ This script verifies:
   * the same operator does not annihilate the full mixed divisor-log
     family: (T_2-3)^4 B_{1,0}(1) = -22 log(2).
 
-The all-m jet identity follows algebraically from the Hecke eigenfamily
-relation T_2 A(u)=(2^u+2^(1-u))A(u); the finite checks are reproducibility
-guards, not substitutes for that proof.
+The all-m one-parameter jet identity follows algebraically from the Hecke
+eigenfamily relation T_2 A(u)=(2^u+2^(1-u))A(u). The mixed-log formulas are
+explained by the two-parameter family
+A_m(k,s)=sum_{d|m} d^(k-1-s)(m/d)^s and its weight-dependent Hecke operator.
+The finite checks are reproducibility guards, not substitutes for those
+algebraic identities.
 """
 
 from functools import lru_cache
