@@ -179,10 +179,54 @@ because \(C_\infty^{GZ}(0;y)=0\). Here \(C^{(1)},C^{(2)},C^{(3)}\) are the expli
 
 The second cusp is obtained by applying Gross–Zagier's explicit transformation formula (2.2) to the two terms in (1). This is a two-cusp calculation after trace, not four unrelated normalizations at level \(4279\).
 
-## 5. What this closes
+## 5. The second cusp of the level-\(11\) factor
+
+The second cusp of the level-\(11\) Eisenstein factor can also be computed directly. With the normalized Fricke matrix
+\[
+W_{11}=\begin{pmatrix}0&-1\\11&0\end{pmatrix},
+\]
+the lattice-sum definition (2.1), after the substitution \(c=11n,\ d=-m\), gives
+\[
+\boxed{\mathcal E_u|_1W_{11}=-i\,E_u^{(1)}.}
+\tag{11}
+\]
+The theta transformation for the discriminant \(-11\) gives
+\[
+\Theta_K|_1W_{11}=-i\,\Theta_K.
+\tag{12}
+\]
+Also, the constant term of \(E_u^{(1)}\) at infinity is
+\[
+\operatorname{CT}_\infty E_u^{(1)}(y)
+=L(1+2u,\chi)y^u.
+\]
+Consequently the product \(F_u=\mathcal E_u\Theta_K\), before the \(N=389\) trace and \(U_{11}\) operation, has the exact second-cusp constant
+\[
+\boxed{
+\operatorname{CT}_0 F_u(y)
+=-\frac12L(1+2u,\chi)y^u.
+}
+\tag{13}
+\]
+Its third derivative is
+\[
+\boxed{
+\left.\partial_u^3\operatorname{CT}_0F_u(y)\right|_{u=0}
+=-\frac12\left[
+8L^{(3)}(1,\chi)+12L^{(2)}(1,\chi)t
++6L^{(1)}(1,\chi)t^2+L(1,\chi)t^3
+\right],
+\quad t=\log y.
+}
+\tag{14}
+\]
+Equations (4), (7), and (13)–(14) give both cusp constants of the level-\(11\) factor in exact form. The trace formula (2.4) transports these through the \(U_{11}\) operator to the two cusp classes at level \(389\).
+
+## 6. What this closes
 
 - The canonical Gross–Zagier Eisenstein family at \(D=-11,N=389,k=1\) is explicit.
 - The trace reduces the four level-\(4279\) cusp classes to the two cusp classes at level \(389\) for the newform pairing.
-- The constant term at infinity, its two scattering exponents, its sign, and its complete third-order logarithmic polynomial are exact.
+- The two cusp constants of the level-\(11\) factor, their signs, and the third-order logarithmic jets are exact.
+- The complete third-order constant at infinity of the traced family is given by (7), with the Monroe scalar determined conditionally by (8)–(10).
 
-What remains is to compute the second cusp transform in the same normalization, fix the scalar \(c(u)\) from Monroe's §11.2 convention, and prove that the coefficientwise Mellin finite part is exactly the \(f\)-projection of this traced family. The higher Gross–Zagier arithmetic comparison with the Néron–Tate determinant remains a separate open theorem.
+What remains is to push the second-cusp constant through the \(N=389\) trace with its exact scaling, verify the coefficientwise equality between the Mellin finite part and the \(f\)-projection of the traced family, and then prove the higher Gross–Zagier arithmetic comparison with the Néron–Tate determinant.
