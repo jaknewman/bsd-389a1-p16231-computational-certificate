@@ -60,4 +60,6 @@
 - Construct a primitive integral rank-two derived zeta element in the full Bloch–Kato determinant line, independently of \(\Sha\), and prove its archimedean realization is the rank-two Néron–Tate determinant. The \(p=5\) Kummer wedge is one specialization test, not a global determinant-line element.
 - Prove the higher Gross–Zagier arithmetic determinant comparison. This is the remaining BSD leading-term obstruction; the nonzero norm-kernel \(K_2\) symbol and the canonical analytic identity do not supply it.
 
+The final arithmetic reduction and exact missing theorem are stated in paper/bsd389_2026_12_06_FINAL_ARITHMETIC_DETERMINANT_OBSTRUCTION.md.
+
 **Status:** the analytic identity is closed for the canonical cusp-corrected Hecke regularization. The original cutoff equivalence and, decisively, the arithmetic determinant comparison remain open. Global BSD and global finiteness of \(\Sha(389a1/\mathbb Q)\) are not claimed.
