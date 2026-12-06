@@ -134,7 +134,7 @@ A numerical consistency check using the period lattice of 389a1 gives
 \[
 \Omega_{\infty}(E/K)=9.82009198223077,
 \quad
-\Omega_{E/K}^{\rm BSD}=2.961? 
+\Omega_{E/K}^{\rm BSD}=2.96086913743972 
 \]
 where the last quantity is the raw volume divided by \(\sqrt{11}\). The exact relation is (4.2); no numerical approximation is needed for it.
 
