@@ -1,168 +1,164 @@
-# BSD 389a1 — cuspidal-first exact regularization of the third-order Heegner-pair kernel
+# BSD 389a1 — canonical cuspidal pairing and the exact cutoff obstruction
 
 **Date:** 2026-12-06  
-**Scope:** the archimedean realization only, for \(E=389a1\) and \(K=\mathbb Q(\sqrt{-11})\). This note gives a canonical, exact regularization of the **cuspidal \(f_{389a1}\)-component**. It does not claim the arithmetic part of Conjecture 17.4(b), which remains the BSD comparison.
+**Scope:** the archimedean third-order kernel for \(E=389a1\) and \(K=\mathbb Q(\sqrt{-11})\). This is an audit and correction of the earlier draft of this note. It does **not** claim that Monroe's coefficientwise regularization, or Conjecture 17.4(a), has been proved.
 
-## 1. The point that must be regularized
+## 1. The source's actual status
 
-Put \(N=389\), \(D=-11\), \(M=N|D|=4279\), and \(\chi=\chi_{-11}\). Let \(f=f_{389a1}\) be the normalized weight-two newform. The theta coefficient is
+Monroe v15, §16.2, applies the coefficientwise smoothing \(e^{-n/X_0}\) to the divergent archimedean \(n\)-sum, with \(X=200000\) and \(X_0=X/10,X/20\). It then fits and removes nuisance terms of Eisenstein type jointly with the modular-symbol projection. Section 16.4 reports a finite-cutoff numerical comparison. Section 19.5 states that the remaining proof of Conjecture 17.4(a) is the exact analytic regularization, not a limit checked numerically.
+
+Therefore:
+- the ratio \(0.999\pm0.007\) is numerical evidence, not an exact identity;
+- the two finite values \(X_0=X/10,X/20\) are stability checks, not a proof of an \(X_0\to\infty\) limit;
+- the fitted nuisance terms have not, in the manuscript, been proved to be the complete exact polar part of the cutoff;
+- a cusp-first regularization is a valid canonical alternative, but its equality with the particular coefficientwise procedure is an additional theorem.
+
+This distinction is essential. The earlier version of this note overstated the status by identifying a canonical cusp pairing with the coefficientwise regularization and by asserting an unfolded product formula without deriving it from the exact normalization in §11.2. Those claims are withdrawn here.
+
+## 2. What is already canonical
+
+Let \(F_\varepsilon(z)\) denote the full weight-two automorphic family built from the theta series \(\Theta_K\) and the weight-one Eisenstein family \(E_\chi(z,\varepsilon)\), with the exact normalizations of Monroe v15, §§11.2 and 16. For the normalized newform \(f=f_{389a1}\), define
 \[
-r(a)=\sum_{d\mid a}\chi(d).
-\]
-
-The exact pair-counting theorem in Monroe v15, §17.1, says that the number of Hecke-pairs at index \(m\) and archimedean index \(n\) contains the factor
-\[
-r(m|D|+nN)=r(11m+389n).
-\]
-Consequently the full archimedean coefficient is not merely a sum of the local factor \(\sigma(n,s)W_\infty(389n/(11m),s)\): it contains this theta coefficient as well. This distinction is essential.
-
-The previous Mellin note has been corrected accordingly: its Dirichlet series \(\sum_n\sigma(n,s)n^{-z}\) is a local-factor calculation, not the complete pair coefficient.
-
-## 2. Define the regularization before expanding into pairs
-
-Let
-\[
-F_s(z)=\Theta_K(z)E_\chi(z,s-1),
-\]
-with exactly the theta and weight-one Eisenstein normalizations used in Monroe v15, §§11.2 and 16. Let
-\[
-\mathscr K_s=\operatorname{Hol}_2(F_s)
-\]
-be the weight-two holomorphic projection at level \(M\). Embed \(f\) at that level and use the same Petersson normalization throughout.
-
-For a cusp form \(f\), holomorphic projection is adjoint to the inclusion of holomorphic cusp forms:
-\[
-\boxed{\;
-\langle \operatorname{Hol}_2(F_s),f\rangle_{\rm Pet}
-=\langle F_s,f\rangle_{\rm RS}.
-\;}
-\tag{2.1}
-\]
-The right-hand side is well-defined near the central point: \(f\) vanishes exponentially at every cusp, while \(F_s\) has at most the standard Eisenstein moderate growth. Formula (2.1) is therefore the canonical definition of the cuspidal component even when the separate Fourier-coefficient sums used to display it are divergent.
-
-Define the **cuspidal-first regularization** by
-\[
-\boxed{\;
-\mathscr K_{f,\rm can}(s)
-:=\frac{\langle F_s,f\rangle_{\rm RS}}{(f,f)}.
-\;}
-\tag{2.2}
-\]
-This order of operations is deliberate: first pair with the cusp form, then differentiate. It does not assign an artificial value to each divergent coefficient separately.
-
-## 3. A modular-invariant cusp-truncation regularization
-
-The canonical regularization can be approximated without imposing a non-modular cutoff on individual Fourier coefficients. For \(R>1\), choose a smooth \(\Gamma_0(M)\)-invariant function \(\eta_R\) on the modular curve which is \(1\) on the compact core and on the portions of every cusp with height at most \(R\), and which is \(0\) sufficiently far out in each cusp, say beyond height \(2R\). Put
-\[
-F_{s,R}(z)=\eta_R(z)F_s(z),\qquad
-\mathscr K_{s,R}=\operatorname{Hol}_2(F_{s,R}).
-\]
-This is an automorphic, compactly supported input for holomorphic projection.
-
-For every cusp form \(f\), adjointness gives
-\[
-\langle\mathscr K_{s,R},f\rangle_{\rm Pet}
-=\langle F_{s,R},f\rangle_{\rm RS}.
-\]
-The Eisenstein family and its first three parameter derivatives have at most polynomial growth in each cusp, whereas \(f\) decays exponentially at every cusp. Thus, uniformly for \(s\) in a compact neighbourhood \(U\) of \(1\), and for \(0\le j\le3\),
-\[
-\left|
-\partial_s^j\langle(F_s-F_{s,R}),f\rangle_{\rm RS}
-\right|
-\le C_{U,j}R^{B_{U,j}}e^{-2\pi R}
-\longrightarrow0.
-\tag{3.1}
-\]
-It follows that
-\[
-\boxed{\;
-\lim_{R\to\infty}
-\left.\partial_s^3\langle\mathscr K_{s,R},f\rangle_{\rm Pet}\right|_{s=1}
+\mathcal R_f(\varepsilon)
 =
-\left.\partial_s^3\langle F_s,f\rangle_{\rm RS}\right|_{s=1}.
-\;}
-\tag{3.2}
+\int_{\Gamma_0(4279)\backslash\mathbb H}
+F_\varepsilon(z)\,\overline{f(z)}\,y^2\,\frac{dx\,dy}{y^2},
 \]
-The same holds for derivatives of order zero, one, and two. This is an exact, modular-invariant regularization of the cuspidal component. It is independent of the particular smooth cutoff profile \(\eta_R\), because the difference of two such profiles is supported in the cusp tails and obeys the same exponential estimate.
+with the Petersson measure and oldform embedding fixed as in the source.
 
-This argument deliberately regularizes **after pairing with the cusp form**. It does not claim that the specific coefficientwise \(e^{-n/X_0}\) cutoff used for the numerical tables in Monroe v15 is term-by-term identical to \(\eta_R\); that comparison is not needed to define the canonical cuspidal value. The coefficientwise cutoff remains a numerical approximation, while (3.2) supplies the exact analytic definition.
-
-## 4. The complete pair decomposition is retained
-
-At finite \(X\), the holomorphic projection can be expanded term by term. Its archimedean \(m\)-coefficient contains
+This integral is well-defined wherever \(F_\varepsilon\) has moderate growth: \(f\) decays exponentially at every cusp. If \(\eta_R\) is a smooth automorphic cutoff equal to one on the compact core and zero sufficiently far out in each cusp, then
 \[
-\sum_{n\ge1}
-r(11m+389n)\,\sigma(n,s-1)\,
-W_\infty\!\left(\frac{389n}{11m},s-1\right)e^{-n/X},
-\tag{4.1}
+\mathcal R_{f,R}(\varepsilon)
+=
+\langle \eta_R F_\varepsilon,f\rangle
+\longrightarrow
+\mathcal R_f(\varepsilon)
 \]
-together with the finite local terms. Thus the theta coefficient omitted from a purely local Mellin calculation is present in (4.1).
+locally uniformly in \(\varepsilon\), together with its first three derivatives. Indeed, the omitted cusp tails are bounded by a polynomial in the cusp height times the exponential decay of \(f\).
 
-The exact pair-counting identities of Monroe v15, §§17–18, convert the coefficients of this holomorphic projection into the indefinite and definite pair sums. Differentiating the local archimedean family at \(\varepsilon=s-1=0\) gives
+Thus there is a canonical, modularly invariant cusp-first value. It is independent of the smooth cusp-cutoff profile. This fact alone does **not** identify it with the coefficientwise \(e^{-n/X_0}\) procedure: the latter is imposed at one Fourier cusp and is not automorphic for finite \(X_0\).
+
+## 3. Exact spectral separation available at level 389
+
+The minimal model is
 \[
-\partial_\varepsilon W_\infty(u,0)=g_0(u),
+E:\quad y^2+y=x^3+x^2-2x.
 \]
+Over \(\mathbb F_2\), both \(x=0\) and \(x=1\) give two affine points, and there is the point at infinity. Hence
 \[
-\partial_\varepsilon^3 W_\infty(u,0)
-=6g_2(u)+3\bigl(\gamma_E^2+\zeta(2)\bigr)g_0(u),
+\#E(\mathbb F_2)=5,\qquad
+a_2(E)=2+1-5=-2.
 \]
-where \(g_0(u)=\log(1+1/u)\) and \(g_2\) is the exact trilogarithmic Green function established in the local Mellin note. Derivatives of \(\sigma(n,\varepsilon)\) give the squared local-length terms; the finite local factors give the one-prime and three-prime definite contributions. Since (4.1) is the full Fourier expansion of \(F_{s,X}\) before projection, no range restriction on the Hecke index and no omission of the \(|S|=3\) terms is involved.
-
-Consequently, the canonical regularization of the pair decomposition is precisely the \(f\)-component of (2.2), not the local Dirichlet series of the previous note.
-
-## 5. Exact Rankin–Selberg evaluation
-
-The unfolding identity in Monroe v15, §11.2, is
+The weight-two Eisenstein eigensystem at prime level \(389\) has
 \[
-\langle F_s,f\rangle_{\rm RS}
-=\mathcal U(s)\,
-L^{(389)}(\chi,2s-1)L(E,s)L(E^{-11},s),
-\tag{5.1}
+T_2\text{-eigenvalue }1+2=3.
 \]
-where \(\mathcal U(s)\) is the explicit gamma and elementary local factor determined by the stated normalization of \(E_\chi\) and the Petersson measure. Since
+There is therefore an exact spectral gap
 \[
-L(E/K,s)=L(E,s)L(E^{-11},s)
-\]
-has exact order three at \(s=1\), write
-\[
-\mathscr K_{f,\rm can}(s)=C_f(s)L(E/K,s).
-\]
-The exact first-order normalization is fixed by the classical Gross–Zagier formula: at order one,
-\[
-W_{\rm fin}(t,0)=1,\qquad
-\partial_\varepsilon W_\infty(t,0)=g_0(t),
-\]
-and the corrected finite local factor at \(11\) gives the Gross–Zagier local decomposition. The standard Gross–Zagier scalar is \(u_K^2\sqrt{|D|}/(8\pi^2(f,f))\). Here \(u_K=1\) and \(|D|=11\), so this fixes the central scalar in the normalization of Conjecture 17.4(a) to
-\[
-C_f(1)=\frac{u_K^2\sqrt{|D|}}{8\pi^2(f,f)}
-=\frac{\sqrt{11}}{8\pi^2(f,f)}.
-\tag{5.2}
-\]
-No derivative of \(C_f(s)\) contributes to the third derivative, because the first three Taylor coefficients of \(L(E/K,s)\) below degree three vanish. Therefore
-\[
-\begin{aligned}
-\left.\partial_s^3\mathscr K_{f,\rm can}(s)\right|_{s=1}
-&=C_f(1)L'''(E/K,1)\\[2mm]
-&=\boxed{\frac{\sqrt{11}}{8\pi^2(f,f)}L'''(E/K,1)}.
-\end{aligned}
-\tag{5.3}
+a_2(f)-3=-5.
 \]
 
-This is exactly the analytic identity asserted in Conjecture 17.4(a), with the regularization interpreted in the canonical cuspidal-first sense (2.2). The proof uses the standard adjointness of holomorphic projection, the standard Rankin–Selberg unfolding, the exact first-order Gross–Zagier normalization, and the proved pair-counting identities. The reported numerical ratio \(0.999\pm0.007\) is consistent with (5.3), but remains a finite-cutoff computation rather than the proof of (5.3).
+On formal weight-two coefficient sequences \(a=(a_m)_{m\ge1}\), use
+\[
+(T_2a)_m=a_{2m}+2\,\mathbf 1_{2\mid m}\,a_{m/2}.
+\]
+The first-order divergence stated in Monroe v15, §16.2,
+\[
+-\frac{11}{389}\,\sigma_1(m)\log X,
+\]
+is an exact Eisenstein eigenvector: \(T_2\sigma_1=3\sigma_1\). It is annihilated by \(T_2-3\), while \(T_2-3\) acts on \(f\) by \(-5\).
 
-## 6. Scope and status
+More generally, consider the formal Eisenstein coefficient family
+\[
+A_m(u)=\sum_{d\mid m}d^{\,1-u}(m/d)^u.
+\]
+Its Hecke relation at \(2\) is
+\[
+T_2 A(u)=\bigl(2^u+2^{1-u}\bigr)A(u).
+\]
+Differentiating \(j\) times at \(u=0\) shows
+\[
+(T_2-3)^{j+1}A^{(j)}(0)=0.
+\]
+In particular, the fourth power kills all jets of this one-parameter Eisenstein family through order three. The \(j\)-th derivative has coefficients
+\[
+A_m^{(j)}(0)
+=
+\sum_{d\mid m}d\bigl(\log(m/d)-\log d\bigr)^j.
+\]
 
-**Closed in the cuspidal \(f_{389a1}\)-component:**
-1. A modular-invariant cusp-truncation has a unique limit after Petersson pairing with \(f\), uniformly through the third derivative.
-2. The full theta coefficient \(r(11m+389n)\) is retained; the local Mellin factor is not mistaken for the full pair coefficient.
-3. The canonical third-order pair sum is the third derivative of the Rankin–Selberg family.
-4. The exact normalization is the Gross–Zagier normalization, giving (5.3).
+Let \(e_f\) be the primitive idempotent of the exact Hecke algebra on the \(+\)-modular-symbol space of level \(389\), acting as identity on the \(f\)-eigensystem and zero on the other cuspidal eigensystems. Such an idempotent exists by semisimplicity and multiplicity one. The operator
+\[
+\boxed{\quad
+P_{f,3}:=\frac1{625}\,e_f(T_2-3)^4
+\quad}
+\]
+acts as identity on \(f\), since \((-5)^4=625\), and kills every other cuspidal eigensystem. It also kills every generalized Eisenstein vector known to lie in the \(T_2=3\) jet space of order at most three.
 
-**Not claimed:**
-- Equality of the specific coefficientwise \(e^{-n/X_0}\) cutoff sequence with the modular cusp-truncation limit (3.2).
-- A coefficient-by-coefficient finite part for every \(m\), independent of the cusp projection.
-- A moduli interpretation of the three-prime Eichler-order pairs beyond the counting theorem already proved.
-- The arithmetic identity Conjecture 17.4(b), which is equivalent to BSD for \(E/K\) once (a) is known.
-- Global finiteness of the full Tate–Shafarevich group.
+This gives an exact replacement for numerical least-squares removal **once** the cutoff polar terms have been shown to lie in that generalized Eisenstein jet space.
 
-The exact archimedean realization needed for the \(f_{389a1}\)-isotypic third-order identity is closed under the canonical cuspidal-first regularization. If one insists on identifying this value with the particular coefficientwise \(e^{-n/X_0}\) sequence used in the numerical tables, that narrower cutoff-equivalence question remains separate. Beyond this analytic normalization, the BSD obstruction is arithmetic.
+## 4. The precise theorem now isolated
+
+Write \(c_m(X,\varepsilon)\) for the complete coefficient obtained by applying the termwise holomorphic-projection integral to the full pair contribution, including
+\[
+r(11m+389n)\,
+\sigma(n,\varepsilon)\,
+W_\infty\!\left(\frac{389n}{11m},\varepsilon\right)
+e^{-n/X}.
+\]
+The theta coefficient \(r(11m+389n)\) must remain present; the local Dirichlet series \(\sum_n\sigma(n,\varepsilon)n^{-z}\) alone is not the complete pair coefficient.
+
+The exact cutoff comparison would follow from the following statement, through derivative order three:
+\[
+\tag{H}
+c(X,\varepsilon)
+=
+c^{\mathrm{can}}(\varepsilon)
++
+\sum_{\nu}b_\nu(X,\varepsilon)\,E_\nu
++
+R_X(\varepsilon),
+\]
+where:
+1. every \(E_\nu\) lies in the generalized Eisenstein \(T_2=3\) jet space of order at most three;
+2. \(P_{f,3}R_X^{(j)}(0)\to0\) for \(0\le j\le3\);
+3. the remainder estimate is uniform for the full Hecke-index projection, not merely for a fixed finite range \(m\le M\).
+
+If (H) is proved, then
+\[
+\lim_{X\to\infty}P_{f,3}\,c^{(j)}(X,0)
+=
+P_{f,3}\,c_{\mathrm{can}}^{(j)}(0),
+\qquad 0\le j\le3,
+\]
+and the limit is independent of the fitted nuisance coefficients. This is the exact, Hecke-equivariant version of the regularization comparison.
+
+The first-order part of (H) is already verified by the explicit \(\sigma_1(m)\log X\) divergence. The one-parameter divisor-log jets displayed in §3 are also annihilated exactly. What has **not** yet been established is that every higher-order nuisance term in Monroe's §16.2—including the full mixed divisor-log family and the \(X^rK(m)\log^i m\) terms—belongs to this same generalized Eisenstein jet space, with a remainder uniform in \(m\).
+
+## 5. Why the old cusp-truncation argument does not prove (H)
+
+The cusp-first pairing is an integral over the modular quotient and is controlled by exponential decay of \(f\). The coefficientwise cutoff is a non-automorphic Fourier truncation at one cusp. Standard adjointness of holomorphic projection applies to the full automorphic family, not automatically to the non-automorphic truncated family.
+
+Consequently, dominated convergence for \(\langle F_\varepsilon,f\rangle\) does not by itself prove convergence of the modular-symbol projection of \(c_m(X,\varepsilon)\). The missing step is exactly the Hecke-jet/polar-part statement (H), or an equivalent exact comparison of the coefficient cutoff with the modular cusp truncation.
+
+## 6. Status and next proof obligation
+
+**Established here:**
+- a canonical cusp-first pairing exists and is independent of modular cusp-cutoff profile;
+- the first-order cutoff divergence is exactly Eisenstein and is annihilated by \(T_2-3\);
+- the level-389 spectral gap is exactly \(a_2(f)=-2\) versus \(1+2=3\);
+- the explicit operator \(P_{f,3}\) isolates \(f\) and kills third-order generalized Eisenstein jets.
+
+**Still open:**
+- prove (H) for the complete theta-weighted pair coefficient, including every higher-order nuisance term and a uniform Hecke-index remainder;
+- derive the exact Rankin–Selberg unfolding and central scalar from the stated \(E_\chi\) normalization, rather than importing the numerical target;
+- only then identify the third derivative with the exact \(L'''(E/K,1)\) expression.
+
+The next calculation is therefore not another numerical cutoff run. It is the exact constant-term calculation at every cusp of the full theta–Eisenstein family, followed by the Hecke action on those constant-term jets. This is the one analytic task that can turn the empirical nuisance fit into an exact, canonical projection.
+
+The arithmetic BSD comparison remains separate; no global BSD or global finiteness of \(\Sha\) is claimed by this note.
+
+## References
+
+- S. Monroe, *Explicit Kolyvagin classes and the anticyclotomic Selmer module of the rank-two curve 389a1 at p=5*, version 15, 3 December 2026, §§11.2, 16.1–16.4, 17–19.
+- The local Mellin and trilogarithm identities are recorded in the accompanying archimedean Mellin note; they do not establish (H).
