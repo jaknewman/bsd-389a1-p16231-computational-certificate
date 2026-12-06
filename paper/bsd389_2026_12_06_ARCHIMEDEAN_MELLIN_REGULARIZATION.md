@@ -230,7 +230,7 @@ S_{m,X}(s)=\mathcal A_m^{\mathrm{Mellin}}(s)
 }
 \tag{5.2}
 \]
-The error is uniform for s in a sufficiently small compact neighbourhood of 0. The two polar terms are interpreted together by analytic continuation at s=0, where their poles coalesce. Thus (5.1) is the exact Abel finite part after subtracting the two explicitly determined polar/cusp contributions; the resulting third derivative has no arbitrary cutoff parameter.
+The error is uniform for s in a sufficiently small compact neighbourhood of 0. The two polar terms are interpreted together by analytic continuation at s=0, where their poles coalesce. Thus (5.1) is the exact Abel finite part after subtracting the two explicitly determined polar contributions; the resulting third derivative has no arbitrary cutoff parameter.
 
 **Remaining comparison:** Monroe's numerical implementation uses a finite cutoff and fitted constant-term shapes. One must still prove that its particular subtraction agrees with the Abel finite part (5.2), or replace it by (5.2) throughout the pair-kernel definition. The latter is a mathematically canonical option, but the global modular-projection identity still has to be proved.
 
