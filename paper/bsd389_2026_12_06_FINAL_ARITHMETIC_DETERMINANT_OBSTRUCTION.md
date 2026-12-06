@@ -60,9 +60,11 @@ These facts determine the analytic leading term and one \(p\)-adic specializatio
 
 Because the rank-one twist is in the Gross–Zagier–Kolyvagin range, the unresolved global arithmetic content is the rank-two BSD determinant for \(E/\mathbb Q\). In determinant-line language, one must construct, independently of \(\Sha\), a primitive integral derived zeta element
 \[
-\mathcal Z_E^{(2)}\in
-\det_{\mathbb Z} C_f(E/\mathbb Q,\mathbb Z_p)^{-1}
-\otimes\mathbb Q
+\mathcal Z_E^{(2)}\in\Delta_{\rm mot}(E/\mathbb Q)\otimes_{\mathbb Q}\mathbb Q,
+\qquad
+\operatorname{real}_p(\mathcal Z_E^{(2)})
+\in\det_{\mathbb Z_p}C_f(E/\mathbb Q,\mathbb Z_p)^{-1}
+
 \]
 whose \(p\)-adic realizations are integral and primitive at every relevant prime and whose archimedean realization is the Néron–Tate determinant of a basis of \(E(\mathbb Q)\).
 
