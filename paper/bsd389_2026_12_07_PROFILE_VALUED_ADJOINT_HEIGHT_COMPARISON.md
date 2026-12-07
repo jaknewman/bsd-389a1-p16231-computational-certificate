@@ -254,3 +254,88 @@ For the conjugate order R_gamma = gamma^{-1}R gamma, it restricts to an integral
 Thus the isogeny decoration in the three-prime centralizer construction transports an oriented integral basis of the trace-zero lattice to an oriented integral basis of the conjugate trace-zero lattice. This gives a canonical determinant-one transport, not merely a rational similarity.
 
 Its precise use is conditional but sharp: if the three local profile directions at q_1,q_2,q_3 are shown to be the three components of this transported integral frame, then their determinant is a unit and the Cauchy–Binet factor above is exactly the required 6 product ell_q. The quaternionic adjoint identity proves the orientation/volume preservation; it does not yet prove that the local deformation profiles select those three directions. That selection is the remaining content of the profile-valued comparison map.
+
+
+## 11. Global no-go for one fixed rank-one direction per prime
+
+The rank-one Cauchy–Binet ansatz in §8 is useful for diagnosing the factor 6, but it cannot be the global construction if its direction v_q depends only on q and not on the triple S or the decorated pair gamma.
+
+### 11.1 Every inert triple really occurs
+
+Write chi = chi_{-11} and r(a) = sum_{d|a} chi(d), as in Monroe. Let q_1,q_2,q_3 be any three distinct odd primes inert in K = Q(sqrt(-11)), and put d = q_1 q_2 q_3.
+
+Since chi(q_i) = -1 and chi(a) = (a/11) for a prime a not dividing 11,
+\[
+(d/11)=-1,\qquad (-389/11)=-1,
+\]
+so the residue class -389d modulo 11 is a nonzero square. By Dirichlet's theorem choose a prime L, different from 389, such that
+\[
+L\equiv -389d\pmod {11}.
+\]
+Then chi(L) = (L/11) = 1, so r(L) = 1 + chi(L) = 2. Set
+\[
+n=d,\qquad m=(L+389d)/11.
+\]
+This is a positive integer and 389 does not divide m. The vanishing set S(n) in Monroe §17.2 is exactly {q_1,q_2,q_3}. His definite-pair counting formula (Theorem 18.4) gives
+\[
+\#\{\gamma\in R_S/\{\pm1\}:
+\operatorname{nrd}(\gamma)=m,\ \operatorname{index}(\gamma)=n\}
+=r(L)r(1)=2.
+\]
+Thus every triple of distinct odd inert primes occurs with nonzero multiplicity in the definite-pair expansion. In particular, for any five such primes, all ten of their three-element subsets occur. Monroe's per-pair coefficient for each is exactly
+\[
+6\prod_{q\in S}\ell_q.
+\]
+This uses the explicit vanishing-set and coefficient formulas in §§17.2 and 18.4 of Version 15.
+
+### 11.2 Five-vector obstruction
+
+Suppose there were fixed integral directions v_q in one rank-three lattice such that the rank-one forms
+\[
+H_q^{(1)}=\ell_q v_qv_q^{\mathsf T}
+\]
+reproduced every per-pair triple coefficient through Cauchy–Binet. Then for every triple of distinct inert primes,
+\[
+\det(v_{q_1},v_{q_2},v_{q_3})^2=1.
+\]
+Choose five distinct odd inert primes q_1,...,q_5. The first three vectors form a unimodular basis, so a GL_3(Z) change of basis makes them e_1,e_2,e_3. The determinant conditions with each of q_1,q_2,q_3 force
+\[
+v_{q_4}=(\pm1,\pm1,\pm1),\qquad
+v_{q_5}=(\pm1,\pm1,\pm1).
+\]
+But then
+\[
+\det(e_1,v_{q_4},v_{q_5})
+=(v_{q_4})_2(v_{q_5})_3-(v_{q_4})_3(v_{q_5})_2
+\in\{-2,0,2\},
+\]
+contradicting the required value ±1. Therefore:
+
+\[
+\boxed{\text{No fixed prime-indexed integral rank-one frame can realize all Monroe triples.}}
+\]
+
+This is a genuine global no-go for the universal q-only vector ansatz, not an obstruction to BSD itself.
+
+### 11.3 Corrected target: a triple- and pair-dependent adjoint module
+
+The local directions must depend on the full decorated datum (S,gamma), not on q alone. The natural carrier already present in the moduli construction is
+\[
+R_S^0=\{x\in R_S:\operatorname{trd}(x)=0\},
+\]
+the rank-three trace-zero lattice of the S-specific definite quaternion order. The ideal/isogeny gamma transports its conjugate lattices by
+\[
+x\longmapsto\gamma^{-1}x\gamma,
+\]
+an orientation-preserving reduced-norm isometry.
+
+The required comparison is therefore not a family of fixed vectors v_q. It is a Hecke-compatible, integral groupoid morphism, varying with (S,gamma),
+\[
+\mathscr T_{S,\gamma}:R_{S,\gamma}^0
+\longrightarrow
+\Gamma^2 U\simeq\mathfrak{sl}(U)\otimes\det U,
+\qquad U=E(\mathbf Q)_{\mathrm{free}},
+\]
+together with its profile-valued local maps at q in S. Its determinant-line image must be independent of the choice of presentation of the same Heegner correspondence and must equal the canonical generator of (det U)^{\otimes2}, with the exact integral index dictated by the modular projector.
+
+This is a sharper and more plausible target than the q-only rank-one ansatz. It is still a construction to be proved: the existence of R_S^0 and the orientation-preserving conjugation do not furnish the global map \mathscr T_{S,gamma}. The single remaining theorem is now a coherent descent of these S-dependent adjoint lattices through the isogeny-decorated CM-pair groupoid, with the prescribed real g_2 jet and the integral f\otimes f normalization.
