@@ -1,139 +1,143 @@
-# 389a1 — triple-prime Ribet centralizer realization
+# 389a1 — triple-prime Ribet centralizer and CM-pair realization
 
 **Date:** 2026-12-07  
-**Scope:** only the geometric interpretation of the |S|=3 terms in Monroe's third-order kernel, and its relation to the single global arithmetic-height comparison.
+**Scope:** close the |S|=3 moduli-interpretation problem in Monroe's Question 17.5; isolate, without overstating it, the still-open global height comparison.
 
-## 1. The algebraic construction
+## 1. Exact quaternion algebra identity
 
-Let (S=\{q_1,q_2,q_3\}) be a three-element set of primes occurring in the definite-pair formula, each inert in (K=\mathbf Q(\sqrt{-11})), or equal to the ramified prime (11). Put (d=\prod_{q\in S}q).
+Let (S=\{q_0,q_1,q_2\}) be a three-element set of distinct primes, none equal to (389), occurring in Monroe's definite-pair formula. Put (d=q_0q_1q_2). Let
 
-Let (B_S) be the definite quaternion algebra ramified exactly at (S\cup\{\infty\}), as in Monroe, §17.2. Fix (q_0\in S), and define:
+- (C=C_{q_1q_2}) be the indefinite quaternion algebra ramified exactly at (q_1,q_2);
+- (H=D_{q_0}) be the definite quaternion algebra ramified exactly at (q_0,\infty);
+- (B_S) be the definite quaternion algebra ramified exactly at (q_0,q_1,q_2,\infty).
 
-- (C_{S\setminus\{q_0\}}): the **indefinite** quaternion algebra ramified exactly at the two finite primes in (S\setminus\{q_0\});
-- (D_{q_0}): the definite quaternion algebra ramified exactly at (q_0) and (\infty).
-
-The local Brauer invariants give, at every place (v),
+The local Brauer invariants give
 \[
-\operatorname{inv}_v(C_{S\setminus\{q_0\}})
-+\operatorname{inv}_v(B_S)
-=\operatorname{inv}_v(D_{q_0}).
+[C]+[B_S]=[H]\quad\text{in }\operatorname{Br}(\mathbf Q),
 \]
-Indeed, at the two primes in (S\setminus\{q_0\}) the two division invariants cancel; at (q_0) and at (\infty), only (B_S) is ramified. Consequently
+hence
 \[
-\boxed{\quad
-C_{S\setminus\{q_0\}}\otimes_{\mathbf Q} B_S
-\simeq M_2(D_{q_0}).
-\quad}
+\boxed{C\otimes_{\mathbf Q}B_S\simeq M_2(H).}
 \tag{1}
 \]
+At (q_1,q_2), the two division invariants on the left cancel; at (q_0) and (\infty), the invariant is that of (H). This explains why (B_S) is a centralizer algebra, not the endomorphism algebra of a supersingular elliptic curve.
 
-This is the key change of viewpoint. (B_S) is **not** being treated as the endomorphism algebra of a supersingular elliptic curve. It is the centralizer algebra of an indefinite quaternion action on a superspecial abelian surface in characteristic (q_0).
+## 2. Integral realization by Molina's rank-eight theorem
 
-## 2. Rank-eight bimodule and the superspecial surface
+The rational identity (1) is not by itself an integral-order theorem. The missing integral step is supplied by the actual hypotheses and conclusion of Molina, *Ribet bimodules and the specialization of Heegner points*, §§3.1–3.2.
 
-Choose a supersingular elliptic curve \(\widetilde E_{q_0}\) over \(\overline{\mathbf F}_{q_0}\), so that
+Choose an Eichler order (\mathcal O\subset C) of level (N=389), and a maximal order (\mathcal S\subset H). In Molina's notation,
 \[
-\operatorname{End}^0(\widetilde E_{q_0})=D_{q_0}.
+D_C=q_1q_2,\qquad D_H=q_0,\qquad
+\Sigma=\{p:p\mid D_C\text{ and }p\mid D_H\}=\varnothing.
 \]
-The simple module of the algebra in (1) is a rank-eight rational bimodule. After choosing compatible maximal orders, it gives an integral rank-eight Ribet bimodule and an embedding
+For a rank-eight ((\mathcal O,\mathcal S))-bimodule (M), the centralizer
 \[
-\mathcal O_C\hookrightarrow
-M_2(\mathcal O_{q_0})
-=\operatorname{End}(\widetilde E_{q_0}^{,2}),
+\Lambda_M=\operatorname{End}^{\mathcal O}_{\mathcal S}(M)
 \]
-where \(\mathcal O_C\) is an order in \(C_{S\setminus\{q_0\}}\) and \(\mathcal O_{q_0}=\operatorname{End}(\widetilde E_{q_0})\).
-
-The centralizer of this \(\mathcal O_C\)-action is an order in (B_S). Adding the \(\Gamma_0(389)\)-level structure makes this centralizer an Eichler order of level (389). The Ribet--Molina classification of rank-eight bimodules and superspecial QM surfaces identifies the resulting oriented centralizer orders with the corresponding oriented Eichler-order classes. Thus one can choose the level orientation so that the centralizer is precisely Monroe's order:
+is an Eichler order in the quaternion algebra of reduced discriminant
 \[
-\boxed{
-\operatorname{End}
-(\widetilde A_{q_0},\iota_C,\mathcal C_{389})
-\simeq R_S,
-\qquad
-\widetilde A_{q_0}\simeq\widetilde E_{q_0}^{,2}.
-}
+D'_M=\prod_{p\mid D_CD_H,\ p\notin\Sigma}p=q_0q_1q_2=d.
+\]
+Its level is (N N'_M=389), because (N'_M=1) when (\Sigma=\varnothing). Molina's Theorem 3.7 says that the map (M\mapsto\Lambda_M) gives a bijection from isomorphism classes of admissible rank-eight bimodules to oriented Eichler-order classes of discriminant (d) and level (389). Since there are no common ramified primes, admissibility and the local-type conditions are vacuous.
+
+Therefore, for the particular oriented Eichler order (R_S) appearing in Monroe's formula, there exists such an (M) with
+\[
+\boxed{\Lambda_M\simeq R_S
+\quad\text{as an oriented Eichler order.}}
 \tag{2}
 \]
-Here \(\mathcal C_{389}\) denotes the chosen \(\Gamma_0(389)\)-structure. The order-class matching is part of the oriented Eichler-order classification, not an assertion that the different global quaternion algebras are isomorphic.
+The level-(389) orientation is part of the isomorphism class in Molina's theorem; it is not being inferred from the rational algebra identity.
 
-**Reference for the geometric input:** Molina, *Ribet bimodules and the specialization of Heegner points*, §§3.1–3.2, especially Theorem 3.7 and its proof. The theorem realizes superspecial abelian surfaces with QM by an Eichler order as rank-eight bimodules and identifies their centralizer orders, including the extra level structure.
-
-## 3. What an element of (R_S) means geometrically
-
-The fixed optimal embedding \(\iota_K:\mathcal O_K\hookrightarrow R_S\) gives a second (K)-action in the centralizer of \(\mathcal O_C\). Therefore every
-\[
-\gamma=\alpha+\beta j\in R_S
-\]
-is an \(\mathcal O_C\)-linear quasi-endomorphism of the superspecial surface, and its anti-commuting part satisfies
-\[
-(\beta j)a=\bar a(\beta j),\qquad a\in K.
-\]
-Transporting the integral lattice and level structure by \(\gamma\) gives the corresponding pair of (K)-enhanced objects, joined by this quasi-isogeny. Thus the elements counted in (R_S/\{\pm1\}) are not merely abstract quaternionic lattice vectors: they are special quasi-isogenies between CM-enhanced superspecial QM objects.
-
-For each distinguished (q_0\in S), the same rational algebra (B_S), the same oriented order (R_S), and the same element \(\gamma\) are realized on the corresponding superspecial surface in characteristic (q_0). This gives a coherent **three-place family of local moduli realizations**. It avoids the false requirement that one supersingular elliptic curve have endomorphism algebra (B_S).
-
-## 3.1 The pair is encoded by a principal Eichler ideal
-
-There is also a direct algebraic description of the pair. For \(\gamma\in R_S\setminus\{0\}\), put
-\[
-I_\gamma=R_S\gamma,
-\qquad
-R_{S,\gamma}=\gamma^{-1}R_S\gamma,
-\qquad
-\iota_{K,\gamma}(a)=\gamma^{-1}\iota_K(a)\gamma.
-\]
-Then \(I_\gamma\) is a left \(R_S\)-ideal with right order \(R_{S,\gamma}\); the transported embedding \(\iota_{K,\gamma}\) is optimal in that right order. The identity
-\[
-\iota_K(a)\gamma=\gamma\iota_{K,\gamma}(a)
-\]
-says exactly that \(\gamma\) is the quasi-isogeny joining the two CM-enhanced objects. Thus the pair is encoded by
-\[
-(R_S,\iota_K)
-\xleftarrow{\ I_\gamma\ }
-(R_{S,\gamma},\iota_{K,\gamma}).
-\]
-The level-389 orientation is transported with the ideal. Under the rank-eight bimodule realization above, this ideal correspondence becomes an \(\mathcal O_C\)-linear quasi-isogeny between the corresponding superspecial abelian surfaces. This is the precise sense in which an element of \(R_S\) gives a pair of points, rather than merely a lattice vector.
-
-The optimality and level-orientation matching must be carried together: the target order is the conjugate order \(R_{S,\gamma}\), not a claim that \(\gamma\) preserves the source order or its level structure.
-
-## 4. Recovery of the finite three-prime term
-
-At an inert distinguished prime (q_0\ne11), the local anti-commuting quasi-isogeny has Gross lifting length
-\[
-m_{q_0}=\frac{v_{q_0}(n)+1}{2},
-\qquad
-\ell_{q_0}=2m_{q_0}\log q_0.
-\]
-At (q_0=11), use Monroe's separate ramified normalization
-\[
-\ell_{11}=v_{11}(n)\log 11.
-\]
-The three local deformation problems are attached to the same global \(\gamma\). Their external, multi-place degree is the product of the three local arithmetic degrees. The third derivative assigns one derivative to each of the three vanishing local factors, so the six orderings give
+Because (M\) is free of rank two as a right (\mathcal S\)-module, write (M\simeq\mathcal S^2). Let \(\widetilde E_{q_0}\) be supersingular with \(\operatorname{End}(\widetilde E_{q_0})=\mathcal S\), and set \(\widetilde A_{q_0}=\widetilde E_{q_0}^{,2}\). The left \(\mathcal O\)-action gives optimal QM on this superspecial abelian surface, and Molina's identity (3.5) identifies its \(\mathcal O\)-linear endomorphism ring with \(\Lambda_M\). Thus
 \[
 \boxed{
-6\prod_{q\in S}\ell_q.
+\operatorname{End}(\widetilde A_{q_0},\iota_C)
+=\operatorname{End}_{\mathcal S}^{\mathcal O}(M)
+\simeq R_S.
 }
 \tag{3}
 \]
-This is exactly Monroe's |S|=3 contribution. It is a product of three local degrees coming from one coherent quaternionic datum; it is **not** the norm of a tensor product of determinant lines, and it is not an ordinary intersection of vertical cycles in three distinct fibres.
+This proves the integral centralizer realization for each distinguished prime (q_0\in S). The construction is one-prime-at-a-time: for different choices of (q_0), the superspecial surface is in a different residue characteristic, while the oriented order (R_S) is the same.
 
-Monroe proves the counting identity for (R_S) and the Leibniz formula for the |S|=3 terms in §§17.2 and 18.4–18.5. The present construction supplies a candidate moduli realization of those order elements by using the complementary indefinite quaternion algebra.
+**Precise source:** Molina, Theorem 3.7 and its proof, especially the formula for (D'_M), the centralizer identification (3.5), and the passage from a maximal QM order plus a (\Gamma_0(N))-structure to an oriented Eichler order of level (N). See also Theorem 4.3 for specialization of CM embeddings when (q_0) is inert or ramified in (K), prime to the CM conductor and to (389).
 
-## 5. Exact boundary of what this closes
+## 3. Moduli interpretation of an element of (R_S)
 
-The construction above gives a concrete geometric carrier for (R_S) and for its elements as special quasi-isogenies. It also explains why the three-prime term has three local factors. It does **not yet** construct the global arithmetic height functional on the Mordell--Weil lattice, nor prove that its archimedean component is the same global class whose Green contribution is (g_2(u_\gamma)).
+Fix the optimal embedding \(\iota_K:\mathcal O_K\hookrightarrow R_S\) occurring in Monroe's Heegner data. In the superspecial realization (3), it is an additional CM action commuting with the \(\mathcal O\)-action.
 
-There is one remaining theorem, not a new list of independent tasks:
+For any nonzero \(\gamma\in R_S\), define
+\[
+I_\gamma=R_S\gamma,\qquad
+R_{S,\gamma}=\{x\in B_S:I_\gamma x\subseteq I_\gamma\}
+=\gamma^{-1}R_S\gamma,
+\]
+and
+\[
+\iota_{K,\gamma}(a)=\gamma^{-1}\iota_K(a)\gamma.
+\]
+Since \(B_S\) is a division algebra, \(\gamma\ne0\) is invertible in \(B_S\); hence \(I_\gamma\) is a projective left ideal. Conjugation preserves optimality:
+\[
+K\cap R_{S,\gamma}
+=\gamma^{-1}(K\cap R_S)\gamma
+=\iota_{K,\gamma}(\mathcal O_K).
+\]
+Transport the local orientations through the local generators of (I_\gamma), exactly as in Molina's definition of the right order of an oriented Eichler ideal.
 
-> **Arithmetic third-order Gross--Zagier determinant comparison.** Construct, independently of the (L)-function, a canonical global pairing on the Heegner/CM-enhanced moduli data whose finite components are the one-prime and three-prime terms of Monroe, whose archimedean component is the (g_2)-Green term and its prescribed mixed (g_0)-weights, and whose value on the (f\otimes f)-component is the Néron--Tate determinant on (E(K)_{\mathrm{free}}). The construction must be integral with respect to the level-(389) modular projector.
+Consequently
+\[
+P=(R_S,\iota_K),\qquad
+P_\gamma=(R_{S,\gamma},\iota_{K,\gamma})
+\]
+are two CM points in the definite Shimura set of discriminant (d) and level (389), and (I_\gamma) is the Hecke/ideal correspondence joining them. In the superspecial realization, \(\gamma\) is an \(\mathcal O\)-linear isogeny of \(\widetilde A_{q_0}\); the intertwining identity is
+\[
+\iota_K(a)\gamma=\gamma\iota_{K,\gamma}(a).
+\]
+Thus an element of (R_S) is realized as an **isogeny-decorated pair of CM points**, not merely as a lattice vector. Keeping the isogeny/ideal as part of the datum is important: the bare pair of conjugacy classes need not remember a chosen generator.
 
-If that integral transfer places the normalized coefficient \(\Xi_E\) in \(\frac1{1600}\mathbf Z\), the already established interval
+This supplies the moduli interpretation that Monroe lists as open in the final paragraph of §18.5 / item 14 of §21. It is the three-prime analogue of Gross's one-prime description, using a superspecial abelian surface and a complementary indefinite quaternion action rather than a supersingular elliptic curve with endomorphism algebra (B_S).
+
+## 4. What this proves about the three-prime coefficients
+
+The algebraic construction realizes the same (R_S) and its elements geometrically. The numerical coefficient itself is already proved by Monroe's counting theorem and the Leibniz rule: for three vanishing local factors,
+\[
+\left.\frac{d^3}{ds^3}\prod_{q\in S}\sigma_q(s)\right|_{s=0}
+=3!\prod_{q\in S}\sigma'_q(0)
+=6\prod_{q\in S}\ell_q.
+\]
+For inert (q\ne11), \(\ell_q=2m_q\log q\), with \(m_q=(v_q(n)+1)/2\); at the ramified prime (11), use Monroe's separate normalization. This product is a derivative identity, not an ordinary intersection of vertical cycles in distinct fibres and not the norm of a tensor product of determinant lines.
+
+## 5. The single remaining global comparison
+
+The moduli-interpretation item is now supplied by (2)–(3) and the ideal correspondence above. It does **not** prove Monroe's full Question 17.5. His §11.3 explains why the naive products of derived Heegner divisors and higher-Chow regulators do not produce the central leading term: the expected central regulator is the Beilinson–Bloch height regulator of the Mordell–Weil motive itself. For (E/K), that is the determinant of the Néron–Tate pairing on
+\[
+M=E(K)_{\mathrm{free}},\qquad \operatorname{rank}M=3.
+\]
+
+The exact target is the determinant pairing
+\[
+h_{\mathrm{NT}}^{\det}:
+\det M\times\det M\longrightarrow\mathbf R,
+\qquad
+(P_1\wedge P_2\wedge P_3,Q_1\wedge Q_2\wedge Q_3)
+\longmapsto
+\det\bigl(\langle P_i,Q_j\rangle_{\mathrm{NT}}\bigr).
+\]
+The missing theorem is a canonical, (L)-function-independent arithmetic comparison from the global Heegner-pair kernel (finite Gross terms plus the archimedean (g_2)-Green term) to this determinant pairing, compatible with the integral (f\otimes f) projector. It must prove the equality; defining the target by the Néron–Tate pairing does not prove that the kernel maps to it.
+
+For the basis (P_1,P_2,S), the already-fixed normalization is
+\[
+\det H_K^{\mathrm{BSD}}
+=8\operatorname{Reg}_{\mathbf Q}(E)\,
+\widehat h_{E^{-11}}(Q_D).
+\]
+If the integral transfer gives \(1600\Xi_E\in\mathbf Z\), the rigorous interval
 \[
 0.9999230069151<\Xi_E<1.0000761857286
 \]
-forces \(1600\Xi_E=1600\), hence \(\Xi_E=1\). The centralizer construction is a geometric input toward this theorem; it does not by itself establish the integral transfer or BSD.
+forces \(1600\Xi_E=1600\), hence \(\Xi_E=1\). The transfer and the arithmetic comparison are not consequences of the centralizer theorem.
 
 ## References
 
-- S. Monroe, *Explicit Kolyvagin classes and the anticyclotomic Selmer module of the rank-two curve 389a1 at p = 5*, version 15 (3 Dec 2026), §§17.2, 18.4–18.5: [version 15](https://www.academia.edu/182814262/Explicit_Kolyvagin_classes_and_the_anticyclotomic_Selmer_module_of_the_rank_two_curve_389a1_at_p_5).
-- S. Molina, *Ribet bimodules and the specialization of Heegner points*, especially §§3.1–3.2 and Theorem 3.7: [PDF](https://upcommons.upc.edu/bitstreams/cbd09118-d1a8-4b5a-84b0-31d4d86e506e/download).
+- S. Molina, *Ribet bimodules and the specialization of Heegner points*, §§2.1, 3.1–3.2, Theorems 3.5, 3.7, 4.3: [PDF](https://upcommons.upc.edu/server/api/core/bitstreams/cbd09118-d1a8-4b5a-84b0-31d4d86e506e/content).
+- S. M. Monroe, *Explicit Kolyvagin classes and the anticyclotomic Selmer module of the rank-two curve 389a1 at p = 5*, version 15, §§17.2, 18.4–18.5, 11.3: [version 15](https://www.academia.edu/182814262/Explicit_Kolyvagin_classes_and_the_anticyclotomic_Selmer_module_of_the_rank_two_curve_389a1_at_p_5).
