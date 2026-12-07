@@ -39,15 +39,16 @@ For each \(q\in S\), define
 \in B_q\otimes\mathbf Q_q.
 \tag{2.1}
 \]
-Under Deuring's identification \(B_q\otimes\mathbf Q_q\simeq
+Under Deuring's identification \(B_q\simeq
 \operatorname{End}^0(\widetilde E_q)\) for a supersingular elliptic curve in characteristic \(q\), this is a special quasi-endomorphism: it intertwines the CM embedding \(\iota_q(a)\) with its conjugate \(\iota_q(\bar a)\).
 
-Thus \(\gamma\) defines, at every \(q\in S\), a pair of supersingular CM objects
+The one-prime Ribet bimodule \(\mathcal B_q\) realizes the corresponding superspecial abelian surface
 \[
-(\widetilde E_q,\iota_q),\qquad
-(\widetilde E_q,\bar\iota_q),
+\widetilde A_q=\widetilde E_q\times\widetilde E_{I,q}
 \]
-together with the special quasi-isogeny \(\phi_{q,\gamma}\) between them. The collection
+with QM by \(O_0\). Its centralizer \(\operatorname{End}(\widetilde A_q,\widetilde i_q)\) is the level-\(389\) Eichler order in \(B_q\). The two optimal embeddings of \(\mathcal O_K\), related by conjugation, give the two local CM points; \(\phi_{q,\gamma}\) is the special quasi-isogeny between them. The level-\(389\) orientation must be matched to the local component of \(R_S\), as stated below.
+
+Thus \(\gamma\) defines, at every \(q\in S\), a pair of supersingular CM configurations together with a special quasi-isogeny. The collection
 \[
 \mathfrak P_{S,\gamma}
 =
