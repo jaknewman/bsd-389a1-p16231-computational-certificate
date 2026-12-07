@@ -120,3 +120,32 @@ A necessary representation-theoretic check remains: the \(f\)-quotient must surv
 **Still open:** construct the derived special-homomorphism complex on \(\mathcal B_S\), prove its \(f\)-isotypic realization is nonzero and integral, identify its archimedean regulator, and prove the determinant identity with the Néron–Tate form.
 
 The global bimodule is therefore a concrete construction target and a plausible route to the required recollement; it is not yet the missing morphism itself.
+
+
+## 7. Why the transfer must be derived
+
+At every \(q\in S\), the elliptic curve \(E\) has good reduction, so the local component \(\pi_{f,q}\) is unramified. The classical local Jacquet–Langlands correspondence for the division algebra \(B_{S,q}\) has discrete-series representations of \(\mathrm{GL}_2(\mathbf Q_q)\) as its image; it does not transfer an unramified principal series to \(B_{S,q}^{\times}\).
+
+Therefore the required \(f\)-realization cannot be obtained by an ordinary degree-zero Jacquet–Langlands projection to the definite inner form. This is a genuine obstruction to the naive bimodule construction, not a reason to abandon the global carrier.
+
+The natural replacement is a **derived Ribet transfer**. One must construct a filtered perfect complex \(\mathscr R_{S,\gamma}^{\bullet}\) attached to \(\mathcal B_S\), with a filtration indexed by subsets of \(S\), such that:
+\[
+\operatorname{gr}^{1}_{q}\mathscr R_{S,\gamma}^{\bullet}
+\simeq \mathcal D_{q,\gamma}^{(1)}
+\quad(q\in S),
+\]
+and, for \(|S|=3\),
+\[
+\operatorname{gr}^{3}_{S}\mathscr R_{S,\gamma}^{\bullet}
+\simeq
+\bigotimes_{q\in S}^{\mathbf L}\mathcal D_{q,\gamma}^{(1)}.
+\]
+The ordinary degree-zero transfer may vanish on the \(f\)-component, while the top derived graded piece can still be nonzero. Its three local first jets have the required \(3!\) shuffle coefficient. This is the mechanism by which a derived construction could retain the \(f\)-component despite the classical local Jacquet–Langlands obstruction.
+
+**Derived Ribet reciprocity (precise target).** Construct this filtered perfect complex and a morphism of filtered complexes from its integral \(f\)-realization to the global Selmer complex, with:
+1. the above local associated-graded identifications;
+2. a real Deligne realization whose jets are the \(g_0,g_2\) and definite angular terms;
+3. a determinant map whose top three-place coefficient satisfies the mixed-discriminant identity in the companion note;
+4. compatibility with Poitou–Tate and the integral Kummer map.
+
+This is now the exact new theorem to attack. The rank-eight Ribet bimodule supplies its degree-zero algebraic kernel; the derived specialization/transfer and the determinant comparison are still to be constructed.
