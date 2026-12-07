@@ -74,7 +74,7 @@ After that identity, the same relative class must still be shown to have the pre
 
 - **Proved in this audit:** the bare diagonal seed is Tate-valued in its \(f\otimes f\) Künneth component and has zero \(\operatorname{Sym}^2 H_f\)-projection.
 - **Spectral compatibility check:** the order-two symmetric-square coefficient has \(T_2\)-eigenvalue \(2\), distinct from the old Eisenstein eigenvalue \(3\).
-- **Available theoretical construction:** the full higher elliptic polylogarithm exists in higher K-theory with explicit tame-symbol cancellation.
+- **Available theoretical construction:** the full higher elliptic polylogarithm has a rational higher-K-theoretic realization with explicit tame-symbol cancellation. Levin's construction uses non-integral symbols/rational denominators; it does not supply the integral primitive lattice needed here.
 - **Not proved:** its transfer to the \(389a1\) Heegner-pair correspondence, the exact \(g_2\) regulator identity, the three-place integral boundary compatibility, and the Néron–Tate determinant equality.
 
-The route is narrowed to one precise object and one decisive period identity. No global BSD closure is claimed.
+The route is narrowed to one precise object and one decisive period identity. The rational polylogarithm construction does not close integral primitivity, and no global BSD closure is claimed.
