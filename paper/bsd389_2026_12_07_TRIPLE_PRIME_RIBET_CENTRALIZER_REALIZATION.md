@@ -141,6 +141,74 @@ If the integral transfer gives \(1600\Xi_E\in\mathbf Z\), the rigorous interval
 \]
 forces \(1600\Xi_E=1600\), hence \(\Xi_E=1\). The transfer and the arithmetic comparison are not consequences of the centralizer theorem.
 
+## 6. The exact algebraic target: a trilinear determinant form on divided squares
+
+Let (M=E(K)_{\mathrm{free}}), a free module of rank three. The determinant of the Néron--Tate pairing is not naturally a trilinear form on (M); it is naturally a trilinear form on the divided-square module (\Gamma^2 M).
+
+The divided-power map satisfies
+\[
+\gamma_2(nP)=n^2\gamma_2(P).
+\]
+There is a canonical symmetric trilinear map
+\[
+\delta_M:(\Gamma^2M)^{\otimes3}\longrightarrow(\det M)^{\otimes2}
+\]
+characterized on pure divided squares by
+\[
+\delta_M\bigl(\gamma_2(P)\otimes\gamma_2(Q)\otimes\gamma_2(R)\bigr)
+=(P\wedge Q\wedge R)^{\otimes2}.
+\]
+It is well-defined because the right-hand side is homogeneous of degree two in each of (P,Q,R), and the square removes the sign from permutations.
+
+The Néron--Tate pairing induces a linear functional
+\[
+\lambda_{\mathrm{NT}}:(\det M)^{\otimes2}\longrightarrow\mathbf R,
+\qquad
+\lambda_{\mathrm{NT}}\bigl((P_1\wedge P_2\wedge P_3)^{\otimes2}\bigr)
+=\det\bigl(\langle P_i,P_j\rangle_{\mathrm{NT}}\bigr).
+\]
+Consequently
+\[
+\boxed{
+\mathfrak D_{\mathrm{NT}}
+:=\lambda_{\mathrm{NT}}\circ\delta_M:
+(\Gamma^2M)^{\otimes3}\longrightarrow\mathbf R
+}
+\tag{4}
+\]
+is the canonical determinant trilinear form. For the basis (P_1,P_2,S),
+\[
+\mathfrak D_{\mathrm{NT}}
+\bigl(\gamma_2(P_1),\gamma_2(P_2),\gamma_2(S)\bigr)
+=\det H_K^{\mathrm{BSD}}
+=8\operatorname{Reg}_{\mathbf Q}(E)\widehat h_{E^{-11}}(Q_D).
+\]
+
+This is the right target for the Heegner kernel. The sought arithmetic object should be a symmetric trilinear functional
+\[
+\mathfrak G^{(3)}_{\mathrm{Heeg}}:(\Gamma^2M)^{\otimes3}\to\mathbf R
+\]
+constructed from the isogeny-decorated CM-pair groupoid, not from (L)-values. Its local terms are precisely the indefinite (g_2)-terms with the weights (4m_q^2-1) and ((v_q-v_{\bar q})^2), and the definite triple terms (6\prod_{q\in S}\ell_q). The global comparison is the single identity
+\[
+\boxed{\mathfrak G^{(3)}_{\mathrm{Heeg}}=\mathfrak D_{\mathrm{NT}}.}
+\tag{5}
+\]
+This formulation explains both the cubic logarithmic terms and the quadratic scaling in each Mordell--Weil input. It also avoids confusing the new trilinear operation with ordinary local Néron--Tate height matrices.
+
+## 7. Why ordinary Gross--Keating intersection is not enough
+
+The arithmetic threefold (\mathcal X=X_0(389)\times X_0(389)) and the Gross--Keating formula are a close geometric analogue: triple Hecke correspondences have arithmetic degree
+\[
+\sum_p a_p\log p.
+\]
+That is a standard arithmetic intersection, linear in the logarithms of the residue characteristics. Monroe's definite |S|=3 term instead contains
+\[
+6\prod_{q\in S}\ell_q,
+\]
+which, for three distinct primes, is cubic in the logarithms (\log q). Thus the ordinary Gross--Keating triple intersection cannot by itself be the required pairing. It can inform the construction of the indefinite/special-cycle part, but the definite triple contribution requires an iterated or multivariate arithmetic degree whose output multiplies the three local degrees. The same higher-order structure must carry the archimedean (g_2)-Green term.
+
+This is the precise new theorem to prove: construct that multivariate arithmetic theta/height functional on (\Gamma^2M), using the CM-pair moduli realization in §§2–3, and prove (5). The integral (f\otimes f) transfer then puts the normalized coefficient in (\frac1{1600}\mathbf Z); the already established interval forces it to be (1). No ordinary triple intersection, local height matrix, or tensor-product norm supplies this missing operation.
+
 ## References
 
 - S. Molina, *Ribet bimodules and the specialization of Heegner points*, §§2.1, 3.1–3.2, Theorems 3.5, 3.7, 4.3: [PDF](https://upcommons.upc.edu/server/api/core/bitstreams/cbd09118-d1a8-4b5a-84b0-31d4d86e506e/content).
