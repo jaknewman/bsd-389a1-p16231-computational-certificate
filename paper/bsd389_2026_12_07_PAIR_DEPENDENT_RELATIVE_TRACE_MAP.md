@@ -190,17 +190,22 @@ is
 \]
 and the Néron–Tate scalar is \(\operatorname{Reg}_{\mathbf Q}(E)\).
 
-The field lattice has the oriented basis \((1,\omega)\). Fix the determinant-line identification
+The field lattice has the oriented basis \((1,\omega)\). Fix the integral frame isomorphism of free abelian groups
+\[
+\varphi:\mathcal O_K\xrightarrow{\sim}U,
+\qquad
+\varphi(1)=P_1,\quad \varphi(\omega)=P_2.
+\]
+This is a lattice identification, not a ring homomorphism. It induces \(\Gamma^2\varphi\) and the determinant-line map
 \[
 1\wedge\omega\longmapsto P_1\wedge P_2.
 \]
-Its square is independent of the simultaneous orientation sign. Thus the relative-trace map lands in the same adjoint determinant line as the rank-two BSD block:
+Its square is independent of the simultaneous orientation sign. Thus the relative-trace adjoint pairing transports to the same rank-two determinant pairing as the BSD block:
 \[
 (\det\mathcal O_K)^{\otimes2}
 \simeq(\det U)^{\otimes2}.
 \]
-The isogeny degree \(m\), the Fitting index above, and the modular projector normalization must all be retained in this transport.
-
+The isogeny degree \(m\), the Fitting index above, and the modular projector normalization must all be retained in this transport. The global height theorem must justify that this chosen integral frame is the arithmetic normalization, rather than merely a convenient basis choice.
 ## 6. One third jet, not several unrelated corrections
 
 Let \(W_{v,S,\gamma}(s)\) be the normalized local factors of the third-order Gross–Zagier kernel for a fixed decorated pair. In the truncated jet algebra \(\mathbf Q[s]/(s^4)\), define
