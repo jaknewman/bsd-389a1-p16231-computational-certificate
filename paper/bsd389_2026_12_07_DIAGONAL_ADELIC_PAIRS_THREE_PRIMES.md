@@ -60,7 +60,7 @@ together with the special quasi-isogeny \(\phi_{q,\gamma}\) between them. The co
 \]
 is a **pair of adelic CM configurations**. It is not a pair of points over one finite field. Its global coherence is the fact that every component is obtained from the same rational \(\gamma\in R_S\), via the localizations (1.1).
 
-The one-prime Ribet bimodule \(\mathcal B_q\) supplies the level-\(389\) moduli interpretation of the local component. The global order \(R_S\) supplies the diagonal integrality condition. This is the natural candidate for the moduli interpretation of the \(|S|=3\) elements asked for in Monroe's open problem 14.
+The one-prime Ribet bimodule \(\mathcal B_q\) supplies the superspecial level-\(389\) moduli object. To identify the action of \(\phi_{q,\gamma}\) with an actual correspondence on that level structure, the local optimal embedding and its orientation at \(389\) must be chosen compatibly. That compatibility is part of the global moduli construction, not automatic from the local algebra isomorphism. The global order \(R_S\) supplies the diagonal integrality condition. This is the natural candidate for the moduli interpretation of the \(|S|=3\) elements asked for in Monroe's open problem 14.
 
 ## 3. The local Gross lengths are exactly the first legs of the diagonal tuple
 
@@ -74,7 +74,24 @@ v_q(n)=1+2v_{\mathfrak q}(b'),\qquad
 m_q=\frac{v_q(n)+1}{2}=1+v_{\mathfrak q}(b').
 \tag{3.1}
 \]
-Gross's lifting filtration for the local special homomorphism (2.1) gives the derived intersection length \(m_q\). Its normalized first jet is
+The reduced norm of the local special homomorphism is
+\[
+\operatorname{Nrd}(\phi_{q,\gamma})
+=389dN(\beta)
+=\frac{389}{121}\,dN(b')
+=\frac{389}{121}\,n.
+\]
+Since \(q\ne11,389\), the factor \(389/121\) is a \(q\)-adic unit, so
+\[
+v_q(\operatorname{Nrd}(\phi_{q,\gamma}))=v_q(n).
+\]
+Gross's lifting formula therefore gives the derived intersection length
+\[
+\operatorname{length}\mathcal D_{q,\gamma}^{(1)}
+=\frac{v_q(\operatorname{Nrd}(\phi_{q,\gamma}))+1}{2}
+=m_q.
+\]
+Its normalized first jet is
 \[
 \ell_{q,\gamma}=2m_q\log q.
 \tag{3.2}
