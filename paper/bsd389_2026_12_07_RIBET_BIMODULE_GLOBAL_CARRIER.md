@@ -149,3 +149,32 @@ The ordinary degree-zero transfer may vanish on the \(f\)-component, while the t
 4. compatibility with Poitou–Tate and the integral Kummer map.
 
 This is now the exact new theorem to attack. The rank-eight Ribet bimodule supplies its degree-zero algebraic kernel; the derived specialization/transfer and the determinant comparison are still to be constructed.
+
+
+## 8. Correction after checking the geometric scope of Ribet–Molina
+
+The algebraic rank-eight bimodule classification in §§2–3 is valid as an abstract order-theoretic statement. However, the proposed interpretation of one bimodule for \(B_S\) as a simultaneous geometric carrier for all \(q\in S\) is **not justified**.
+
+Molina's geometric realization in terms of a superspecial abelian surface uses
+\[
+\mathcal O_q=\operatorname{End}(\widetilde E_q),
+\]
+where \(\widetilde E_q\) is a supersingular elliptic curve in characteristic \(q\). Its quaternion algebra has reduced discriminant exactly \(q\), not \(d=\prod_{q\in S}q\). Theorem 3.7 classifies the corresponding rank-eight bimodules; Theorem 4.3 identifies the one-prime specialization bimodule. Thus the geometric object is one-prime-at-a-time.
+
+For each \(q\in S\), the justified construction is a separate bimodule
+\[
+\mathcal B_q:
+(O_0,\mathcal O_q),\qquad
+\operatorname{disc}(B_q)=q,\quad
+\operatorname{level}(O_0)=389,
+\]
+with
+\[
+\operatorname{End}_{\mathcal O_q}^{O_0}(\mathcal B_q)
+\simeq R_q\subset B_q
+\]
+for the oriented Eichler order \(R_q\) of level \(389\). An abstract rank-eight bimodule for \(B_S\) may still exist by the algebraic classification, but it is not thereby a geometric specialization object at all the primes in \(S\).
+
+There is a second limitation. Since \(E\) has good reduction at \(q\), \(\pi_{f,q}\) is unramified. It cannot be transferred by local Jacquet–Langlands to \(B_q^\times\), whose image corresponds to discrete-series representations. Hence a derived enhancement that is merely a derived form of that same automorphic transfer cannot repair the mismatch. The local Ribet specialization map is a different geometric operation: the \(f\)-projection must remain on the split modular source, and its compatibility with the one-prime derived specialization must be proved separately.
+
+**Corrected use of this note:** retain the existence of the abstract bimodule \(\mathcal B_S\) only as an auxiliary order-theoretic observation. Do not use it as the global geometric carrier or as a derived Jacquet–Langlands transfer. The valid geometric carriers are the separate \(\mathcal B_q\), one for each prime, coupled by a single global motivic class on the split modular model. The construction of that class and its diagonal/adelic lift remains open.
