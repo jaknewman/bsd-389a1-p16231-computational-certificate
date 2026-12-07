@@ -86,3 +86,34 @@ Still open:
 - the determinant-valued comparison with the Selmer complex and the archimedean g_2 realization.
 
 This corrects the candidate in bsd389_2026_12_07_EXTERNAL_PRODUCT_GROSS_TENSOR_CONSTRUCTION.md: its H_{q,gamma} must not be interpreted as the ordinary local Néron–Tate height form. No BSD closure is claimed.
+
+
+## 5. Keep the two degree normalizations distinct
+
+Let \(u=\pi^*:E=\operatorname{Pic}^0(E)\to J_X\) and \(v=\pi_*:J_X\to E\). The divisor push-pull identity gives
+\[
+v\circ u=[40].
+\]
+The norm map \(v\) is the dual of \(u\) under the canonical principal polarizations. Hence
+\[
+u^\vee\lambda_{J_X}u
+=\lambda_E\circ v\circ u
+=40\lambda_E.
+\]
+Thus the canonical height pairing of the pulled-back classes \(D_P=u(P)\) on \(J_X\) scales by \(40\), not by \(1600\):
+\[
+\langle D_P,D_R\rangle_{J_X}
+=40\langle P,R\rangle_E.
+\]
+
+There is a different, also exact, product-cycle identity:
+\[
+(\pi\times\pi)_*(D_P\boxtimes D_R)
+=1600\bigl(((P)-(O))\boxtimes((R)-(O))\bigr).
+\]
+But for a correspondence \(\mathcal Z\) on \(X\times X\), the projection formula reads
+\[
+\deg\bigl(\mathcal Z\cdot(\pi\times\pi)^*\alpha\bigr)
+=\deg\bigl((\pi\times\pi)_*\mathcal Z\cdot\alpha\bigr).
+\]
+It does not replace \((\pi\times\pi)_*\mathcal Z\) by \(1600\mathcal Z\). Therefore the product push-pull factor 1600 is not, by itself, the normalization of the induced height pairing and does not prove \(1600\Xi_E\in\mathbb Z\). The latter still requires the separate integral transfer from the motivic determinant class to the modular congruence lattice.
