@@ -34,7 +34,7 @@ This corrects the overly broad statement that “the diagonal has an \(f\otimes 
 
 The diagonal-minus-antidiagonal divisor is the zero-polylogarithm seed, not the whole weight-three class. Levin constructs the higher elliptic polylogarithm in higher K-theory: the symbol family has cancelling tame symbols, its adjacent residues recursively recover the lower polylogarithm, and its Hodge regulator realizes the elliptic polylogarithm. In particular, the diagonal/antidiagonal divisor appears in the proof of the zero-polylogarithm normalization, while the higher class is a distinct object.
 
-For the trilogarithmic sector, the relevant coefficient is \(\operatorname{Sym}^2\mathcal H_f\), where \(\mathcal H_f\) is the \(f\)-isotypic rank-two local system. The elliptic-trilogarithm literature identifies two regulator functions on divisors, \(\mathcal L^E_{3,1}\) and \(\mathcal L^E_{3,2}\), and imposes higher moment and local-height conditions on the divisor. This is the right representation-theoretic degree; it is not the bare Tate-valued diagonal class.
+For the trilogarithmic sector, the relevant coefficient is \(\operatorname{Sym}^2\mathcal H_f\), where \(\mathcal H_f\) is the \(f\)-isotypic rank-two local system. The elliptic-trilogarithm literature identifies two regulator functions on divisors, \(\mathcal L^E_{3,1}\) and \(\mathcal L^E_{3,2}\), and describes higher moment and local-height conditions conjecturally for the regulator lattice. This is the right representation-theoretic degree; it is not the bare Tate-valued diagonal class.
 
 ### A concrete Hecke check at \(2\)
 
