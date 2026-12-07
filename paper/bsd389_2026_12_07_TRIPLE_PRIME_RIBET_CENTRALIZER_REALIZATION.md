@@ -125,6 +125,10 @@ h_{\mathrm{NT}}^{\det}:
 \]
 The missing theorem is a canonical, (L)-function-independent arithmetic comparison from the global Heegner-pair kernel (finite Gross terms plus the archimedean (g_2)-Green term) to this determinant pairing, compatible with the integral (f\otimes f) projector. It must prove the equality; defining the target by the Néron–Tate pairing does not prove that the kernel maps to it.
 
+The local data required by Question 17.5 are more specific than the three-prime count alone: indefinite pairs carry the (g_2)-Green term with weights (4m_q^2-1) and ((v_q-v_{\bar q})^2), while definite triples carry products of three Gross lengths.
+
+There is also a precise obstruction to the obvious transfer. The complementary indefinite algebra (C_{q_1q_2}) is ramified at (q_1,q_2), whereas (E) has good reduction there and (pi_{f,q_i}) is unramified. Its local Jacquet--Langlands transfer is therefore not (pi_{f,q_i}). The centralizer construction cannot be projected to (f) by ordinary Jacquet--Langlands on this auxiliary Shimura curve. The global comparison must use a different derived theta/relative-trace or motivic correspondence from the isogeny-decorated CM-pair groupoid to the split modular (f\otimes f) component. No such correspondence has been constructed here.
+
 For the basis (P_1,P_2,S), the already-fixed normalization is
 \[
 \det H_K^{\mathrm{BSD}}
