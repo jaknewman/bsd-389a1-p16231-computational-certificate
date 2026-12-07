@@ -106,3 +106,46 @@ No full BSD closure is claimed.
 - T. Du, *Arithmetic theta products and doubling at arbitrary level*, arXiv:2611.08243 (working draft, Nov. 2026), Theorems 1.1, 1.5–1.6 and Corollaries 9.29–9.32: https://arxiv.org/abs/2611.08243
 - S. Monroe, *Explicit Kolyvagin classes and the anticyclotomic Selmer module of the rank-two curve 389a1 at p=5*, Version 15, §§16–18: https://doi.org/10.5281/ZENODO.24812054
 - Existing project notes: \`bsd389_2026_12_07_MIXED_ORDER_2_1_DETERMINANT_REDUCTION.md\`, \`bsd389_2026_12_07_KUMMER_HEEGNER_RANK2_DERIVED_PAIRING.md\`, and \`bsd389_2026_12_07_ADJOINT_TRACE_FORM_BRIDGE.md\`.
+
+
+## 6. The spectral target: a second-order genus-two arithmetic doubling identity
+
+Du's first-order identity is a pairing of two arithmetic theta series on \(X_0(389)\), with a genus-two Eisenstein derivative on the diagonal. The rank-two block suggests taking the *next nonzero spectral coefficient* of this same genus-two kernel:
+\[
+\mathcal E^{[2]}_{389}(\tau_1,\tau_2)
+=\frac12\left.
+\frac{\partial^2}{\partial s^2}
+\mathcal E_{389}(\operatorname{diag}(\tau_1,\tau_2),s)
+\right|_{s=0},
+\]
+with the exact normalization and section fixed by the local data of Monroe's kernel.
+
+This is not obtained by differentiating the already-proved arithmetic intersection identity: a new derived arithmetic product must first be constructed. Its Green component is the second Green cumulant \(g_2\), and its finite vertical corrections are the second-order Gross weights. The \(f\otimes f\) cuspidal projection should then induce the bilinear form on \((\Gamma^2U)^{\otimes2}\).
+
+There is an exact local-product explanation for the numerical coefficients in the higher derivative. If local Whittaker factors have expansions
+\[
+W_v(s)=\sum_{j\geq0}\frac{W_v^{(j)}(0)}{j!}s^j,
+\]
+then
+\[
+\left.\frac{d^3}{ds^3}\prod_vW_v(s)\right|_{s=0}
+=
+\sum_{\sum j_v=3}
+\frac{3!}{\prod_vj_v!}\prod_vW_v^{(j_v)}(0).
+\]
+In particular, if three finite factors vanish simply and
+\(W'_{q_i}(0)=\ell_{q_i}\), their contribution is
+\[
+6\,\ell_{q_0}\ell_{q_1}\ell_{q_2}.
+\]
+Terms with one second derivative and one first derivative carry the multinomial coefficient \(3\); these are the natural slots for the finite second-order Gross weights and the archimedean \(g_2\). This explains the factorial pattern in Monroe's terms. The identification of the actual local sections with these derivatives still has to be proved.
+
+The three-prime local data are naturally incoherent: take the trace-zero ternary space of the division quaternion algebra at \(q_0,q_1,q_2\), but the split trace-zero space at infinity. Since there are three finite division places and the real place is split, the sum of local quaternion invariants is \(3/2\not\equiv0\pmod{\mathbf Z}\); no single global quaternion algebra has these localizations. This is precisely why one should use an incoherent Eisenstein/relative-trace construction rather than try to transfer \(f\) to one global division algebra. The coherent order \(R_S\), the rank-eight bimodule, and its Kummer graph cycles supply the finite CM realizations; the split modular product carries \(f\otimes f\).
+
+The resulting theorem would identify the second spectral coefficient of the genus-two kernel, after \(f\otimes f\) projection, with
+\[
+\lambda_{\mathrm{NT},U}\circ\delta_U.
+\]
+Tensoring that rank-two determinant with the rank-one Gross–Zagier factor for \(S\) gives the third-order comparison over \(K\).
+
+**Status:** the derivative product rule and the incoherent local invariant calculation are proved. The second-order arithmetic product, its local Whittaker realization, and its equality with the rank-two determinant are still the missing theorem. This is the precise higher-order extension of Du's first-order doubling identity.
