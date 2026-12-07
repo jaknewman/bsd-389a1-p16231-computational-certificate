@@ -49,7 +49,7 @@ Therefore, for the particular oriented Eichler order (R_S) appearing in Monroe's
 \]
 The level-(389) orientation is part of the isomorphism class in Molina's theorem; it is not being inferred from the rational algebra identity.
 
-Because (M\) is free of rank two as a right (\mathcal S\)-module, write (M\simeq\mathcal S^2). Let \(\widetilde E_{q_0}\) be supersingular with \(\operatorname{End}(\widetilde E_{q_0})=\mathcal S\), and set \(\widetilde A_{q_0}=\widetilde E_{q_0}^{,2}\). The left \(\mathcal O\)-action gives optimal QM on this superspecial abelian surface, and Molina's identity (3.5) identifies its \(\mathcal O\)-linear endomorphism ring with \(\Lambda_M\). Thus
+Because (M\) is free of rank two as a right (\mathcal S\)-module, write (M\simeq\mathcal S^2). Let \(\widetilde E_{q_0}\) be supersingular with \(\operatorname{End}(\widetilde E_{q_0})=\mathcal S\), and set \(\widetilde A_{q_0}=\widetilde E_{q_0}^{\\,2}\). The left \(\mathcal O\)-action gives optimal QM on this superspecial abelian surface, and Molina's identity (3.5) identifies its \(\mathcal O\)-linear endomorphism ring with \(\Lambda_M\). Thus
 \[
 \boxed{
 \operatorname{End}(\widetilde A_{q_0},\iota_C)
@@ -78,8 +78,8 @@ and
 \]
 Since \(B_S\) is a division algebra, \(\gamma\ne0\) is invertible in \(B_S\); hence \(I_\gamma\) is a projective left ideal. Conjugation preserves optimality:
 \[
-K\cap R_{S,\gamma}
-=\gamma^{-1}(K\cap R_S)\gamma
+\iota_{K,\gamma}(K)\cap R_{S,\gamma}
+=\gamma^{-1}\bigl(\iota_K(K)\cap R_S\bigr)\gamma
 =\iota_{K,\gamma}(\mathcal O_K).
 \]
 Transport the local orientations through the local generators of (I_\gamma), exactly as in Molina's definition of the right order of an oriented Eichler ideal.
