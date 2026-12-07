@@ -64,13 +64,9 @@ The one-prime Ribet bimodule \(\mathcal B_q\) supplies the level-\(389\) moduli 
 
 ## 3. The local Gross lengths are exactly the first legs of the diagonal tuple
 
-For an inert \(q\in S\), write \(b'=-11\beta\in\mathcal O_K\). Since
+For an inert \(q\in S\), write \(b'=-11\beta\in\mathcal O_K\). In Monroe's notation the index is
 \[
-n=389? 
-\]
-more precisely, in Monroe's notation the index is
-\[
-n=\left(\prod_{q\in S}q\right)N(b').
+n=dN(b'),\qquad d=\prod_{q\in S}q.
 \]
 Because \(q\) is inert, \(v_q(N(b'))=2v_{\mathfrak q}(b')\). Hence
 \[
@@ -114,11 +110,7 @@ The diagonal lattice \(R_S\) indexes the family of such complexes:
 \]
 with norm/index grading as in Theorem 18.4. This is a candidate adelic derived moduli object. Its localizations are geometric; its common index \(\gamma\) is global.
 
-The real component is also attached to the same \(\gamma\): since \(B_S\otimes\mathbf R\simeq\mathbf H\), the pair of CM configurations has relative angle \(\theta_\gamma\), giving the definite angular term
-\[
--6\operatorname{Li}_2(-\cot^2\theta_\gamma).
-\]
-For the split/indefinite sector, the analogous global pair has hyperbolic distance and Green term \(g_2(u_\gamma)\). The two archimedean sectors remain distinct components of the arithmetic kernel.
+The archimedean component must be kept separate by sector. For indefinite pairs in the split algebra, the relative hyperbolic distance gives the Green term \(g_2(u_\gamma)\). For definite pairs with \(|S|=1\), the compact real angle gives the term involving \(-6\operatorname{Li}_2(-\cot^2\theta_\gamma)\). For \(|S|=3\), Monroe's third-order coefficient is exactly the finite product (3.3), with no additional angular term in that per-pair coefficient. The real and finite components are still required to belong to one global arithmetic pairing, but their formulas are not to be conflated.
 
 ## 5. What this does and does not solve
 
