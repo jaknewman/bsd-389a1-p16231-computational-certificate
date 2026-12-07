@@ -1,0 +1,261 @@
+# BSD 389a1 — 7 December 2026: the pair-dependent relative-trace map
+
+## 1. Purpose
+
+This note constructs the rational relative-trace correspondence from a definite three-prime quaternionic CM pair to the split adjoint module. It does not assert the global height identity or BSD. It closes the algebraic map and gives its exact integral defect, so the remaining arithmetic comparison has a concrete object and a computable normalization.
+
+Write
+\[
+K=\mathbf Q(\sqrt{-11}),\qquad
+\mathcal O_K=\mathbf Z[\omega],\quad \omega=(1+\sqrt{-11})/2,
+\]
+and let \(U=E(\mathbf Q)_{\rm free}=\mathbf ZP_1\oplus\mathbf ZP_2\).
+
+Fix a three-prime set \(S\) from Monroe's definite-pair expansion, put \(d=\prod_{q\in S}q\), and let \(B=B_S\) be the definite quaternion algebra ramified at \(S\cup\{\infty\}\). Let \(R=R_S\) be the oriented Eichler order of level \(N=389\), with reduced discriminant \(389d\) and \(R\cap K=\mathcal O_K\). Fix an optimal embedding
+\[
+\iota:\mathcal O_K\hookrightarrow R.
+\]
+For a nonzero isogeny decoration \(\gamma\in R\), put
+\[
+R_\gamma=\gamma^{-1}R\gamma,\qquad
+\iota_\gamma(a)=\gamma^{-1}\iota(a)\gamma.
+\]
+The arrow \(\gamma\), not merely the unordered pair of CM points, is retained.
+
+## 2. The relevant three-prime pairs are transverse
+
+The relative-trace construction requires
+\[
+\iota(K)\ne\iota_\gamma(K).
+\]
+For the actual three-prime terms this follows from Monroe's explicit counting coordinates, not from a genericity assumption.
+
+Monroe's Theorem 18.4 writes \(\gamma=\alpha+\beta j\), with
+\[
+B=K+Kj,\qquad j^2=-389d,\qquad ja=\bar a j,
+\]
+and introduces \(a'=-11\alpha,\ b'=-11\beta\). Its index and norm equations are
+\[
+n=d\,N_{K/\mathbf Q}(b'),\qquad
+N_{K/\mathbf Q}(a')=11m-389n.
+\]
+
+Choose \(n=d\). Then \(N(b')=1\), so \(b'=\pm1\), while \(a'\ne0\) whenever \(11m-389d>0\). Such witnesses exist for every admissible triple:
+
+- If \(11\nmid d\), the three primes of \(S\) are inert, so \(\chi_{-11}(d)=-1\). Since \(\chi_{-11}(-389)=-1\), the residue class \(-389d\bmod 11\) is a nonzero square. Dirichlet gives a prime \(L\equiv-389d\pmod{11}\), with \(\chi_{-11}(L)=1\) and \(r(L)=2\). Set \(m=(L+389d)/11\).
+- If \(11\mid d\), set \(L=11\) and \(m=(11+389d)/11\). Then \(r(L)=1\) and the factor \(\delta(n)=2\).
+
+In both cases Monroe's count is
+\[
+\delta(n)\,r(11m-389n)\,r(n/d)=2.
+\]
+For each counted \(\gamma\), \(N(b')=1\) and \(N(a')=L>0\), so both \(\alpha\) and \(\beta\) are nonzero.
+
+The normalizer of \(K\) in \(B^\times\) is
+\[
+N_{B^\times}(K)=K^\times\sqcup K^\times j.
+\]
+In the decomposition \(\gamma=\alpha+\beta j\), membership in this normalizer forces \(\beta=0\) or \(\alpha=0\). Neither occurs for the witnesses above. Hence
+\[
+\boxed{\iota(K)\ne\iota_\gamma(K)}
+\]
+for the three-prime pairs in question.
+
+This is the needed transversality statement. It also shows why the isogeny decoration is essential.
+
+## 3. Rational relative trace: an isomorphism, not an isometry
+
+Let \(B^0=\ker(\operatorname{trd}_B)\). Define
+\[
+\beta_{\gamma,x}(a,b)
+=\operatorname{trd}_B\!\left(\iota(a)x\iota_\gamma(b)\right),
+\qquad x\in B^0,\quad a,b\in K.
+\]
+Since the two embedded quadratic fields are distinct, their products span \(B\):
+\[
+K\cdot\iota_\gamma(K)=B.
+\]
+Equivalently, the multiplication map
+\[
+K\otimes_{\mathbf Q}K\longrightarrow B,\qquad
+a\otimes b\longmapsto \iota_\gamma(b)\iota(a)
+\]
+is an isomorphism. The reduced-trace pairing on \(B\) is nondegenerate. Consequently
+\[
+B^0\xrightarrow{\sim}
+\operatorname{Bil}_0(K),
+\qquad
+\operatorname{Bil}_0(K)=
+\{\beta\in\operatorname{Hom}_{\mathbf Q}(K\otimes K,\mathbf Q):
+\beta(1,1)=0\}.
+\]
+
+Use the nondegenerate field-trace pairing on \(K\) to define \(T_{\gamma,x}\in\operatorname{End}_{\mathbf Q}(K)\) by
+\[
+\operatorname{Tr}_{K/\mathbf Q}\!\left(aT_{\gamma,x}(b)\right)
+=\beta_{\gamma,x}(a,b).
+\]
+Then \(\operatorname{Tr}_{K/\mathbf Q}(T_{\gamma,x}(1))=0\). Set
+\[
+\Phi_\gamma(x)
+=T_{\gamma,x}
+-\frac12\operatorname{tr}_{\mathbf Q}(T_{\gamma,x})I.
+\]
+This gives a canonical, pair-dependent isomorphism
+\[
+\boxed{\Phi_\gamma:B^0\xrightarrow{\sim}\mathfrak{sl}(K).}
+\]
+
+Proof of injectivity: if \(\Phi_\gamma(x)=0\), then \(T_{\gamma,x}=cI\). But
+\[
+0=\beta_{\gamma,x}(1,1)
+=\operatorname{Tr}_{K/\mathbf Q}(c)=2c,
+\]
+so \(T_{\gamma,x}=0\), hence \(\beta_{\gamma,x}=0\). Since the product map \(K\otimes K\to B\) is onto and the reduced-trace pairing is nondegenerate, \(x=0\). Both spaces have dimension three.
+
+The map is not an isometry for \(-\operatorname{nrd}_B\). It is a linear relative-trace correspondence. Thus the definite/split signature obstruction is avoided rather than contradicted.
+
+## 4. Integral lift and exact Fitting index
+
+The rational map above has a canonical integral lift after retaining the isogeny degree
+\[
+m=\operatorname{nrd}(\gamma).
+\]
+Since \(\gamma^{-1}=\bar\gamma/m\), cyclicity of reduced trace gives
+\[
+m\,\beta_{\gamma,x}(a,b)
+=\operatorname{trd}_B\!\left(
+x\,\bar\gamma\,\iota(b)\,\gamma\,\iota(a)
+\right).
+\]
+Every factor on the right belongs to \(R\). Hence
+\[
+\Theta^\flat_\gamma:R^0\longrightarrow
+\operatorname{Bil}_0(\mathcal O_K,\mathbf Z),
+\qquad
+x\longmapsto m\,\beta_{\gamma,x}
+\]
+is integral and injective of full rank.
+
+Put
+\[
+\Lambda_\gamma
+=\left\langle
+\bar\gamma\,\iota(b)\,\gamma\,\iota(a):
+a,b\in\mathcal O_K
+\right\rangle_{\mathbf Z}
+\subset R,
+\qquad
+I_\gamma=[R:\Lambda_\gamma].
+\]
+Let \(G_R=(\operatorname{trd}(r_ir_j))\) be the reduced-trace Gram matrix of an integral basis of \(R\). Since the reduced discriminant of \(R\) is \(389d\),
+\[
+|\det G_R|=(389d)^2.
+\]
+Also \(\operatorname{trd}(R)=\mathbf Z\), because \(\omega\in R\) and \(\operatorname{trd}(\omega)=1\).
+
+The full map \(R\to(\mathcal O_K\otimes\mathcal O_K)^\vee\) has matrix \(M_\gamma^{\mathsf T}G_R\), where \(M_\gamma\) is the inclusion matrix of \(\Lambda_\gamma\subset R\). Its determinant is \((389d)^2 I_\gamma\). On the quotient by the trace-zero sublattices, evaluation at \(1\otimes1\) is multiplication by \(m\), since
+\[
+(m\beta_{\gamma,x})(1,1)=m\,\operatorname{trd}(x).
+\]
+The determinant formula for the two exact sequences therefore gives
+\[
+\boxed{
+\left[
+\operatorname{Bil}_0(\mathcal O_K,\mathbf Z):
+\Theta^\flat_\gamma(R^0)
+\right]
+=\frac{(389d)^2 I_\gamma}{m}.
+}
+\]
+In particular, the right side is an integer. This is the exact pair-dependent integral defect; it is not silently discarded or replaced by a universal rank-one vector.
+
+## 5. Determinant line and the rank-two BSD block
+
+For a rank-two lattice \(L\), the canonical adjoint identification is
+\[
+\Gamma^2L\simeq\mathfrak{sl}(L)\otimes\det L.
+\]
+The invariant trace form \(-\operatorname{tr}(XY)\) on \(\mathfrak{sl}(L)\) induces the canonical determinant pairing
+\[
+\delta_L:(\Gamma^2L)^{\otimes2}\longrightarrow(\det L)^{\otimes2}.
+\]
+For \(L=U\), its matrix in
+\[
+\gamma_2(P_1),\quad\gamma_2(P_2),\quad P_1P_2
+\]
+is
+\[
+\begin{pmatrix}0&1&0\\1&0&0\\0&0&-2\end{pmatrix},
+\]
+and the Néron–Tate scalar is \(\operatorname{Reg}_{\mathbf Q}(E)\).
+
+The field lattice has the oriented basis \((1,\omega)\). Fix the determinant-line identification
+\[
+1\wedge\omega\longmapsto P_1\wedge P_2.
+\]
+Its square is independent of the simultaneous orientation sign. Thus the relative-trace map lands in the same adjoint determinant line as the rank-two BSD block:
+\[
+(\det\mathcal O_K)^{\otimes2}
+\simeq(\det U)^{\otimes2}.
+\]
+The isogeny degree \(m\), the Fitting index above, and the modular projector normalization must all be retained in this transport.
+
+## 6. One third jet, not several unrelated corrections
+
+Let \(W_{v,S,\gamma}(s)\) be the normalized local factors of the third-order Gross–Zagier kernel for a fixed decorated pair. In the truncated jet algebra \(\mathbf Q[s]/(s^4)\), define
+\[
+J_{v,S,\gamma}(s)
+=\sum_{j=0}^{3}\frac{W_{v,S,\gamma}^{(j)}(0)}{j!}s^j.
+\]
+The complete per-pair third-order coefficient is the single expression
+\[
+\boxed{
+6\,[s^3]\prod_v J_{v,S,\gamma}(s).
+}
+\]
+The coefficient formula is the Leibniz rule:
+\[
+6[s^3]\prod_vJ_v(s)
+=\sum_{\sum j_v=3}
+\frac{3!}{\prod_vj_v!}\prod_v W_v^{(j_v)}(0).
+\]
+
+This simultaneously organizes:
+- the three distinct simple finite zeros, giving \(6\prod_{q\in S}\ell_q\);
+- the one-prime third local jet \(\ell_q\kappa_q\);
+- the finite mixed second-order weights;
+- the archimedean second Green coefficient \(g_2\) and its \(g_0\)-correction;
+- the compact angular dilogarithm on the definite real neighbor.
+
+No claim is made that these are all jets of one determinant matrix. They are jets of the one normalized local product, with the pair-dependent relative-trace map supplying the adjoint coefficient space.
+
+## 7. The single global comparison theorem now has a concrete statement
+
+The constructed algebraic object is
+\[
+(B_S^0,\ R^0,\ \gamma,\ \iota,\ \iota_\gamma,\
+\Phi_\gamma,\ \Theta^\flat_\gamma),
+\]
+together with its integral defect
+\[
+(389d)^2I_\gamma/m.
+\]
+It varies with the full decorated pair \((S,\gamma)\), so the five-vector obstruction for a fixed \(q\)-only frame does not apply.
+
+The remaining theorem is the arithmetic height realization of the sum of these pair-dependent third jets on the split modular source:
+\[
+\mathfrak Z^{(3)}_{f\otimes f}
+\stackrel{?}{=}
+\lambda_{\rm NT,U}\circ\delta_U
+\quad\text{in the common determinant line}.
+\]
+It must prove, in one comparison, that the profile-normalized integral defects cancel to the known \(40^2=1600\) modular-projector denominator, that the real metric is the exact \(g_2\)/compact Green realization, and that the resulting scalar is the Néron–Tate regulator. If this yields \(1600\Xi_E\in\mathbf Z\), the existing interval around \(1\) forces \(\Xi_E=1\).
+
+**Status:** the pair-dependent rational relative-trace isomorphism, its transversality for the actual three-prime witnesses, and its exact integral Fitting index are proved above. The global arithmetic height identity is not proved by these algebraic facts. This is the one remaining comparison, not a reason to reopen local-prime computations or to claim BSD prematurely.
+
+## References
+
+- S. Monroe, Version 15, §§17.2–18.5: https://www.academia.edu/182814262/Explicit_Kolyvagin_classes_and_the_anticyclotomic_Selmer_module_of_the_rank-two_curve_389a1_at_p_5
+- S. Molina, *Ribet bimodules and the specialization of Heegner points*, Theorem 3.7 and the centralizer formula: https://upcommons.upc.edu/server/api/core/bitstreams/cbd09118-d1a8-4b5a-84b0-31d4d86e506e/content
+- K. Ribet, *Bimodules and abelian surfaces*: https://math.berkeley.edu/~ribet/Articles/bimodules.pdf
