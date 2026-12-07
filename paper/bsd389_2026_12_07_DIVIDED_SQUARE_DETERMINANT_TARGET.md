@@ -72,3 +72,23 @@ The required local theorem is a tensor-valued comparison from the Gross–Ribet 
 This closes a structural defect in the naive Deligne-pairing proposal: a trilinear pairing on three additive Picard classes has the wrong scaling law. The correct target has quadratic inputs Gamma^2(M), matching the degree of the regulator determinant exactly.
 
 It does not yet construct the global arithmetic pairing on Gamma^2(M)^{tensor 3}, nor prove its finite Gross–Ribet and archimedean g_2 comparisons. Those are still the single global reciprocity theorem required for BSD. No BSD closure is claimed.
+
+
+## 6. Explicit rank-three Gram formula
+
+Write q(P)=h(P,P), q_i=q(P_i), and
+\[
+b_{ij}=h(P_i,P_j)
+=\frac{q(P_i+P_j)-q(P_i)-q(P_j)}2.
+\]
+Then
+\[
+\boxed{
+\det(h(P_i,P_j))
+=q_1q_2q_3+2b_{12}b_{13}b_{23}
+-q_1b_{23}^2-q_2b_{13}^2-q_3b_{12}^2.
+}
+\]
+Thus the full rank-three regulator is determined by the diagonal quadratic height function and its polarization. If q=\sum_v q_v is decomposed into local quadratic height functions, each local bilinear form H_v is recovered by polarization, and the mixed determinant expansion is forced algebraically.
+
+This gives a concrete test for any proposed Monroe class: its diagonal evaluations and their polarizations on the actual Mordell–Weil lattice must reproduce this Gram determinant, with the established BSD normalization. A scalar equality for a single auxiliary triple is not enough; the equality must hold as a tensor-valued identity on the divided-square lattice.
