@@ -6,18 +6,18 @@ This note audits the proposed diagonal/polylogarithm route to the arithmetic com
 
 ## 1. Exact Künneth calculation: the bare diagonal is not the symmetric-square class
 
-Let \(V=H^1(E_{\mathbb C},\mathbb Q)\), with symplectic basis \(a,b\) satisfying \(\int_E a\wedge b=1\). On \(E\times E\),
+Let \(V=H^1(E_{\mathbb C},\mathbb Q)\), with symplectic basis \(a,b\) satisfying \(\int_E a\wedge b=1\). With the Künneth convention \(a\otimes b=\operatorname{pr}_1^*a\wedge\operatorname{pr}_2^*b\), the diagonal has
 \[
-[\Delta_E]_{1,1}=a\otimes b-b\otimes a.
+[\Delta_E]_{1,1}=-a\otimes b+b\otimes a.
 \]
 Since \([-1]^*|_V=-1\),
 \[
-[\Gamma_{[-1]}]_{1,1}=-a\otimes b+b\otimes a.
+[\Gamma_{[-1]}]_{1,1}=a\otimes b-b\otimes a.
 \]
 Consequently
 \[
 \left[\frac{\Delta_E-\Gamma_{[-1]}}2\right]_{1,1}
-=a\otimes b-b\otimes a
+=-a\otimes b+b\otimes a
 \in \bigwedge\nolimits^2V\simeq\mathbb Q(-1),
 \]
 and its ordinary symmetric-square projection is zero:
@@ -35,6 +35,14 @@ This corrects the overly broad statement that “the diagonal has an \(f\otimes 
 The diagonal-minus-antidiagonal divisor is the zero-polylogarithm seed, not the whole weight-three class. Levin constructs the higher elliptic polylogarithm in higher K-theory: the symbol family has cancelling tame symbols, its adjacent residues recursively recover the lower polylogarithm, and its Hodge regulator realizes the elliptic polylogarithm. In particular, the diagonal/antidiagonal divisor appears in the proof of the zero-polylogarithm normalization, while the higher class is a distinct object.
 
 For the trilogarithmic sector, the relevant coefficient is \(\operatorname{Sym}^2\mathcal H_f\), where \(\mathcal H_f\) is the \(f\)-isotypic rank-two local system. The elliptic-trilogarithm literature identifies two regulator functions on divisors, \(\mathcal L^E_{3,1}\) and \(\mathcal L^E_{3,2}\), and imposes higher moment and local-height conditions on the divisor. This is the right representation-theoretic degree; it is not the bare Tate-valued diagonal class.
+
+### A concrete Hecke check at \(2\)
+
+For \(E: y^2+y=x^3+x^2-2x\), direct counting gives \(\#E(\mathbb F_2)=5\), hence \(a_2(f)=2+1-5=-2\). In the standard normalization, the symmetric-square Hecke coefficient is
+\[
+a_2(\operatorname{Sym}^2 f)=a_2(f)^2-2=2.
+\]
+The old modular unit \(V\) lies in the generalized \(T_2\)-eigenspace of eigenvalue \(3\). Thus the order-two symmetric-square coefficient is not in that Eisenstein generalized eigenspace: the particular \(T_2=3\) obstruction that killed the decomposable \(K_3\) symbol does not kill the \(\operatorname{Sym}^2 f\) coefficient. This is a spectral compatibility check, not yet a nonvanishing theorem for the specialized motivic class.
 
 References:
 - A. Levin, *Elliptic Polylogarithms in K-theory* (1994), §§1–3, especially Propositions 3.1–3.2: https://archive.mpim-bonn.mpg.de/id/eprint/4136/
@@ -65,6 +73,7 @@ After that identity, the same relative class must still be shown to have the pre
 ## Verdict
 
 - **Proved in this audit:** the bare diagonal seed is Tate-valued in its \(f\otimes f\) Künneth component and has zero \(\operatorname{Sym}^2 H_f\)-projection.
+- **Spectral compatibility check:** the order-two symmetric-square coefficient has \(T_2\)-eigenvalue \(2\), distinct from the old Eisenstein eigenvalue \(3\).
 - **Available theoretical construction:** the full higher elliptic polylogarithm exists in higher K-theory with explicit tame-symbol cancellation.
 - **Not proved:** its transfer to the \(389a1\) Heegner-pair correspondence, the exact \(g_2\) regulator identity, the three-place integral boundary compatibility, and the Néron–Tate determinant equality.
 
