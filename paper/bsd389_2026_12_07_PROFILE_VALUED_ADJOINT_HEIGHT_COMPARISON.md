@@ -329,13 +329,13 @@ x\longmapsto\gamma^{-1}x\gamma,
 \]
 an orientation-preserving reduced-norm isometry.
 
-The required comparison is therefore not a family of fixed vectors v_q. It is a Hecke-compatible, integral groupoid morphism, varying with (S,gamma),
+The required comparison is therefore not a family of fixed vectors v_q, and it cannot be a direct quadratic-space isometry from R_{S,\gamma}^0 to \Gamma^2U. At the real place, B_S is definite, so its trace-zero norm space is definite; by contrast
 \[
-\mathscr T_{S,\gamma}:R_{S,\gamma}^0
-\longrightarrow
-\Gamma^2 U\simeq\mathfrak{sl}(U)\otimes\det U,
-\qquad U=E(\mathbf Q)_{\mathrm{free}},
+\Gamma^2U\otimes\mathbf R
+\simeq\mathfrak{sl}_2(\mathbf R)\otimes\det(U)_{\mathbf R}
 \]
-together with its profile-valued local maps at q in S. Its determinant-line image must be independent of the choice of presentation of the same Heegner correspondence and must equal the canonical generator of (det U)^{\otimes2}, with the exact integral index dictated by the modular projector.
+has the split, indefinite adjoint form. The signatures already rule out a rational isometry. This is exactly why the incoherent adjoint datum and its coherent neighbors must be retained: B_S (ramified at S and infinity) realizes the definite CM-pair fiber, while B_{S\setminus\{q\}} (ramified at the other two finite primes) realizes the q-neighbor. The global f\otimes f projection remains on the split modular source.
 
-This is a sharper and more plausible target than the q-only rank-one ansatz. It is still a construction to be proved: the existence of R_S^0 and the orientation-preserving conjugation do not furnish the global map \mathscr T_{S,gamma}. The single remaining theorem is now a coherent descent of these S-dependent adjoint lattices through the isogeny-decorated CM-pair groupoid, with the prescribed real g_2 jet and the integral f\otimes f normalization.
+The corrected target is a Hecke-compatible, integral **derived relative-trace correspondence**, varying with (S,\gamma), from the isogeny-decorated groupoid built out of R_{S,\gamma}^0 and its coherent neighbors to the split f\otimes f component. It must not be interpreted as an isometry of the definite and split ternary spaces. Its regularized determinant-line output must be independent of the presentation of the same Heegner correspondence and equal the canonical generator of (\det U)^{\otimes2}, with the exact integral index dictated by the modular projector.
+
+This is sharper than the q-only rank-one ansatz and avoids the impossible direct transfer. It is still a construction to be proved: the existence of R_S^0 and orientation-preserving conjugation do not furnish the global relative-trace correspondence. The single remaining theorem is its coherent descent through the isogeny-decorated CM-pair groupoid,
