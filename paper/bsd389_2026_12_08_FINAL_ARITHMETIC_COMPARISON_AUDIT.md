@@ -89,6 +89,48 @@ Its construction must have all four properties as one theorem:
 
 This is a higher arithmetic Gross–Zagier/Siegel–Weil identity over a number field. It is the arithmetic content of Monroe's Question 17.5, not a consequence of the quaternionic relative-trace isomorphism alone.
 
+### 2.1 The algebraic determinant-complex skeleton
+
+For each decorated pair define the two-term integral complex
+\[
+\mathcal C_{S,\gamma}^{\bullet}
+=
+\left[
+R_S^0\xrightarrow{\ \Theta^\flat_\gamma\ }
+\operatorname{Bil}_0(\mathcal O_K,\mathbf Z)
+\right],
+\]
+in degrees \(0,1\), where
+\[
+\Theta^\flat_\gamma(x)(a,b)
+=\operatorname{trd}_{B_S}
+\!\left(x\,\bar\gamma\,\iota(b)\gamma\iota(a)\right).
+\]
+It is injective with finite cokernel, and
+\[
+\#H^1(\mathcal C_{S,\gamma}^{\bullet})
+=\mathfrak d_{S,\gamma}
+=\frac{(389d)^2I_\gamma}{\operatorname{nrd}(\gamma)}.
+\]
+Its determinant line is
+\[
+\det\mathcal C_{S,\gamma}^{\bullet}
+=
+\det\operatorname{Bil}_0(\mathcal O_K,\mathbf Z)
+\otimes
+\det(R_S^0)^{-1}.
+\]
+Thus the relative-trace construction does give a genuine integral determinant-complex skeleton, rather than only a rational vector-space map.
+
+For a fixed Hecke index \(r\), let \(\mathcal P_r\) be the finite set of decorated pairs contributing to that coefficient and form
+\[
+\mathcal C_r^\bullet=\bigoplus_{(S,\gamma)\in\mathcal P_r}
+\mathcal C_{S,\gamma}^{\bullet}.
+\]
+The determinant functor is multiplicative under direct sums, while arithmetic degree is additive. Consequently, if each pair-complex is equipped with a canonical adelic determinant metric, the degree of \(\det\mathcal C_r^\bullet\) is the sum of the per-pair contributions in Monroe's coefficient.
+
+This identifies exactly where the missing structure must enter: a canonical spectral/Green metric on these determinant complexes, varying in the Rankin parameter \(s\), whose finite jets are the local Gross moments and whose archimedean second jet is \(g_2\). The underlying integral complexes and their Fitting ideals are defined; the metric family and its compatibility with Hecke correspondences are not yet constructed. This distinction prevents the Fitting index from being mistaken for the height comparison.
+
 ## 3. A concrete archimedean structure: the Green-coordinate second moment
 
 Monroe's Green-coordinate identity gives, with
