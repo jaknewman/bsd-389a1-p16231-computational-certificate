@@ -1,0 +1,108 @@
+# BSD 389a1 — 7 December 2026: from arithmetic doubling to the second-order derived lift
+
+## 1. The first-order arithmetic doubling theorem is now available
+
+Tuoping Du's November 2026 draft, *Arithmetic theta products and doubling at arbitrary level*, proves for the standard arithmetic theta series on \(X_0(N)\) the global identity
+\[
+\left\langle\widehat\Phi_{\mathrm{std}}(\tau_1),
+\widehat\Phi_{\mathrm{std}}(\tau_2)\right\rangle_{\mathrm{GS}}
+=
+\frac{\psi(N)}{24}
+\left.\frac{\partial}{\partial s}
+\mathcal E_N(\operatorname{diag}(\tau_1,\tau_2),s)\right|_{s=0}.
+\]
+It includes the common-CM-component, finite, cusp, Green-current and convergence corrections. Its double cuspidal projection is a Néron–Tate Gram kernel.
+
+This is a genuine first-order arithmetic doubling theorem and is the correct base case for the present problem.
+
+## 2. Why it does not yet give the rank-two regulator
+
+The same draft makes the obstruction explicit. On a specified Jacobi newform line corresponding to a weight-two newform \(G\) with root number \(-1\), the projected height is proportional to \(L'(G,1)\). Its Corollary 9.30 says that when \(L'(G,1)=0\), the entire preimage of that Jacobi line lies in the height radical.
+
+For \(E=389a1\), the invariant character has analytic order two:
+\[
+L(E,1)=L'(E,1)=0,\qquad L''(E,1)\ne0.
+\]
+Therefore the ordinary first-order theta lift on the \(E\)-line vanishes. Applying the first-order doubling theorem unchanged cannot produce \(\operatorname{Reg}_{\mathbf Q}(E)\). This is a theorem-level obstruction, not a missing numerical check.
+
+At square-free \(N=389\), Du's scalar-to-vector trace operator has the single active eigenvalue
+\[
+c_N=3\cdot2^{\omega(N)}=6.
+\]
+This is the scalar/vector Petersson norm correction. It is **not** the factor \(1600=40^2\), which comes from the two modular parametrization/projector factors in the \(f\otimes f\) arithmetic transfer. The two normalizations must remain separate.
+
+## 3. The precise next object: a second-order derived arithmetic theta lift
+
+The first-order class vanishes on the invariant \(E\)-line, but the analytic order is exactly two. The next object must therefore be a derived coefficient, not another ordinary Heegner point:
+\[
+\widehat\Theta^{[2]}_{f}
+\quad\text{with coefficient module}\quad
+\Gamma^2U,\qquad U=E(\mathbf Q)_{\mathrm{free}}.
+\]
+It must be constructed from a deformation of the arithmetic theta/Green family whose real local coefficient is Monroe's \(g_2\), and whose finite local coefficients are the second-order Gross weights.
+
+The required arithmetic pairing is
+\[
+\mathfrak G_U^{[2]}:
+(\Gamma^2U)^{\otimes2}\longrightarrow\mathbf R,
+\]
+with exact identity
+\[
+\boxed{
+\mathfrak G_U^{[2]}
+=\lambda_{\mathrm{NT},U}\circ\delta_U,
+\qquad
+\delta_U(\gamma_2(P)\otimes\gamma_2(Q))
+=(P\wedge Q)^{\otimes2}.
+}
+\]
+In the basis \(b_1=\gamma_2(P_1)\), \(b_2=\gamma_2(P_2)\), \(b_3=P_1P_2\), its matrix must be
+\[
+\operatorname{Reg}_{\mathbf Q}(E)
+\begin{pmatrix}
+0&1&0\\
+1&0&0\\
+0&0&-2
+\end{pmatrix}.
+\]
+The adjoint trace-form identification and the Kummer graph cycles recorded in the preceding project notes provide a concrete geometric target for this derived lift.
+
+## 4. Why the order-two coefficient is exactly the needed one
+
+The base-change factorization is
+\[
+L(E/K,s)=L(E,s)L(E^{-11},s).
+\]
+Since the orders are \((2,1)\),
+\[
+\frac{L^{(3)}(E/K,1)}{3!}
+=\frac{L''(E,1)}{2!}\,L'(E^{-11},1).
+\]
+The rank-one factor \(L'(E^{-11},1)\) is already represented by the Gross–Zagier point \(Q_D\). The missing coefficient \(L''(E,1)/2!\) is the analytic counterpart of the second-order determinant on \(U\).
+
+Thus the full rank-three comparison is obtained by tensoring the new order-two determinant class on \(U\) with the already-known order-one class on \(V=\langle S\rangle\).
+
+## 5. The exact construction to pursue
+
+The geometric source is the Kummer threefold over the isogeny correspondence:
+- the two-prime component \(q_1,q_2\) supplies the adjoint/Kummer graph module for \(\Gamma^2U\);
+- its finite intersections must give the two-prime Gross weights;
+- its archimedean Green current must give the renormalized second cumulant \(g_2\);
+- the split \(f\otimes f\) projector must be integral after the known \(40^2=1600\) normalization;
+- the third, \(q_0\)/anti-invariant component is paired with the known Gross–Zagier point \(S\).
+
+The theorem to prove is therefore a **second-order arithmetic doubling formula on the null Jacobi line**. It is a derived extension of Du's first-order identity, not a consequence of that identity as currently stated.
+
+## Status
+
+**Available:** the all-level first-order arithmetic doubling identity; the exact first-order height Gram interpretation; the rank-two determinant target; the Kummer/adjoint trace-form model; Monroe's exact second Green cumulant and finite Gross weights.
+
+**Still open:** construction of the integral second-order derived theta class and proof that its arithmetic pairing equals the rank-two Néron–Tate determinant with the common \(1600\) normalization.
+
+No full BSD closure is claimed.
+
+## References
+
+- T. Du, *Arithmetic theta products and doubling at arbitrary level*, arXiv:2611.08243 (working draft, Nov. 2026), Theorems 1.1, 1.5–1.6 and Corollaries 9.29–9.32: https://arxiv.org/abs/2611.08243
+- S. Monroe, *Explicit Kolyvagin classes and the anticyclotomic Selmer module of the rank-two curve 389a1 at p=5*, Version 15, §§16–18: https://doi.org/10.5281/ZENODO.24812054
+- Existing project notes: \`bsd389_2026_12_07_MIXED_ORDER_2_1_DETERMINANT_REDUCTION.md\`, \`bsd389_2026_12_07_KUMMER_HEEGNER_RANK2_DERIVED_PAIRING.md\`, and \`bsd389_2026_12_07_ADJOINT_TRACE_FORM_BRIDGE.md\`.
