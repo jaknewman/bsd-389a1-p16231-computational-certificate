@@ -169,3 +169,66 @@ The required theorem is the existence of a canonical, L-function-independent, pr
 Equivalently, one must prove that the third-order Heegner-pair functional defined by these local terms is the determinant pairing, not merely that its modular projection numerically agrees with the third derivative of the Rankin–Selberg kernel.
 
 This is the arithmetic comparison asked for in Monroe's Question 17.5. It remains open. The local identities, counting formulas, coherent-neighbor moduli, and the exact integral formula for g_2 do not imply it automatically. No BSD conclusion is claimed until this global comparison is proved.
+
+
+## 8. The exact Cauchy–Binet mechanism behind the factor 6
+
+There is a sharp candidate shape for the first local jets. Let M be the rank-three Mordell–Weil lattice and suppose the first jet at q is a rank-one form
+\[
+H_q^{(1)}=\ell_q\,v_qv_q^{\mathsf T},
+\qquad v_q\in M
+\]
+in the common integral orientation. If
+\[
+H(s)=s\sum_q H_q^{(1)}+O(s^2),
+\]
+then
+\[
+\left.\frac{d^3}{ds^3}\det H(s)\right|_{s=0}
+=6\det\left(\sum_q\ell_qv_qv_q^{\mathsf T}\right).
+\]
+Cauchy–Binet gives
+\[
+\det\left(\sum_q\ell_qv_qv_q^{\mathsf T}\right)
+=
+\sum_{q_1<q_2<q_3}
+\ell_{q_1}\ell_{q_2}\ell_{q_3}
+\det(v_{q_1},v_{q_2},v_{q_3})^2.
+\]
+Therefore the contribution of a triple S is exactly
+\[
+6\prod_{q\in S}\ell_q
+\]
+if and only if its three local directions form a unimodular frame:
+\[
+|\det(v_{q_1},v_{q_2},v_{q_3})|=1.
+\]
+
+This is an exact algebraic explanation of Monroe's 3! coefficient, conditional only on the proposed rank-one shape and the unimodularity of the local directions. It is not yet a proof that the derived specializations have this shape. The centered Bruhat–Tits profile is the candidate source of the directions v_q; the scalar Gross length \ell_q is only their weight.
+
+The same family explains the single-prime term: the third jet of the scalar local factor is
+\[
+\sigma_q'''(0)=\ell_q\kappa_q.
+\]
+Thus the single-prime and three-distinct-prime terms are the two extreme contributions to one third derivative of a determinant family. The mixed terms and the archimedean g_2 term must be the remaining repeated-place and real-place jets of that same family.
+
+## 9. Integral projection and the 1600 criterion
+
+The modular lattice calculation already gives the candidate denominator
+\[
+(e_f\otimes e_f)(L\otimes L)
+=\frac1{1600}\,\mathbb Z(f\otimes f),
+\]
+with 1600 = 40\cdot40 from the modular-degree/congruence-lattice factors.
+
+Hence, if the profile-valued derived adjoint class is first constructed integrally in the unprojected modular tensor lattice, its f\otimes f projection has denominator dividing 1600. If the period-normalized projected scalar is exactly \Xi_E, this would prove
+\[
+1600\,\Xi_E\in\mathbb Z.
+\]
+Combined with the already established interval
+\[
+0.9999230069151<\Xi_E<1.0000761857286,
+\]
+the integer 1600\Xi_E would lie strictly between 1599 and 1601, forcing \Xi_E=1.
+
+The conditional point is essential: the classical projection denominator alone does not prove that the *derived* profile-valued class is integral, nor that its real realization is the stated \Xi_E. Those two compatibilities are precisely the integral/archimedean reciprocity contained in the single global comparison theorem.
