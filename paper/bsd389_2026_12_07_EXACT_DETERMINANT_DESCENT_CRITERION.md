@@ -187,3 +187,44 @@ c=G(a_1,a_2,a_3).
 This is an explicit integral certificate for the kernel-annihilation condition; it does not require guessing a basis of the rank-215 kernel.
 
 The table is a coordinate description of the canonical map, not a computation of the Heegner functional. The unresolved arithmetic step is to prove that the finite Gross and archimedean \(g_2\) contributions satisfy these 216 identities with the common normalization.
+
+
+## 9. Archimedean component: the exact second Green cumulant
+
+The real local term is more rigid than an arbitrary trilogarithm. Put
+\[
+G_0=g_0(u)=\log(1+u^{-1}),\qquad
+w(G)=\frac1{e^G-1},\qquad
+\ell_{G_0}(G)=\log\frac{w(G)}{w(G_0-G)}.
+\]
+Monroe's Green-coordinate convolution identity is
+\[
+\Gamma(1+s)\Gamma(1-s)\,g(u,s)
+=\int_0^{G_0}e^{s\ell_{G_0}(G)}\,dG.
+\]
+Since \(\ell_{G_0}(G_0-G)=-\ell_{G_0}(G)\), all odd moments vanish. Expanding the identity at \(s=0\) gives
+\[
+g(u,s)=g_0(u)+s^2g_2(u)+O(s^4),
+\qquad
+g_2(u)=\frac12\int_0^{G_0}\ell_{G_0}(G)^2\,dG-\zeta(2)G_0.
+\]
+Thus \(g_2\) is the renormalized second cumulant of the first Green coordinate. The subtraction is fixed by
+\[
+\Gamma(1+s)\Gamma(1-s)=1+\zeta(2)s^2+O(s^4);
+\]
+it is not a free additive normalization.
+
+Equivalently, differentiating the hypergeometric differential equation gives the inhomogeneous radial Green equation
+\[
+\Delta_{\mathrm{rad}}g_2(u)=\frac{g_0(u)}{u},
+\qquad
+\Delta_{\mathrm{rad}}
+=u(u+1)\frac{d^2}{du^2}+(2u+1)\frac{d}{du},
+\qquad
+u=\sinh^2(d/2).
+\]
+The convolution identity fixes the boundary/regularization choice for this solution. In particular, the archimedean object required by the comparison is a canonical *second-order* Green realization, consistent with the divided-square input \(\Gamma^2M\), not the ordinary first-order Poincaré metric alone.
+
+This closes the analytic construction of the prescribed local function \(g_2\). It does **not** close its motivic interpretation: the unresolved step is to show that this second Green cumulant is the real Deligne realization of the same integral determinant-line class whose finite realizations produce the Gross weights. That is precisely the archimedean face of the one global comparison theorem.
+
+Reference: Monroe, Version 15, Theorem 18.6 and Corollary 18.7; the hypergeometric equation and the explicit \(g_2\) formula are in §§16.5 and 18.2.
