@@ -37,6 +37,40 @@ whose first determinant/Bockstein jet realizes \(\ell_{q,\gamma}\). The three-pr
 \]
 But (2.1) alone is not the global object: arbitrary local complexes do not know that the three legs came from the same rational quaternionic pair \(\gamma\), and they do not carry a Mordell–Weil orientation. The missing construction is a **global descent/orientation morphism** for the tuple of local legs, compatible with the archimedean Green datum and with Poitou–Tate.
 
+
+### 2.1 An actual one-place complex at inert primes
+
+For an inert prime \(q\), Monroe's local deformation calculation supplies a concrete candidate for \(\mathcal D_{q,\gamma}^{(1)}\). Let
+\[
+R_q=W(\overline{\mathbf F}_q)[[t]]
+\]
+be the universal deformation ring, with \(t=0\) the canonical \(K_q\)-CM branch. Let \(f_{\phi_{q,\gamma}}\) cut out the special divisor attached to the local anti-commuting endomorphism. The derived intersection is
+\[
+\mathcal D_{q,\gamma}^{(1)}
+=
+R_q/(t)\otimes_{R_q}^{\mathbf L}R_q/(f_{\phi_{q,\gamma}}).
+\]
+It is represented by the two-term complex
+\[
+\left[
+W(\overline{\mathbf F}_q)
+\xrightarrow{\ f_{\phi_{q,\gamma}}(0)\ }
+W(\overline{\mathbf F}_q)
+\right].
+\]
+If \(m_q=(v_q(N(\phi_{q,\gamma}^{-}))+1)/2\), Gross's lifting filtration gives
+\[
+\operatorname{length}\mathcal D_{q,\gamma}^{(1)}=m_q.
+\]
+Thus its determinant section has \(q\)-adic valuation \(m_q\); the symmetrically normalized local Euler factor has first derivative
+\[
+F'_{q,\gamma}(0)=2m_q\log q=\ell_{q,\gamma}.
+\]
+This constructs the one-place derived leg for inert \(q\), rather than merely postulating a local complex. At the ramified prime \(11\), the CM branch is an Eisenstein DVR and the corrected local factor is \(\ell_{11}=v_{11}(n)\log 11\); its determinant normalization must be taken from that ramified branch, not copied from the inert formula.
+
+The split-prime terms in \(\lambda(\gamma)\) and \(\lambda'(\gamma)\) are different: they are second-order valuation-difference data, not first-order vanishing legs. They must enter the second jet of the same matrix-valued family.
+
+
 ## 3. Determinant polarization gives the exact test
 
 Put
