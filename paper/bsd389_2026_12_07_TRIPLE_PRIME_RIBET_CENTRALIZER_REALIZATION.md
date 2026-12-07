@@ -207,6 +207,13 @@ That is a standard arithmetic intersection, linear in the logarithms of the resi
 \]
 which, for three distinct primes, is cubic in the logarithms (\log q). Thus the ordinary Gross--Keating triple intersection cannot by itself be the required pairing. It can inform the construction of the indefinite/special-cycle part, but the definite triple contribution requires an iterated or multivariate arithmetic degree whose output multiplies the three local degrees. The same higher-order structure must carry the archimedean (g_2)-Green term.
 
+The product of logarithms is not an objection to the determinant target itself: expanding a (3\times3) determinant gives
+\[
+\det H=\sum_{\sigma\in S_3}\operatorname{sgn}(\sigma)
+\prod_{i=1}^3 h(P_i,P_{\sigma(i)}),
+\]
+so the determinant is an external product of three bilinear height values. Products of local logarithms can therefore occur after expanding three height factors. What fails is identifying the Monroe term with one ordinary local height entry or with one ordinary arithmetic intersection number. The needed reciprocity must reorganize the cubic Gross expansion into the determinant of three global heights.
+
 This is the precise new theorem to prove: construct that multivariate arithmetic theta/height functional on (\Gamma^2M), using the CM-pair moduli realization in §§2–3, and prove (5). The integral (f\otimes f) transfer then puts the normalized coefficient in (\frac1{1600}\mathbf Z); the already established interval forces it to be (1). No ordinary triple intersection, local height matrix, or tensor-product norm supplies this missing operation.
 
 ## References
