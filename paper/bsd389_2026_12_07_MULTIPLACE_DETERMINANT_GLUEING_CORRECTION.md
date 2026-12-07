@@ -56,12 +56,12 @@ If \(H=\sum_vH_v\) is the Néron–Tate height matrix decomposed into local matr
 \]
 For three distinct places, the six orderings contribute
 \[
-6D_3(H_{q_1},H_{q_2},H_{q_3}).
+6D_3(H_{q_1},H_{q_2},H_{q_3})
 \]
-Therefore the exact matrix-valued refinement of Monroe's three-prime term must satisfy
+to \(\det H\), hence \(36D_3\) to \(6\det H\). Monroe's corresponding scalar term is \(6\ell_{q_1,\gamma}\ell_{q_2,\gamma}\ell_{q_3,\gamma}\). Therefore the exact matrix-valued refinement must satisfy
 \[
 \boxed{
-D_3(H_{q_1,\gamma},H_{q_2,\gamma},H_{q_3,\gamma})
+6D_3(H_{q_1,\gamma},H_{q_2,\gamma},H_{q_3,\gamma})
 =\ell_{q_1,\gamma}\ell_{q_2,\gamma}\ell_{q_3,\gamma}.
 }
 \tag{3.2}
