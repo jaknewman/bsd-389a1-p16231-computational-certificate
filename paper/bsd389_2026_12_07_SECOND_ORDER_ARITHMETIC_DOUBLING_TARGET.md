@@ -17,13 +17,13 @@ This is a genuine first-order arithmetic doubling theorem and is the correct bas
 
 ## 2. Why it does not yet give the rank-two regulator
 
-The same draft makes the obstruction explicit. On a specified Jacobi newform line corresponding to a weight-two newform \(G\) with root number \(-1\), the projected height is proportional to \(L'(G,1)\). Its Corollary 9.30 says that when \(L'(G,1)=0\), the entire preimage of that Jacobi line lies in the height radical.
+The same draft makes the scope precise. Its projected-height theorem is for a specified Jacobi newform line attached to a weight-two newform \(G\) with root number \(-1\), and gives a height proportional to \(L'(G,1)\). Corollary 9.30 describes the radical on that line, including the case \(L'(G,1)=0\).
 
-For \(E=389a1\), the invariant character has analytic order two:
+For \(E=389a1\), the invariant character has root number \(+1\) and analytic order two:
 \[
 L(E,1)=L'(E,1)=0,\qquad L''(E,1)\ne0.
 \]
-Therefore the ordinary first-order theta lift on the \(E\)-line vanishes. Applying the first-order doubling theorem unchanged cannot produce \(\operatorname{Reg}_{\mathbf Q}(E)\). This is a theorem-level obstruction, not a missing numerical check.
+Thus the first-order theorem is outside its sign hypotheses, and the first-order coefficient \(L'(E,1)\) is zero in any case. The first-order doubling identity cannot by itself produce \(\operatorname{Reg}_{\mathbf Q}(E)\). What is needed is its second-order derived extension.
 
 At square-free \(N=389\), Du's scalar-to-vector trace operator has the single active eigenvalue
 \[
