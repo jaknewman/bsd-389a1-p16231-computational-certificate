@@ -232,3 +232,25 @@ Combined with the already established interval
 the integer 1600\Xi_E would lie strictly between 1599 and 1601, forcing \Xi_E=1.
 
 The conditional point is essential: the classical projection denominator alone does not prove that the *derived* profile-valued class is integral, nor that its real realization is the stated \Xi_E. Those two compatibilities are precisely the integral/archimedean reciprocity contained in the single global comparison theorem.
+
+
+## 10. Exact orientation lemma from quaternionic adjoint transport
+
+Let B be a quaternion algebra over Q, V = B^0 its trace-zero subspace, and R an order in B. For any nonzero gamma in B, conjugation
+\[
+\operatorname{Ad}_{\gamma^{-1}}:V\longrightarrow V,
+\qquad x\longmapsto\gamma^{-1}x\gamma
+\]
+preserves reduced norm and reduced trace. Hence it lies in
+\[
+\operatorname{SO}(V,-\operatorname{nrd});
+\]
+in particular its determinant on the three-dimensional rational space V is exactly 1.
+
+For the conjugate order R_gamma = gamma^{-1}R gamma, it restricts to an integral lattice isomorphism
+\[
+\operatorname{Ad}_{\gamma^{-1}}:R^0\xrightarrow{\sim}R_\gamma^0.
+\]
+Thus the isogeny decoration in the three-prime centralizer construction transports an oriented integral basis of the trace-zero lattice to an oriented integral basis of the conjugate trace-zero lattice. This gives a canonical determinant-one transport, not merely a rational similarity.
+
+Its precise use is conditional but sharp: if the three local profile directions at q_1,q_2,q_3 are shown to be the three components of this transported integral frame, then their determinant is a unit and the Cauchy–Binet factor above is exactly the required 6 product ell_q. The quaternionic adjoint identity proves the orientation/volume preservation; it does not yet prove that the local deformation profiles select those three directions. That selection is the remaining content of the profile-valued comparison map.
