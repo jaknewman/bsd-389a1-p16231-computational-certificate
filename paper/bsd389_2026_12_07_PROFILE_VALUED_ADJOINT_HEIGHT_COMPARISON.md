@@ -204,13 +204,13 @@ if and only if its three local directions form a unimodular frame:
 |\det(v_{q_1},v_{q_2},v_{q_3})|=1.
 \]
 
-This is an exact algebraic explanation of Monroe's 3! coefficient, conditional only on the proposed rank-one shape and the unimodularity of the local directions. It is not yet a proof that the derived specializations have this shape. The centered Bruhat–Tits profile is the candidate source of the directions v_q; the scalar Gross length \ell_q is only their weight.
+This is an exact algebraic explanation of Monroe's 3! coefficient for the three-distinct-prime stratum, conditional only on the proposed rank-one shape and the unimodularity of the local directions. It is not yet a proof that the derived specializations have this shape. The centered Bruhat–Tits profile is the candidate source of the directions v_q; the scalar Gross length \ell_q is only their weight.
 
-The same family explains the single-prime term: the third jet of the scalar local factor is
+For a single prime, the independent exact identity
 \[
-\sigma_q'''(0)=\ell_q\kappa_q.
+\sigma_q'''(0)=\ell_q\kappa_q
 \]
-Thus the single-prime and three-distinct-prime terms are the two extreme contributions to one third derivative of a determinant family. The mixed terms and the archimedean g_2 term must be the remaining repeated-place and real-place jets of that same family.
+identifies the local third jet. To place it inside the same determinant family, that third jet must be paired with two complementary non-vanishing directions (or equivalent background jets). The rank-one first-jet calculation above does not by itself establish this one-prime contribution. The mixed two-prime terms and the archimedean g_2 term likewise require their own compatible jets in the *same* family.
 
 ## 9. Integral projection and the 1600 criterion
 
