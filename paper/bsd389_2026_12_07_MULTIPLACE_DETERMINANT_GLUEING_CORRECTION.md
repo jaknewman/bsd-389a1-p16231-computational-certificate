@@ -4,19 +4,19 @@
 
 ## 1. The three-prime term is an external product across places
 
-For a definite pair with odd vanishing set (S), Monroe's local factors at (q\in S) are odd and have first jet
+For a definite pair with odd vanishing set \(S\), Monroe's local factors at \(q\in S\) are odd and have first jet
 \[
 F_{q,\gamma}(s)=\ell_{q,\gamma}s+O(s^3),
 \qquad \ell_{q,\gamma}=2m_q\log q
 \]
-for inert (q), with the corrected ramified-11 convention at (q=11). If
-(S=\{q_1,q_2,q_3\}), Leibniz's rule gives
+for inert \(q\), with the corrected ramified-\(11\) convention at \(q=11\). If
+\(S=\{q_1,q_2,q_3\}\), Leibniz's rule gives
 \[
 \left.\frac{d^3}{ds^3}\prod_{q\in S}F_{q,\gamma}(s)\right|_{s=0}
 =3!\,\ell_{q_1,\gamma}\ell_{q_2,\gamma}\ell_{q_3,\gamma}.
 \tag{1.1}
 \]
-Thus the \(|S|=3\) contribution is a product of **three distinct one-place first-order legs**. It is not, in the first instance, a triple intersection of three divisors at one prime.
+Thus the \(|S|=3\) contribution is a product of **three distinct one-place first-order legs**. It is not, in the first instance, a triple intersection of three divisors at one prime.
 
 The rank-three local theorem of He–Zhu concerns three special divisors on one product of local Drinfeld spaces, for a rank-three lattice embedded in that one local special-homomorphism space. It is a genuine theorem, but it does not by itself realize (1.1): the latter has one first-order factor at each of three different primes. He–Zhu may be relevant to other one-place rank-three terms, but it must not be substituted for the multi-place tensor product in (1.1).
 
@@ -91,7 +91,7 @@ For definite pairs with \(|S|=1\), it is
 \ell_p\kappa_p+3\lambda'(\gamma)
 +3\bigl(\gamma_E^2+\zeta(2)-6\operatorname{Li}_2(-\cot^2\theta_\gamma)\bigr).
 \]
-These are not independent scalar corrections that can be added after the finite product. They must be the archimedean and repeated-place jets of the **same matrix-valued height family** whose mixed discriminants give (3.1). In particular, its archimedean regulator must have coefficients (g_0) and (g_2) with the fixed cusp normalization.
+These are not independent scalar corrections that can be added after the finite product. They must be the archimedean and repeated-place jets of the **same matrix-valued height family** whose mixed discriminants give (3.1). In particular, its archimedean regulator must have coefficients \(g_0\) and \(g_2\) with the fixed cusp normalization.
 
 ## 5. The single morphism, now stated without the false local-rank-three shortcut
 
@@ -101,9 +101,9 @@ The sought object is a global, oriented Heegner correspondence whose local reali
 \longrightarrow
 \operatorname{Sym}^2(M^\vee)
 \]
-(or their derived determinant-line analogues), together with an archimedean realization inducing the (g_0/g_2) matrix-valued jet. These local maps must descend from the same rational pair \(\gamma\), not be chosen independently.
+(or their derived determinant-line analogues), together with an archimedean realization inducing the \(g_0/g_2\) matrix-valued jet. These local maps must descend from the same rational pair \(\gamma\), not be chosen independently.
 
-After summing over the pair data and applying the level-389 (f\)-projection, the resulting global form must be the Néron–Tate form on (M). Equivalently, the global determinant morphism must land in
+After summing over the pair data and applying the level-\(389\) \(f\)-projection, the resulting global form must be the Néron–Tate form on \(M\). Equivalently, the global determinant morphism must land in
 \[
 \operatorname{Hom}_{\mathbf Z}(\det M,\det M^\vee)
 \]
@@ -114,12 +114,12 @@ and evaluate on \(\Theta_K\) as
 \widehat h_{E^{-11}}(Q_D).
 \tag{5.1}
 \]
-Its (p)-adic realization must be compatible with the already constructed Selmer/Poitou–Tate determinant and Bockstein pairing. The (p)-adic Bockstein height is not to be identified with the real Néron–Tate height without this comparison theorem.
+Its \(p\)-adic realization must be compatible with the already constructed Selmer/Poitou–Tate determinant and Bockstein pairing. The \(p\)-adic Bockstein height is not to be identified with the real Néron–Tate height without this comparison theorem.
 
 ## 6. Exact status and the only remaining construction
 
-**Proved inputs:** the pair-counting identities; the local scalar factors; the (3!) Leibniz coefficient; the exact (g_2) Green-coordinate formula; the rank-three Mordell–Weil lattice and its determinant normalization; the formal Selmer/Poitou–Tate determinant gluing.
+**Proved inputs:** the pair-counting identities; the local scalar factors; the \(3!\) Leibniz coefficient; the exact \(g_2\) Green-coordinate formula; the rank-three Mordell–Weil lattice and its determinant normalization; the formal Selmer/Poitou–Tate determinant gluing.
 
-**Not constructed:** the global descent/orientation morphism that turns each one-place local derived leg into a matrix on (M), makes the distinct-place tensor products satisfy (3.2), and makes the archimedean (g_2) term the real realization of that same matrix-valued family.
+**Not constructed:** the global descent/orientation morphism that turns each one-place local derived leg into a matrix on \(M\), makes the distinct-place tensor products satisfy (3.2), and makes the archimedean \(g_2\) term the real realization of that same matrix-valued family.
 
 This is the precise arithmetic higher Gross–Zagier comparison asked for in Monroe's Question 17.5. The correction removes an incorrect shortcut: the three-prime terms are multi-place products, not a single local rank-three intersection. No BSD closure is claimed.
