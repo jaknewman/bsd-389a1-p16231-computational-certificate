@@ -72,6 +72,30 @@ Transporting the integral lattice and level structure by \(\gamma\) gives the co
 
 For each distinguished (q_0\in S), the same rational algebra (B_S), the same oriented order (R_S), and the same element \(\gamma\) are realized on the corresponding superspecial surface in characteristic (q_0). This gives a coherent **three-place family of local moduli realizations**. It avoids the false requirement that one supersingular elliptic curve have endomorphism algebra (B_S).
 
+## 3.1 The pair is encoded by a principal Eichler ideal
+
+There is also a direct algebraic description of the pair. For \(\gamma\in R_S\setminus\{0\}\), put
+\[
+I_\gamma=R_S\gamma,
+\qquad
+R_{S,\gamma}=\gamma^{-1}R_S\gamma,
+\qquad
+\iota_{K,\gamma}(a)=\gamma^{-1}\iota_K(a)\gamma.
+\]
+Then \(I_\gamma\) is a left \(R_S\)-ideal with right order \(R_{S,\gamma}\); the transported embedding \(\iota_{K,\gamma}\) is optimal in that right order. The identity
+\[
+\iota_K(a)\gamma=\gamma\iota_{K,\gamma}(a)
+\]
+says exactly that \(\gamma\) is the quasi-isogeny joining the two CM-enhanced objects. Thus the pair is encoded by
+\[
+(R_S,\iota_K)
+\xleftarrow{\ I_\gamma\ }
+(R_{S,\gamma},\iota_{K,\gamma}).
+\]
+The level-389 orientation is transported with the ideal. Under the rank-eight bimodule realization above, this ideal correspondence becomes an \(\mathcal O_C\)-linear quasi-isogeny between the corresponding superspecial abelian surfaces. This is the precise sense in which an element of \(R_S\) gives a pair of points, rather than merely a lattice vector.
+
+The optimality and level-orientation matching must be carried together: the target order is the conjugate order \(R_{S,\gamma}\), not a claim that \(\gamma\) preserves the source order or its level structure.
+
 ## 4. Recovery of the finite three-prime term
 
 At an inert distinguished prime (q_0\ne11), the local anti-commuting quasi-isogeny has Gross lifting length
