@@ -151,3 +151,39 @@ These are not four separate projects. They are the construction and verification
 
 - S. Monroe, *Explicit Kolyvagin classes and the anticyclotomic Selmer module of the rank-two curve 389a1 at p=5*, Version 15 (3 Dec 2026), especially §§11.3, 17.4–17.5, 18.5. DOI: https://doi.org/10.5281/ZENODO.24812054
 - Existing project note: \`bsd389_2026_12_07_TRIPLE_PRIME_RIBET_CENTRALIZER_REALIZATION.md\`.
+
+
+## 8. Explicit integral coordinate table for the 216 tests
+
+Fix the ordered basis
+\[
+a_1=\gamma_2(e_1),\quad a_2=\gamma_2(e_2),\quad
+a_3=\gamma_2(e_3),\quad
+a_4=e_1e_2,\quad a_5=e_1e_3,\quad a_6=e_2e_3
+\]
+of \(\Gamma^2M\). Direct polarization of
+\[
+e_ie_j=\gamma_2(e_i+e_j)-\gamma_2(e_i)-\gamma_2(e_j)
+\]
+gives the complete table for \(\delta_M(a_i,a_j,a_k)\). It is symmetric in the three indices, and its only nonzero entries are:
+
+\[
+\begin{array}{c|c}
+\text{index pattern}&\delta_M(a_i,a_j,a_k)/(e_1\wedge e_2\wedge e_3)^{\otimes2}\\
+\hline
+\{i,j,k\}=\{1,2,3\}&1\\
+(1,6,6)\text{ and permutations}&-2\\
+(2,5,5)\text{ and permutations}&-2\\
+(3,4,4)\text{ and permutations}&-2\\
+\{i,j,k\}=\{4,5,6\}&2
+\end{array}
+\]
+All other \(195\) ordered triples have value \(0\). There are respectively \(6+3+3+3+6=21\) nonzero ordered entries.
+
+Therefore a candidate \(G\) factors through \(\delta_M\) if and only if, for one scalar \(c\), its 216 basis values obey exactly the same table multiplied by \(c\): six entries \(c\), nine entries \(-2c\), six entries \(2c\), and 195 zero entries. The scalar is simply
+\[
+c=G(a_1,a_2,a_3).
+\]
+This is an explicit integral certificate for the kernel-annihilation condition; it does not require guessing a basis of the rank-215 kernel.
+
+The table is a coordinate description of the canonical map, not a computation of the Heegner functional. The unresolved arithmetic step is to prove that the finite Gross and archimedean \(g_2\) contributions satisfy these 216 identities with the common normalization.
