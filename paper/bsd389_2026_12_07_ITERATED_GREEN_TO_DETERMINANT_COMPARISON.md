@@ -134,3 +134,23 @@ The remaining object is a canonical, integral, vector-valued lift of the scalar 
 This is the arithmetic comparison sought in Question 17.5. The scalar kernel and its local counting are already explicit; what is absent is the map from the scalar pair data to the rank-three determinant lattice. The full elliptic-polylogarithm proposal does not supply that map, and the bare diagonal is already excluded by the Künneth calculation.
 
 **Status:** exact reduction and necessary local determinant condition established; the vector-valued lift and its compatibility theorem remain unproved. No BSD closure is claimed.
+
+
+## 6. The finite local input is now available in the correct rank
+
+He and Zhu, arXiv:2612.03101 (submitted 2 December 2026), prove a local arithmetic Siegel–Weil identity on the product of two Drinfeld Rapoport–Zink spaces. Their Theorem 1.2.1(ii) treats every non-degenerate rank-three lattice \(L\subset V\), and identifies the derived intersection of its three special divisors with the corresponding derived local density:
+\[
+\operatorname{Int}_{\mathcal N^2}^{\mathcal Z}(L)
+=\partial\operatorname{Den}_{2,2}^{-,-}(L).
+\]
+This is the right local theorem for a rank-three leg; it is stronger than the rank-two local formula and is not merely a heuristic.
+
+Its scope must nevertheless be kept exact. It is a theorem at one ramified local place, for a lattice actually embedded in that local special-homomorphism space. It does not construct a global object whose three distinct local factors at \(q_1,q_2,q_3\) are tensored together, and it does not identify their product with the global Mordell–Weil determinant. In particular it does not by itself settle the simultaneous multi-place \(B_S\) problem.
+
+The useful consequence is structural: the finite leg of the desired construction should use the derived rank-three local intersection complexes supplied by He–Zhu, rather than trying to force the three-prime term into an ordinary split arithmetic special cycle. The missing global operation is a canonical **multi-place determinant gluing**
+\[
+\bigotimes_{q\in S}^{\mathbb L}\mathcal I_{q,\gamma}
+\quad\longrightarrow\quad
+\det_{\mathbb Z}M,
+\]
+compatible with the archimedean iterated Green complex and with the global Selmer/height determinant. Its Euler characteristic must reproduce \(6\prod_{q\in S}\ell_q\). This is the precise place where the local theorem stops and the global arithmetic comparison begins.
