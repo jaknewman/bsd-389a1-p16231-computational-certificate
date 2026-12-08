@@ -315,7 +315,20 @@ of \(\mathfrak{sl}_2(\mathbf Z)\), the matrix of \(\Psi\) is
 \qquad
 \boxed{\det\Psi=-1/121.}
 \]
-In particular, the half-trace does **not** contribute an additional factor \(2\) to the determinant of the actual rank-three relative-trace map.
+In particular, the half-trace does **not** contribute an additional factor \(2\) to the determinant of the actual rank-three relative-trace map. More precisely, \(22\Psi\) has integer matrix
+\[
+M=\begin{pmatrix}
+-1&1&2\\
+10&0&2\\
+0&-4&0
+\end{pmatrix},
+\qquad \operatorname{SNF}(M)=\operatorname{diag}(1,2,44).
+\]
+Thus, after integral changes of basis, the three elementary factors of \(\Psi\) are
+\[
+\frac1{22},\qquad\frac1{11},\qquad 2,
+\]
+whose product is \(1/121\). The apparent half-trace denominator is exactly offset by the factor \(2\) in the third direction; it must not be counted as an extra independent factor.
 
 Since \(\Theta^\flat_\gamma=m\beta_\gamma\) has index
 \[
