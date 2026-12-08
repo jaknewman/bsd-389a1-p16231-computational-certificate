@@ -35,7 +35,7 @@ For each \(q_i\), flip the quaternion invariant at \(q_i\). The coherent neighbo
 \[
 W_{S,q_i}=B_{S,q_i}^{\,0}\oplus H
 \]
-is a rational quadratic space of dimension \(5\) and signature \((3,2)\). Its orthogonal Shimura variety has complex dimension \(3\). The three varieties, one for each coherent neighbor, form the natural geometric groupoid in which to seek the pair-decorated derived cycle.
+is a rational quadratic space of dimension \(5\) and signature \((3,2)\). Its orthogonal Shimura variety has complex dimension \(3\). The three varieties, one for each coherent neighbor, form the natural coherent-neighbor family. The isogeny-decorated transition correspondences between them still have to be constructed; only then does this family become the required groupoid.
 
 This construction does not transfer the weight-two representation of \(E\) to a division quaternion algebra. The \(f\otimes f\) projection must remain on the split modular source; the coherent neighbors are geometric local models only.
 
@@ -118,7 +118,7 @@ There is no third-order contribution from five or more distinct simple local zer
 
 ## 4. The derived arithmetic object now required
 
-The natural candidate is a *third derived arithmetic theta class* on the coherent-neighbor groupoid
+The natural candidate is a *third derived arithmetic theta class* on the coherent-neighbor family, with its isogeny-decorated transition correspondences
 \[
 \{\mathscr X_{S,q_1},\mathscr X_{S,q_2},\mathscr X_{S,q_3}\},
 \qquad \dim \mathscr X_{S,q_i}=3,
@@ -144,6 +144,6 @@ Likewise, arithmetic theta lifts on modular curves give a rank-one height/first-
 
 **Proved in this note:** the pair coefficient is exactly one third-jet product; the three-prime coefficient is exactly the product of three first jets; the vanishing for five or more simple local factors follows from order of vanishing; and the incoherent adjoint datum has coherent dimension-three neighbors of signature \((3,2)\).
 
-**Not proved:** the existence of the derived arithmetic theta class on the coherent-neighbor groupoid, its canonical gluing, its Hecke-equivariant integral realization, or the equality of its arithmetic determinant with the Néron–Tate determinant.
+**Not proved:** the existence of the derived arithmetic theta class on the coherent-neighbor family, the construction of its transition correspondences and canonical gluing, its Hecke-equivariant integral realization, or the equality of its arithmetic determinant with the Néron–Tate determinant.
 
 The next proof is therefore sharply formulated: construct that third derived class and prove its arithmetic degree/determinant identity independently of \(L(E,s)\). This is the only route opened here; no local prime list or numerical interval can substitute for it.
