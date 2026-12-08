@@ -460,3 +460,66 @@ This is the concrete derived class to pursue. It advances the construction indep
 - Y. Liu, *Archimedean arithmetic Siegel–Weil formula for general weights over Shimura curves*, arXiv:2605.01646v1, Theorem 6.6.
 - F. Brown and T. J. Fonseca, *Single-valued periods of meromorphic modular forms and a motivic interpretation of the Gross–Zagier conjecture*, arXiv:2508.04844v2, Theorems 1.1–1.5 and Appendix C.
 - P. Bordignon and H. Hassan, *p-adic higher Green functions and heights on Shimura curves*, arXiv:2612.06009 (3 Dec 2026), Theorems B and C.
+
+
+## 8. Type audit: the Kummer jet is a coefficient period, not the whole modular biextension
+
+A necessary correction to §6 follows from the actual motivic object in Brown–Fonseca.
+
+For the rank-three coefficient \(k=2\), their relative modular object is
+\[
+M_{z,w}^{(2)}
+=
+H^1_{\rm cusp}\bigl(\mathcal Y_\Gamma\setminus\{w\},\{z\};
+\operatorname{Sym}^2 R^1\pi_*\mathbf Q\bigr),
+\]
+and (for non-elliptic \(z,w\)) it has the exact sequence
+\[
+0\longrightarrow \operatorname{Sym}^2H^1(E_z)
+\longrightarrow M_{z,w}^{(2)}
+\longrightarrow \operatorname{Sym}^2H^1(E_w)(-1)
+\longrightarrow0.
+\]
+It therefore has rank \(6\), with rank-three graded pieces. The Kummer jet
+\(\mathcal U_u^{(2)}\) constructed above has rank \(3\) and lives on the four-punctured line \(U_u\). They cannot be identified as entire objects. Moreover, \(\Phi_\gamma\) is a linear map of coefficient fibres; it is not a morphism of base spaces and cannot itself be the pullback map for a connection.
+
+The correct geometric pullback is along the cross-ratio map
+\[
+c:\mathscr P_{\rm CM}\longrightarrow\mathcal M_{0,4},
+\qquad
+c(S,\gamma)=-u(S,\gamma),
+\]
+where \(\mathscr P_{\rm CM}\) is the isogeny-decorated CM-pair groupoid. The relative-trace map \(\Phi_\gamma\) acts separately on the adjoint coefficient fibre.
+
+Set
+\[
+\mathbb V_{\rm ad}
+=\operatorname{End}_{\operatorname{tr}=0}(\mathbb H)
+\simeq \operatorname{Sym}^2(\mathbb H)\otimes(\det\mathbb H)^{-1},
+\qquad \mathbb H=R^1\pi_*\mathbf Q.
+\]
+The well-typed candidate for the second-derived coefficient is therefore
+\[
+\mathbb V_{\rm ad}\otimes c^*\mathcal U^{(2)}
+\]
+(with the Tate twists fixed by the chosen Betti/de Rham convention), not \(\mathcal U^{(2)}\) alone. The trace pairing on \(\mathbb V_{\rm ad}\) contracts the coefficient factor; \(\Phi_\gamma\) identifies its pairwise rational fibre with \(\mathfrak{sl}(K)\). The Kummer factor supplies the three-step unipotent filtration and the scalar second-jet period.
+
+The corrected global assertion is a Hecke-equivariant morphism, or an isomorphism onto the relevant projected summand,
+\[
+\boxed{\quad
+\kappa^{[2]}:
+\mathbb V_{\rm ad}\otimes c^*\mathcal U^{(2)}
+\longrightarrow
+\mathscr B^{[2]}_{\rm ad}
+\quad}
+\]
+in the appropriate category of integral derived realizations. Here \(\mathscr B^{[2]}_{\rm ad}\) must be constructed as the second-derived adjoint modular biextension; it is not defined by this displayed formula. The morphism must preserve the divided-power lattice, the relative-trace defect, the finite nearby cycles, and the archimedean single-valued period.
+
+This correction also explains why the ordinary Brown–Fonseca matrix Green function is insufficient. Their \(k=2\) central entry is the ordinary weight-four Green kernel \(Q_1^{(\infty)}\), with only logarithmic growth. Monroe's \(g_2\) has cubic-log growth
+\[
+g_2(u)\sim \frac16\log^3(1+u^{-1})\qquad(u\to0^+).
+\]
+Thus the new object must be a genuine second-derived extension of the adjoint coefficient, not the existing first biextension or its ordinary weight-four Green entry.
+
+**Status of this correction:** the rank, base, and coefficient types are now consistent. The Kummer period, the cross-ratio map, and the rational adjoint fibre map are explicit. The derived morphism \(\kappa^{[2]}\), its integral descent, and its global height identity remain to be constructed and proved. This replaces the over-strong direct-isomorphism wording in §6; it does not claim BSD is closed.
+
