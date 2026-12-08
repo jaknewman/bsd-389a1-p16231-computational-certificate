@@ -77,10 +77,9 @@ the alternating summand is the scalar endomorphism. Thus a trace-zero endomorphi
 
 Let \(z\) be a CM point of \(X\), let \(E_z\) be its elliptic curve, and let
 \[
-\alpha\in\operatorname{End}^0(E_z)^0
+\alpha\in\operatorname{End}(E_z)^0
 \]
-be a trace-zero special endomorphism. Its graph
-\(\Gamma_\alpha\subset E_z\times E_z=\mathscr A_z\) is algebraic. If
+be a trace-zero special endomorphism. Its graph \(\Gamma_\alpha\subset E_z\times E_z=\mathscr A_z\) is algebraic. Rational special endomorphisms are handled after clearing denominators, with that denominator retained in the cycle lattice. If
 \(i_z:\mathscr A_z\hookrightarrow\mathscr A\) is the fibre inclusion, define
 \[
 \boxed{\quad
