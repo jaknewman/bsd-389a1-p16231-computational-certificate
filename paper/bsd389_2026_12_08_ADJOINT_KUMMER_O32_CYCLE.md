@@ -329,6 +329,17 @@ with \(|S|=3\), Theorem 1.2(1) says the *first* derivative vanishes;
 a nonzero third derivative requires a higher-order arithmetic
 Siegel–Weil theorem.
 
+The characteristic function
+\(\varphi_\gamma=\mathbf 1_{\widehat{\mathscr L}_\gamma^{\,4}}\)
+also does not isolate the selected tuple \((x_1,\ldots,x_4)\).
+Its Fourier coefficient is a sum over *all* rational tuples
+\(x\in W_U^4(\mathbb Q)\) with \(Q(x)=T_\gamma\) that lie in the
+chosen adelic lattice. The selected tuple proves non-emptiness of that
+sum, but it is not the whole coefficient unless a separate orbital
+isolation or exact multiplicity theorem is proved. Thus the cycles are
+indexed by \((T_\gamma,\varphi_\gamma)\), not canonically by the
+single decorated pair \((S,\gamma)\).
+
 Third, the jet bookkeeping separates the two Monroe sectors. If
 \[
 A_\gamma(s)=g_0+g_2s^2+O(s^4),\qquad
