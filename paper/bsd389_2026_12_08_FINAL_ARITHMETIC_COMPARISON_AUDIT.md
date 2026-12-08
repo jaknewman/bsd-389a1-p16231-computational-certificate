@@ -259,3 +259,13 @@ This proves that the half-trace does not contribute an additional factor \(2\) t
 
 The calculation is recorded in section 7 of bsd389_2026_12_07_PAIR_DEPENDENT_RELATIVE_TRACE_MAP.md and cross-referenced in section 14 of the Kummer-period note.
 
+
+
+## 7. The divided-power index cancels in the pulled-back adjoint determinant
+
+The invariant trace-form Gram determinant is \(2\) in the divided-power adjoint basis and \(8\) in the index-two jet basis. The relative-trace map determinant simultaneously changes from \(1/121\) to \(1/242\). Therefore
+\[
+2(1/121)^2=8(1/242)^2.
+\]
+So the Kummer index-two lattice is essential for integral monodromy, but it does not automatically introduce a factor \(4\) into the pulled-back rank-three determinant. The modular denominator should not be changed from \(1600\) to \(6400\) by this lattice change alone. The remaining integrality statement is \(1600\Xi_E\in\mathbf Z\), which is still not proved.
+
