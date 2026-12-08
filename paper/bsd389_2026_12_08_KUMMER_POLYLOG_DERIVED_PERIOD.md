@@ -915,6 +915,29 @@ This is exactly the denominator appearing in the pair-dependent relative-trace m
 \]
 The Kummer jet has the matching index-two defect: its rational Jordan basis is an index-two sublattice of the stable adjoint divided-power lattice (§9). They are structurally linked by the adjoint identification of the symmetric-square and trace-zero endomorphism representations, but they are two distinct lattice maps; their determinant contributions must not be identified without the comparison morphism.
 
+The link is visible integrally. For \(L=\mathbf Z e_1\oplus\mathbf Z e_2\), write
+\[
+f_0=\gamma_2(e_1),\quad f_1=e_1e_2,\quad f_2=\gamma_2(e_2),
+\qquad
+\delta=e_1\wedge e_2.
+\]
+The adjoint identification can be normalized by
+\[
+f_0\longmapsto -E_{12}\otimes\delta,\qquad
+f_1\longmapsto
+\begin{pmatrix}1&0\\0&-1\end{pmatrix}\otimes\delta,\qquad
+f_2\longmapsto E_{21}\otimes\delta.
+\]
+The raising operator acts on the divided-power basis by
+\(f_1\mapsto2f_0,\ f_2\mapsto f_1\), exactly as
+\(\operatorname{ad}(E_{12})\) acts on the displayed trace-zero basis. Hence this is an integral adjoint-lattice identification. The jet lattice
+\[
+J^2=\mathbf Z(2f_0)\oplus\mathbf Zf_1\oplus\mathbf Zf_2
+\]
+maps to \(\mathbf Z(2E_{12},H,E_{21})\), an index-two sublattice of the adjoint lattice. The scalar/trace splitting index and the Kummer jet index are therefore two manifestations of the same root/coroot factor \(2\), although the induced determinant maps still have to be composed explicitly.
+
+
+
 The integral construction must therefore retain the **full endomorphism lattice \(A_K\)** until after the derived Kummer filtration and the relative-trace map have been combined. Splitting \(A_K=\mathbf ZI\oplus A_K^0\) first, or using the naive Kummer jet lattice first, loses the same parity information. The two index-two maps must be placed in one determinant diagram before deciding whether their contributions multiply, cancel, or are absorbed by the relative-trace defect \(\mathfrak d_{S,\gamma}\).
 
 This explains why the factor \(4\) on the bilinear-form determinant cannot simply be declared to be the final BSD denominator. The correct determinant line is built from the unsplit integral endomorphism lattice and the stable divided-power Kummer lattice; its comparison with \((\det U)^{\otimes2}\) is the remaining integral normalization calculation.
