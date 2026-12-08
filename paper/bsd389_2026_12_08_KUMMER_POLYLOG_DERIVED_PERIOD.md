@@ -810,6 +810,22 @@ m_p=\frac{v_p(n)+1}{2}.
 - the archimedean rational argument \(y_\gamma=N(\xi_\gamma)/N(\eta_\gamma)\);
 - the finite ideal \(\mathfrak a_\gamma\) and its exact local second-moment profile.
 
+Combining the classical trilogarithm formula with Monroe's exact per-pair third-order coefficient
+\[
+6g_2(u_\gamma)
++3\bigl(\gamma_E^2+\zeta(2)+\lambda(\gamma)\bigr)g_0(u_\gamma),
+\]
+and writing \(G_\gamma=\log(N(\eta_\gamma)/N(\xi_\gamma))=-\log y_\gamma\), gives the completely explicit expression
+\[
+\boxed{\quad
+G_\gamma^3
++6G_\gamma\operatorname{Li}_2(y_\gamma)
++12\operatorname{Li}_3(y_\gamma)-12\zeta(3)
++3\bigl(\gamma_E^2+3\zeta(2)+\lambda(\gamma)\bigr)G_\gamma.
+\quad}
+\]
+Every quantity is now expressed through the rational norm ratio \(y_\gamma\), classical polylogarithms, and the exact ideal-theoretic quadratic profile \(\lambda(\gamma)\). No unevaluated archimedean integral remains.
+
 The ordinary product formula for the rational number \(y_\gamma\) gives the exact first-order reciprocity
 \[
 g_0(u_\gamma)
