@@ -132,6 +132,30 @@ Therefore the non-gamma part of \(g_2\) is the period of a canonical length-thre
 
 The endpoints \(0,1\) are interpreted with the standard positive-real tangential basepoints. This makes the relative period and its unipotent regularization canonical.
 
+### Picard–Fuchs equation and the derived inhomogeneous equation
+
+The same period is the Euler integral for
+\[
+g(u,s)=\frac1u\,{}_2F_1(1+s,1-s;2;-u^{-1}).
+\]
+It satisfies the exact Fuchsian equation
+\[
+\boxed{\quad
+\Delta g(u,s)=\frac{s^2}{u}g(u,s),
+\qquad
+\Delta=\frac{d}{du}\left(u(u+1)\frac{d}{du}\right).
+\quad}
+\]
+Expanding \(g=g_0+s^2g_2+\cdots\) gives
+\[
+\Delta g_0=0,\qquad
+\boxed{\Delta g_2=\frac{g_0}{u}.}
+\]
+Thus Monroe's inhomogeneous equation is not an independent coincidence: it is the second-jet equation of the algebraic hypergeometric/Kummer family. The singular points \(u=0,-1,\infty\) are exactly the collision divisors of the four-punctured line.
+
+This gives the precise object to pull back along the pair groupoid: the relative de Rham/Betti cohomology of \((U_u,\mathcal L_{u,s})\), together with its second-jet unipotent extension. The period \(\Pi_u(s)\) is its specified relative matrix coefficient.
+
+
 ## 3. Why the ordinary adjoint Green height is not yet \(g_2\)
 
 For \(u\to0^+\), \(G_0\to+\infty\), and the integral above gives
