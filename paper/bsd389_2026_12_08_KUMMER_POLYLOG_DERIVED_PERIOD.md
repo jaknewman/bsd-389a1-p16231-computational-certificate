@@ -679,5 +679,37 @@ g_2(u)
 \]
 At the opposite endpoint \(x\to0\), the formula gives \(g_2(u)=O(x^2)\), confirming the boundary condition used above.
 
+Using the standard identities
+\[
+\operatorname{Li}_{2,1}(x)
+=
+\zeta(3)+\frac12\log^2(1-x)\log x
++\log(1-x)\operatorname{Li}_2(1-x)
+-\operatorname{Li}_3(1-x)
+\]
+and
+\[
+\operatorname{Li}_2(x)+\operatorname{Li}_2(1-x)
+=
+\zeta(2)-\log x\log(1-x),
+\]
+the same expression reduces to classical polylogarithms only. With
+\[
+y=1-x=\frac{u}{1+u},\qquad G_0=-\log y,
+\]
+we get the particularly useful formula
+\[
+\boxed{\quad
+g_2(u)
+=
+\frac16G_0^3+\zeta(2)G_0
++G_0\operatorname{Li}_2(y)
++2\operatorname{Li}_3(y)-2\zeta(3).
+\quad}
+\]
+For rational \(u>0\), \(y\in\mathbf Q\cap(0,1)\). Hence the archimedean term is the real period of an explicit weight-three motivic-polylogarithm expression over \(\mathbf Q\), with no unevaluated integral and no appeal to an \(L\)-value. The corresponding motivic expression is obtained by replacing \(\log,\operatorname{Li}_2,\operatorname{Li}_3,\zeta(2),\zeta(3)\) by their motivic versions.
+
+
+
 **What this closes:** the archimedean scalar coefficient has an explicit weight-three multiple-polylogarithm expression and an explicit motivic iterated-integral representative. **What it does not close:** the map from this mixed-Tate coefficient into the adjoint modular biextension, its finite integral realizations, and the global Néron–Tate determinant identity.
 
