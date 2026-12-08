@@ -378,7 +378,27 @@ Thus \(J^2\subset\Gamma^2L\) has index \(2\). Equivalently, the jet basis and th
 At finite \(q\), the lattice \(\Lambda_{S,\gamma}\) gives the canonical adjoint Schwartz function. Its zero-jet volume is already exactly the determinant norm of \(\mathcal C_{S,\gamma}^{\bullet}\). The remaining map is the pullback of this three-dimensional adjoint test function to the one-dimensional Kummer orbit coordinate; its higher logarithmic moments must then give the Gross coefficients. This is the precise local arithmetic Siegel–Weil comparison.
 
 
-## 6. The global identity that would finish the BSD comparison
+## 6. The single theorem to prove: derived adjoint–Kummer reciprocity
+
+The preceding constructions point to one precise statement. For each decorated pair \((S,\gamma)\), let \(\mathscr B_{S,\gamma}\) be the first-order modular biextension with adjoint coefficient \(\operatorname{End}^0(\mathbb H)\). Its second Yoneda jet, taken with the divided-power lattice, should satisfy
+\[
+\boxed{\quad
+\mathscr B_{S,\gamma}^{[2]}
+\ \simeq\
+\Phi_\gamma^{*}\mathcal U_{u(S,\gamma)}^{(2)}
+\quad}
+\]
+as a filtered derived object with Betti, de Rham, and integral realizations. Here the right side is the length-three Kummer connection on the four-punctured line, and \(\Phi_\gamma\) is the pair-dependent relative-trace correspondence.
+
+The statement has three compatible realizations, not three unrelated tasks:
+
+1. **At infinity:** the single-valued period of the second jet is \(g_2(u)+\zeta(2)g_0(u)\); the Gamma normalization subtracts \(\zeta(2)g_0(u)\).
+2. **At finite \(q\):** the nearby-cycle determinant of the same integral object is \(\mathcal C_{S,\gamma}^{\bullet}\), and the first two logarithmic jets of its local Whittaker/Kummer integral are \(\ell_q,\kappa_q\). The zero-jet determinant volume has already been checked exactly.
+3. **Globally:** the Hecke-equivariant sum over the isogeny-decorated pair groupoid, projected on the split modular source to \(f\otimes f\), has arithmetic height \(\lambda_{\rm NT,U}\circ\delta_U\).
+
+Brown–Fonseca's biextension is the first-order motivic layer; their paper explicitly identifies the full matrix-valued Green function, rather than only its central scalar entry, as the relevant object for tensor-product \(L\)-values. The new assertion here is the second Yoneda jet and its integral relative-trace comparison. Bordignon–Hassan supply a \(p\)-adic height formula for the first weight-four Heegner-cycle layer, but their stated coprime-discriminant hypothesis excludes the same-\(K\) pair used here. The derived same-field extension is therefore essential.
+
+## 7. The global identity that would finish the BSD comparison
 
 The single global theorem to establish is the Hecke-equivariant arithmetic comparison for the resulting derived class:
 \[
