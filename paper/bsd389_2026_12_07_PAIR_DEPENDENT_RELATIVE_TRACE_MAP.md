@@ -348,3 +348,28 @@ Therefore the exact rational determinant of the pair-dependent map is
 \]
 This closes the rational determinant of \(\Phi_\gamma\) relative to the stated integral bases. The remaining index-two issue is the Kummer divided-power lattice itself; it must be combined with this exact determinant and the Hecke projection, not counted a second time through the half-trace.
 
+There is an exact cancellation when the Kummer lattice and the adjoint form are transformed together. In the jet basis \((H,2E,F)\), the matrix of \(\Psi\) is
+\[
+\frac1{22}
+\begin{pmatrix}
+-1&1&2\\
+5&0&1\\
+0&-4&0
+\end{pmatrix},
+\]
+whose integer numerator has Smith normal form \(\operatorname{diag}(1,1,44)\). Thus
+\[
+|\det(\Psi|_{J^2})|=\frac1{242}
+=\frac12|\det\Psi|.
+\]
+The invariant trace-form Gram determinant is \(2\) in the divided-power adjoint basis and \(8\) in the jet sublattice basis. Therefore the determinant of the pulled-back bilinear form is identical in the two bases:
+\[
+2\left(\frac1{121}\right)^2
+=
+8\left(\frac1{242}\right)^2
+=\frac2{121^2}.
+\]
+So the index-two change of basis does **not** create an extra factor \(4\) in this rank-three pulled-back determinant. The lattice index remains essential for integral monodromy and for the determinant line, but it must be paired with the transformed relative-trace map. In particular, one must not automatically replace the modular denominator \(1600\) by \(6400\).
+
+
+
