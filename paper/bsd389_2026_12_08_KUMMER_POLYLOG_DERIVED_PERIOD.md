@@ -323,7 +323,44 @@ identifies the adjoint representation with the symmetric-square representation. 
 \Phi_\gamma:B_S^0\xrightarrow{\sim}\mathfrak{sl}(K)
 =\operatorname{End}^0(K),
 \]
-is therefore the correct rational carrier for the adjoint Kummer jet. The Kummer 2-jet is not an unrelated scalar gadget: it is the unipotent adjoint/symmetric-square representation of the rank-two Kummer extension, in a basis adapted to its filtration.
+is therefore the correct rational carrier for the adjoint Kummer jet.
+
+### Cross-ratio and coherent-neighbour orbit model
+
+For the two CM points \(z,w\) attached to the pair, the four points
+\(z,\bar z,w,\bar w\) have cross-ratio
+\[
+C(z,w)=
+\frac{(z-w)(\bar z-\bar w)}
+     {(z-\bar z)(w-\bar w)}
+=-\frac{|z-w|^2}{4\,\operatorname{Im}(z)\operatorname{Im}(w)}
+=-\sinh^2\!\left(\frac{d(z,w)}2\right)
+=-u.
+\]
+Thus the parameter of the four-punctured Kummer line is exactly the relative-position invariant of the CM pair, not an extra choice.
+
+Over a splitting field, normalize the four eigenlines of the two CM embeddings to
+\(0,1,-u,\infty\). The standard nilpotent conic in the split adjoint space is parametrized by
+\[
+n(t)=
+\begin{pmatrix}t&-t^2\\1&-t\end{pmatrix},
+\qquad \operatorname{tr}(n(t))=\det(n(t))=0.
+\]
+The Kummer function \(r_u(t)\) is the rational function with divisor
+\([0]+[-u]-[1]-[\infty]\). Complex conjugation can be represented, with the corresponding ordering of the four eigenlines, by
+\[
+t\longmapsto\frac{u(1-t)}{u+t};
+\]
+this sends \(r_u\) to \(r_u^{-1}\) and reverses \(\eta_u\). It explains the evenness of \(\Pi_u(s)\) and gives the descent datum for the real period.
+
+For the finite places, the intended local model uses the coherent neighbours of the incoherent adjoint ternary datum: the incoherent real member is split and supplies the archimedean conic; at a prime \(q_i\in S\), the coherent neighbour \(B_S(q_i)\) is split at \(q_i\) and supplies the local conic. The definite member \(B_S(\infty)\) remains the moduli carrier for the triple-pair count. This avoids asserting a global quaternion algebra or a direct Jacquet–Langlands transfer of \(f\).
+
+The remaining local construction is now sharply specified: transport the isogeny-decorated pair lattice through the coherent-neighbour correspondence to the split conic, then pull it back along \(n(t)\). In symbols, one needs the local relative-trace map
+\[
+\Phi_{\gamma,q}^{\rm neigh}:B_S(q)^0\longrightarrow\mathfrak{sl}_2(\mathbf Q_q)
+\]
+compatible with the global \(\Phi_\gamma\) and the isogeny decoration. Its pullback of the characteristic function of \(\Lambda_{S,\gamma}\) is the scalar test function \(\Phi_{S,\gamma,q}(t)\) in the local Kummer integral. The cross-ratio coordinate and the target conic are explicit; the compatibility of this local map with the integral lattice and Haar measure is the remaining proof.
+ The Kummer 2-jet is not an unrelated scalar gadget: it is the unipotent adjoint/symmetric-square representation of the rank-two Kummer extension, in a basis adapted to its filtration.
 
 The integral comparison is subtler than the rational representation identity. In a filtration basis \(e_0,e_1\), the jet lattice can be written (up to reversing the filtration) as
 \[
