@@ -235,3 +235,27 @@ The trace-splitting audit also identifies a canonical index \(2\):
 
 See bsd389_2026_12_08_KUMMER_POLYLOG_DERIVED_PERIOD.md, §§8–14, for the detailed derivations.
 
+
+
+## 6. Exact determinant of the relative-trace map (8 Dec continuation)
+
+In the basis \((1,\omega)\) of \(\mathcal O_K\), the trace Gram matrix is
+\[
+G_K=\begin{pmatrix}2&1\\1&-5\end{pmatrix},\qquad \det G_K=-11.
+\]
+Writing \(\beta\in\operatorname{Bil}_0\) as
+\(B=\left(\begin{smallmatrix}0&b\\c&d\end{smallmatrix}\right)\), the map
+\(B\mapsto T-\frac12\operatorname{tr}(T)I\), \(T=G_K^{-1}B\), has determinant
+\[
+-\frac1{121}
+\]
+in the integral bases \((b,c,d)\) and \((H,E,F)\). Consequently
+\[
+|\det\Phi_\gamma|
+=\frac{\mathfrak d_{S,\gamma}}{121m^3}
+=\frac{(389d)^2I_\gamma}{121m^4}.
+\]
+This proves that the half-trace does not contribute an additional factor \(2\) to the actual rank-three relative-trace determinant. The remaining explicit lattice correction is the index-two divided-power Kummer lattice.
+
+The calculation is recorded in section 7 of bsd389_2026_12_07_PAIR_DEPENDENT_RELATIVE_TRACE_MAP.md and cross-referenced in section 14 of the Kummer-period note.
+
