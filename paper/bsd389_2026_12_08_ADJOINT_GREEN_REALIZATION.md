@@ -108,7 +108,7 @@ C_\infty=8\sqrt2\,\pi^2 i
 \]
 The right side is a derivative of the genus-two Whittaker coefficient attached to the adjoint polynomial Schwartz function \(\Phi_\lambda\). This is a canonical local height, not a freely chosen Hermitian norm. Liu's Theorem 6.13 supplies the corresponding averaging identity when the orthogonal Shimura curve is proper.
 
-For the split modular curve, the same local Green construction applies on the symmetric domain. Passing to the noncompact modular curve requires the standard compactification and explicit cusp corrections.
+For the split modular curve, the same local Green construction applies on the symmetric domain. Passing to the noncompact modular curve requires the standard compactification and explicit cusp corrections. Importantly, Liu explicitly notes that he does not yet know how to define the orthogonal motivic generating series: his paper supplies its archimedean realization, not the global finite arithmetic class. That is precisely the part we must construct.
 
 ## 4. The exact comparison with Monroe's \(g_2\)
 
@@ -157,16 +157,21 @@ with \(d\) the hyperbolic distance of the two CM points and with \(c_{\rm arch},
 
 For two weighted CM divisors \((z_1,\alpha_1)\) and \((z_2,\alpha_2)\), the finite contribution should be defined by the derived intersection of their graph cycles on an integral regular model of \(\mathscr A\):
 \[
-\mathcal D_p(z_1,\alpha_1;z_2,\alpha_2)
+\mathcal G_i\subset\mathscr A_{\mathbf Z_p}
+\quad (i=1,2)
+\]
+be the integral closures of the raw graph subschemes in the regular model, before applying the rational projector \(\Pi_{\rm ad}\). The raw derived intersection is
+\[
+\mathcal D_p^{\rm raw}
 =
 R\Gamma\!\left(
 \mathscr A_{\mathbf Z_p},
-\mathcal O_{Z(z_1,\alpha_1)}
+\mathcal O_{\mathcal G_1}
 \otimes^{\mathbf L}
-\mathcal O_{Z(z_2,\alpha_2)}
+\mathcal O_{\mathcal G_2}
 \right),
 \]
-with the appropriate proper-support and excess-intersection corrections. Its determinant line carries the canonical finite norm \(p^{-\chi(\mathcal D_p)}\).
+with proper-support and excess-intersection corrections. The adjoint projector must then be lifted to the derived correspondence (or applied to the determinant-valued intersection class); constructing that integral lift is part of the problem. Its determinant line has the finite norm prescribed by its determinant/Fitting ideal.
 
 The local deformation problem is that of two special endomorphisms of a supersingular elliptic curve. Its Gram matrix is the local moment matrix of the adjoint ternary space. The full derived complex, rather than only its Euler characteristic, is the natural carrier for the centered Gross–Keating profile and the higher local moments.
 
