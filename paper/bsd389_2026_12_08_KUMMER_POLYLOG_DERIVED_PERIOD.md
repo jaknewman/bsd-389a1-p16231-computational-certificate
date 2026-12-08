@@ -219,7 +219,7 @@ For a finite place \(q\), the natural local family is the normalized Kummer zeta
 \Phi_{S,\gamma,q}(t)\,
 |r_u(t)|_q^s\,\eta_u(t),
 \]
-where the test function \(\Phi_{S,\gamma,q}\) must be the integral local section determined by the pair-dependent relative-trace lattice. The local integral is understood with the standard regularization and Haar normalization of the corresponding Whittaker model.
+where the scalar test function \(\Phi_{S,\gamma,q}(t)\) must be the pullback of the adjoint lattice test function \(\varphi_{S,\gamma,q}\) under the relative-trace orbit coordinate \(t\mapsto x_{u,\gamma,q}(t)\). The adjoint lattice test function is defined below; constructing this orbit coordinate and verifying the Whittaker measure is part of the remaining comparison. The local integral is understood with the standard regularization and Haar normalization of the corresponding Whittaker model.
 
 The first two logarithmic derivatives of its normalized version are required to recover Monroe's exact local moments:
 \[
@@ -238,7 +238,7 @@ The four punctures of \(U_u\) collide in the special fibre precisely at primes d
 
 The exact finite comparison still required is:
 \[
-\det R\Psi_q(\mathcal U_u^{(2)},\Phi_{S,\gamma,q})
+\det R\Psi_q(\mathcal U_u^{(2)},\iota_{u,\gamma,q}^{*}\varphi_{S,\gamma,q})
 \stackrel{?}{\simeq}
 \det\mathcal C_{S,\gamma}^{\bullet},
 \]
@@ -271,15 +271,15 @@ For each prime \(q\), normalize Haar measure by
 \]
 Then
 \[
-\operatorname{vol}(\Phi_{S,\gamma,q})
+\operatorname{vol}(\varphi_{S,\gamma,q})
 =q^{-v_q(\mathfrak d_{S,\gamma})},
 \qquad
 \operatorname{length}_{\mathbf Z_q}
 H^1(\mathcal C_{S,\gamma}^{\bullet})=v_q(\mathfrak d_{S,\gamma}).
 \]
-Thus the **zero-jet determinant norm** of the local Kummer test function agrees exactly with the determinant norm of the relative-trace complex. The ramified prime \(11\) remains inside \(\mathcal O_K\) and is not discarded.
+Thus the **zero-jet lattice-volume normalization** agrees exactly with the determinant norm of the relative-trace complex. This closes the three-dimensional lattice/volume comparison, not yet the pushforward of this adjoint test function to the one-variable Kummer integral. The ramified prime \(11\) remains inside \(\mathcal O_K\) and is not discarded.
 
-What remains at finite \(q\) is genuinely the higher-jet statement: prove that the first and second logarithmic derivatives of the normalized local Kummer zeta integral with this characteristic function give \(\ell_q,\kappa_q\), and that its full nearby-cycle profile is the centered Gross–Keating profile. The determinant/volume term itself is closed.
+What remains at finite \(q\) is the relative-trace orbit map into the Kummer coordinate, followed by the higher-jet statement: prove that the first and second logarithmic derivatives of the normalized local Kummer zeta integral give \(\ell_q,\kappa_q\), and that its full nearby-cycle profile is the centered Gross–Keating profile. The determinant/volume term itself is closed.
 
 
 A recent independent template is Bordignon–Hassan, *p-adic higher Green functions and heights on Shimura curves* (3 Dec 2026): their Theorem C computes local \(p\)-adic heights of weight-four Heegner cycles by \(p\)-adic higher Green functions. Their stated setup assumes two CM fields with coprime discriminants, whereas our pair uses two embeddings of the same \(K=\mathbf Q(\sqrt{-11})\); their theorem is therefore a template, not a direct application. The same-field derived extension is exactly what is needed here.
