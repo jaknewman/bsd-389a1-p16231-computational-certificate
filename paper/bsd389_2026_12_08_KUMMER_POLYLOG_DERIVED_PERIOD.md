@@ -132,6 +132,36 @@ Therefore the non-gamma part of \(g_2\) is the period of a canonical length-thre
 
 The endpoints \(0,1\) are interpreted with the standard positive-real tangential basepoints. This makes the relative period and its unipotent regularization canonical.
 
+### Adjoint representation and the integral factor \(2\)
+
+The three-dimensional unipotent jet is the rational adjoint representation of a rank-two Kummer extension. If \(L\) is the underlying rank-two object, then
+\[
+\operatorname{Ad}(L)\simeq
+\operatorname{Sym}^2(L)\otimes(\det L)^{-1}.
+\]
+In the ordinary symmetric-square basis \(e_0^2,e_0e_1,e_1^2\), the raising nilpotent has matrix
+\[
+N_{\rm Sym^2}=
+\begin{pmatrix}
+0&1&0\\
+0&0&2\\
+0&0&0
+\end{pmatrix},
+\]
+whereas the second-jet period basis has
+\[
+N_{\rm jet}=
+\begin{pmatrix}
+0&1&0\\
+0&0&1\\
+0&0&0
+\end{pmatrix}.
+\]
+They are conjugate over \(\mathbf Q\), but the diagonal conjugation uses a factor \(2\); it is not unimodular for the naive symmetric-square lattice. Thus the rational representation is exactly adjoint, while the integral identification requires the divided-power lattice and an explicit index-\(2\) audit. On determinant lines this changes the lattice covolume by a factor \(2^2\).
+
+This factor must be compared with the integral relative-trace defect and with the \(40^2=1600\) modular projection. It must not be silently absorbed into either normalization. The divided-power convention is the one compatible with the target \(\Gamma^2U\) and its form \(\delta_U\).
+
+
 ### Picard–Fuchs equation and the derived inhomogeneous equation
 
 The same period is the Euler integral for
