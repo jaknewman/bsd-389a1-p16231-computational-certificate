@@ -45,7 +45,7 @@ Let \(\pi:\mathscr E\to X\) be the universal elliptic curve on the modular stack
 The integral adjoint local system is
 \[
 \mathbb V_{\mathbf Z}
-=\operatorname{End}^0(\mathbb H)
+=\operatorname{End}_{\operatorname{tr}=0}(\mathbb H)
 \simeq \operatorname{Sym}^2(\mathbb H)\otimes
 (\det\mathbb H)^{-1},
 \]
@@ -71,13 +71,13 @@ It has relative dimension \(3\) over \(\operatorname{Spec}\mathbf Z\). Let \(\pi
 The symmetric summand is
 \[
 \operatorname{Sym}^2\mathbb H\otimes(\det\mathbb H)^{-1}
-\simeq\operatorname{End}^0(\mathbb H);
+\simeq\operatorname{End}_{\operatorname{tr}=0}(\mathbb H);
 \]
 the alternating summand is the scalar endomorphism. Thus a trace-zero endomorphism is retained by \(\Pi_{\rm ad}\).
 
 Let \(z\) be a CM point of \(X\), let \(E_z\) be its elliptic curve, and let
 \[
-\alpha\in\operatorname{End}(E_z)^0
+\alpha\in\operatorname{End}(E_z),\qquad \operatorname{trd}(\alpha)=0
 \]
 be a trace-zero special endomorphism. Its graph \(\Gamma_\alpha\subset E_z\times E_z=\mathscr A_z\) is algebraic. Rational special endomorphisms are handled after clearing denominators, with that denominator retained in the cycle lattice. If
 \(i_z:\mathscr A_z\hookrightarrow\mathscr A\) is the fibre inclusion, define
