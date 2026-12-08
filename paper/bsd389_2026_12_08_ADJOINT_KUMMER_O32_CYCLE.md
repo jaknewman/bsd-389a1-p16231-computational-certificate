@@ -4,6 +4,14 @@
 
 This note gives a concrete, L-value-independent construction of an orthogonal quadratic space and a pair-indexed family of top-degree arithmetic cycles. It also constructs the Hecke correspondences between the pair-dependent levels. It does **not** prove that their \(f\otimes f\)-projection is the Néron–Tate determinant, and it does not claim BSD is closed.
 
+**Important scope correction (8 December audit):** this fixed split-space
+construction is an auxiliary arithmetic cycle, not yet a realization of
+the triple-incoherent quaternionic local factors. The relative-trace map
+used below is linear but not an isometry; the Bruinier–Yang theorem
+available here is a first-derivative formula. The exact obstructions and
+the corrected third-jet target are recorded in
+paper/bsd389_2026_12_08_THIRD_JET_INCOHERENT_AUDIT.md.
+
 The key point is that the rank-two determinant module already has the correct split ternary quadratic form. Adding one hyperbolic plane gives the five-dimensional quadratic space of signature \((3,2)\). The pair-dependent relative-trace map then places every decorated quaternionic pair into this *fixed* orthogonal space.
 
 ## 1. The canonical split ternary lattice
