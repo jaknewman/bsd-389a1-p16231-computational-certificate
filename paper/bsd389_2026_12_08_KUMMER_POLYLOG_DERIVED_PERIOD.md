@@ -884,3 +884,38 @@ Their ratio is exactly \(q^{-s^2}\). At \(11\), both reduce to
 
 Thus the passage from the indefinite pair to a definite three-prime neighbour changes the inert local quadratic second-moment coefficient by precisely two logarithmic directions, while the ramified factor at \(11\) is unchanged. This is an exact arithmetic identity in the existing formulas. Its interpretation as the two extra directions in the adjoint rank-three derived coefficient is structurally compelling, but identifying these scalar factors with the actual normalized local Whittaker integrals remains part of the global comparison theorem.
 
+
+
+## 14. The two index-two defects are the same trace-splitting obstruction
+
+There is a second, independent-looking occurrence of the factor \(2\) in the relative-trace construction. Let
+\[
+A_K=\operatorname{End}_{\mathbf Z}(\mathcal O_K),\qquad
+A_K^0=\ker(\operatorname{tr}:A_K\to\mathbf Z).
+\]
+The trace map is surjective, but the canonical scalar line \(\mathbf Z I\) maps to \(2\mathbf Z\), since \(\operatorname{tr}(I)=2\). Hence
+\[
+\mathbf ZI+A_K^0\subset A_K
+\]
+has index \(2\). In a basis \(E_{11},E_{12},E_{21},E_{22}\), the basis
+\[
+I,\quad E_{11}-E_{22},\quad E_{12},\quad E_{21}
+\]
+has determinant of absolute value \(2\). The rational splitting
+\[
+T=\frac{\operatorname{tr}(T)}2I+
+\left(T-\frac{\operatorname{tr}(T)}2I\right)
+\]
+is therefore not an integral direct-sum decomposition.
+
+This is exactly the denominator appearing in the pair-dependent relative-trace map
+\[
+\Phi_\gamma(x)=T_{\gamma,x}
+-\frac12\operatorname{tr}(T_{\gamma,x})I.
+\]
+The Kummer jet has the matching index-two defect: its rational Jordan basis is an index-two sublattice of the stable adjoint divided-power lattice (§9). Both arise from splitting a rank-two endomorphism object into its scalar and trace-zero parts.
+
+The integral construction must therefore retain the **full endomorphism lattice \(A_K\)** until after the derived Kummer filtration and the relative-trace map have been combined. Splitting \(A_K=\mathbf ZI\oplus A_K^0\) first, or using the naive Kummer jet lattice first, loses the same parity information. The two index-two maps must be placed in one determinant diagram before deciding whether their contributions multiply, cancel, or are absorbed by the relative-trace defect \(\mathfrak d_{S,\gamma}\).
+
+This explains why the factor \(4\) on the bilinear-form determinant cannot simply be declared to be the final BSD denominator. The correct determinant line is built from the unsplit integral endomorphism lattice and the stable divided-power Kummer lattice; its comparison with \((\det U)^{\otimes2}\) is the remaining integral normalization calculation.
+
