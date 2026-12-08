@@ -606,3 +606,78 @@ It is flat, since \(\nabla_{\rm ad}\) is flat, \(d\omega_u=0\), and the tensor f
 
 This closes the **local integral monodromy/lattice issue**: the stable lattice is the adjoint divided-power lattice, and the naive jet lattice has index \(2\). It does not yet construct the global Hecke-equivariant morphism from the modular relative-cohomology object to this rank-nine connection, nor prove the arithmetic height identity.
 
+
+
+## 10. Closed polylogarithmic form of the archimedean coefficient
+
+The inhomogeneous equation from §1 can be solved completely. Set
+\[
+x=\frac1{1+u}\in(0,1),\qquad
+G_0=-\log(1-x)=\log(1+u^{-1}).
+\]
+Since \(d/du=-x^2d/dx\), the differential operator becomes
+\[
+\Delta=x^2\frac d{dx}\left((1-x)\frac d{dx}\right).
+\]
+The equation \(\Delta g_2=g_0/u\), with \(g_0=-\log(1-x)\), is therefore
+\[
+\frac d{dx}\bigl((1-x)g_2'(x)\bigr)
+=
+-\frac{\log(1-x)}{x(1-x)}.
+\]
+The period integral in §1 gives \(g_2(x)=O(x^2)\) as \(x\to0\), so both integration constants are fixed by \(g_2(0)=g_2'(0)=0\). Integrating once,
+\[
+(1-x)g_2'(x)
+=
+\operatorname{Li}_2(x)+\frac12\log^2(1-x).
+\]
+Integrating again and using integration by parts,
+\[
+\begin{aligned}
+g_2(x)
+&=\int_0^x
+\frac{\operatorname{Li}_2(t)+\frac12\log^2(1-t)}{1-t}\,dt\\
+&=-\operatorname{Li}_2(x)\log(1-x)
+-\int_0^x\frac{\log^2(1-t)}t\,dt
+-\frac16\log^3(1-x).
+\end{aligned}
+\]
+With the standard multiple-polylogarithm convention
+\[
+\operatorname{Li}_{2,1}(x)
+=\frac12\int_0^x\frac{\log^2(1-t)}t\,dt,
+\]
+this gives the closed identity
+\[
+\boxed{\quad
+g_2(u)
+=
+\frac16G_0^3+G_0\operatorname{Li}_2(x)
+-2\operatorname{Li}_{2,1}(x),
+\qquad x=(1+u)^{-1}.
+\quad}
+\]
+Equivalently,
+\[
+\operatorname{Li}_{2,1}(x)
+=
+\int_{0<t_1<t_2<t_3<x}
+\frac{dt_1}{1-t_1}\,
+\frac{dt_2}{1-t_2}\,
+\frac{dt_3}{t_3}.
+\]
+Thus the archimedean coefficient is an explicit weight-three iterated-integral period on \(\mathbf P^1\setminus\{0,1,\infty\}\). Its motivic lift is the corresponding iterated-integral word, together with the displayed products of lower-weight logarithmic and dilogarithmic periods. This identifies the local mixed-Tate period independently of the global \(L\)-function.
+
+The endpoint asymptotic follows immediately from
+\(\operatorname{Li}_2(1)=\zeta(2)\) and
+\(\operatorname{Li}_{2,1}(1)=\zeta(2,1)=\zeta(3)\):
+\[
+g_2(u)
+=
+\frac16G_0^3+\zeta(2)G_0-2\zeta(3)+o(1)
+\qquad(u\to0^+).
+\]
+At the opposite endpoint \(x\to0\), the formula gives \(g_2(u)=O(x^2)\), confirming the boundary condition used above.
+
+**What this closes:** the archimedean scalar coefficient has an explicit weight-three multiple-polylogarithm expression and an explicit motivic iterated-integral representative. **What it does not close:** the map from this mixed-Tate coefficient into the adjoint modular biextension, its finite integral realizations, and the global Néron–Tate determinant identity.
+
