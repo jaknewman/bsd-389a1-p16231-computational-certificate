@@ -882,5 +882,5 @@ have expansions
 Their ratio is exactly \(q^{-s^2}\). At \(11\), both reduce to
 \(11^{v_{11}(n)s}\), with no quadratic correction.
 
-Thus the passage from the indefinite pair to a definite three-prime neighbour changes the inert local second cumulant by precisely two logarithmic directions, while the ramified factor at \(11\) is unchanged. This is an exact arithmetic identity in the existing formulas. Its interpretation as the two extra directions in the adjoint rank-three derived coefficient is structurally compelling, but identifying these scalar factors with the actual normalized local Whittaker integrals remains part of the global comparison theorem.
+Thus the passage from the indefinite pair to a definite three-prime neighbour changes the inert local quadratic second-moment coefficient by precisely two logarithmic directions, while the ramified factor at \(11\) is unchanged. This is an exact arithmetic identity in the existing formulas. Its interpretation as the two extra directions in the adjoint rank-three derived coefficient is structurally compelling, but identifying these scalar factors with the actual normalized local Whittaker integrals remains part of the global comparison theorem.
 
