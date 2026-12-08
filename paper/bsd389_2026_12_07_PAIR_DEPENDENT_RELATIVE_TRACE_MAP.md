@@ -264,3 +264,74 @@ It must prove, in one comparison, that the profile-normalized integral defects c
 - S. Monroe, Version 15, §§17.2–18.5: https://www.academia.edu/182814262/Explicit_Kolyvagin_classes_and_the_anticyclotomic_Selmer_module_of_the_rank-two_curve_389a1_at_p_5
 - S. Molina, *Ribet bimodules and the specialization of Heegner points*, Theorem 3.7 and the centralizer formula: https://upcommons.upc.edu/server/api/core/bitstreams/cbd09118-d1a8-4b5a-84b0-31d4d86e506e/content
 - K. Ribet, *Bimodules and abelian surfaces*: https://math.berkeley.edu/~ribet/Articles/bimodules.pdf
+
+
+## 7. Exact determinant of the trace-zero projection
+
+The half-trace in \(\Phi_\gamma\) looks as if it should introduce another factor \(2\). On the actual three-dimensional space \(\operatorname{Bil}_0(K)\), however, that factor cancels. This can be checked explicitly.
+
+Use the integral basis \((1,\omega)\) of \(\mathcal O_K\), with
+\[
+\omega=(1+\sqrt{-11})/2,\qquad
+G_K=\bigl(\operatorname{Tr}_{K/\mathbf Q}(e_ie_j)\bigr)
+=\begin{pmatrix}2&1\\1&-5\end{pmatrix},
+\quad \det G_K=-11.
+\]
+A bilinear form in \(\operatorname{Bil}_0\), defined by \(\beta(1,1)=0\), has matrix
+\[
+B=\begin{pmatrix}0&b\\c&d\end{pmatrix}
+\]
+in the basis \((1,\omega)\). Its associated endomorphism is
+\[
+T=G_K^{-1}B
+=
+\begin{pmatrix}
+c/11&(5b+d)/11\\
+-2c/11&(b-2d)/11
+\end{pmatrix}.
+\]
+Subtracting half the trace gives
+\[
+\Psi(B)=T-\tfrac12\operatorname{tr}(T)I
+=
+\begin{pmatrix}
+(c-b+2d)/22&(5b+d)/11\\
+-2c/11&-(c-b+2d)/22
+\end{pmatrix}.
+\]
+Relative to the integral bases \((b,c,d)\) of \(\operatorname{Bil}_0\) and
+\[
+H=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\quad
+E=\begin{pmatrix}0&1\\0&0\end{pmatrix},\quad
+F=\begin{pmatrix}0&0\\1&0\end{pmatrix}
+\]
+of \(\mathfrak{sl}_2(\mathbf Z)\), the matrix of \(\Psi\) is
+\[
+\begin{pmatrix}
+-1/22&1/22&1/11\\
+5/11&0&1/11\\
+0&-2/11&0
+\end{pmatrix},
+\qquad
+\boxed{\det\Psi=-1/121.}
+\]
+In particular, the half-trace does **not** contribute an additional factor \(2\) to the determinant of the actual rank-three relative-trace map.
+
+Since \(\Theta^\flat_\gamma=m\beta_\gamma\) has index
+\[
+\mathfrak d_{S,\gamma}=\frac{(389d)^2I_\gamma}{m}
+\]
+in \(\operatorname{Bil}_0\), and the domain has rank \(3\),
+\[
+|\det\beta_\gamma|=\frac{\mathfrak d_{S,\gamma}}{m^3}.
+\]
+Therefore the exact rational determinant of the pair-dependent map is
+\[
+\boxed{\quad
+|\det\Phi_\gamma|
+=\frac{\mathfrak d_{S,\gamma}}{121m^3}
+=\frac{(389d)^2I_\gamma}{121m^4}.
+\quad}
+\]
+This closes the rational determinant of \(\Phi_\gamma\) relative to the stated integral bases. The remaining index-two issue is the Kummer divided-power lattice itself; it must be combined with this exact determinant and the Hecke projection, not counted a second time through the half-trace.
+
