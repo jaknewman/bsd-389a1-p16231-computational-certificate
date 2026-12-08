@@ -199,18 +199,26 @@ genuine correspondence category of orthogonal Shimura levels; the
 isogeny decoration is retained through the actual lattice
 \(\Lambda_\gamma\), not forgotten by passing to an unordered CM pair.
 
-This closes the *existence of level-transition correspondences*. It does
-not yet prove that their pull-push maps coincide with the geometric
-isogeny arrows on the CM moduli problem; that compatibility is part of
-the final comparison theorem.
+This constructs the level-transition correspondences on the *fixed split*
+\(\operatorname{SO}(W_U)\) source. It does **not** yet construct the
+transition groupoid between the three distinct coherent-neighbor global
+quadratic spaces \(B_{S,q_i}^0\oplus H\): those are different rational
+inner forms, not different levels of one group. Nor does it prove that
+the split-source pull-push maps coincide with the geometric isogeny
+arrows on the CM moduli problem. Both compatibilities belong to the
+final comparison theorem.
 
 ## 5. Arithmetic cycle supplied by the existing O(3,2) theorem
 
-For each \(\gamma\), choose a compactly supported
-\(K_\gamma\)-invariant Schwartz function \(\varphi_\gamma\) on
-\(W_U(\mathbf A_f)^4\) supported on the lattice tuple above. The
-nonsingular index \(T_\gamma\) defines a top-degree arithmetic special
-cycle on a toroidal compactification of the orthogonal Shimura
+For each \(\gamma\), take
+\[
+\varphi_\gamma=\mathbf 1_{\widehat{\mathscr L}_\gamma^{\,4}},
+\qquad
+\mathscr L_\gamma=c_\gamma\Lambda_\gamma\oplus H.
+\]
+This is a compactly supported \(K_\gamma\)-invariant Schwartz
+function, and the tuple above lies in its support. The nonsingular
+index \(T_\gamma\) defines a top-degree arithmetic special cycle on a toroidal compactification of the orthogonal Shimura
 threefold. Since \(T_\gamma\) has signature \((3,1)\), its generic
 special cycle is empty; the arithmetic class is represented by its
 archimedean Green current.
@@ -238,7 +246,8 @@ The construction now provides:
    proved relative-trace map, with exact index \(J_\gamma\).
 3. A nonsingular four-vector index \(T_\gamma\) of signature \((3,1)\)
    and determinant \(-J_\gamma^2/4\).
-4. A Hecke correspondence system between all pair-dependent levels.
+4. A Hecke correspondence system between all pair-dependent levels on
+   the fixed split \(\operatorname{SO}(W_U)\) source.
 5. An existing arithmetic Siegel–Weil theorem evaluating the arithmetic
    degree of each associated top-degree cycle.
 
@@ -255,8 +264,12 @@ indices \(J_\gamma\), is the determinant pairing
 =\lambda_{\rm NT,U}\circ\delta_U
 \quad\text{in }(\det U)_{\mathbf R}^{\otimes2}.
 \]
-This requires two identifications not proved here:
+This requires one global comparison theorem, whose essential components
+are not proved here:
 
+- construct the transition correspondences between the distinct
+  coherent-neighbor rational quadratic spaces and identify them with
+  the pair's CM isogeny arrows;
 - the four-vector Whittaker/Green coefficient for \(T_\gamma\) must be
   matched exactly to the Monroe coefficient
   \(6g_2(u_\gamma)+3(\gamma_E^2+\zeta(2)+\lambda(\gamma))g_0(u_\gamma)\);
