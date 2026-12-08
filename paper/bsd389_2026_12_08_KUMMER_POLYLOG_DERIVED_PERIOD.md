@@ -253,6 +253,22 @@ There is a useful structural diagnostic:
 \]
 The inert correction is exactly \(-\dim\mathfrak{sl}_2\cdot\log^2q\). This points to the normalization of the rank-three adjoint local factor; the ramified \(11\)-factor has a different normalization. It is a testable explanation of the \(-3\), not yet a proof of the local moment identity.
 
+In fact the two local moments are reproduced exactly by the candidate normalized scalar
+\[
+\mathcal N_q(s)=
+\begin{cases}
+q^{\,2m_qs-\frac32s^2},&q\ \text{inert},\\[2mm]
+11^{\,v_{11}(n)s},&q=11.
+\end{cases}
+\]
+Indeed,
+\[
+\mathcal N_q(s)
+=1+\ell_qs+\frac{\kappa_q}{2}s^2+O(s^3)
+\]
+in both cases. The term \(-\frac32s^2\log^2q\) is exactly the rank-three adjoint correction; the ramified \(11\)-factor has no such term. This isolates the local normalization that the Whittaker/Weil section must produce. The identity of this candidate with the actual normalized local Whittaker factor is still to be proved.
+
+
 
 The four punctures of \(U_u\) collide in the special fibre precisely at primes dividing the cross-ratio discriminant \(u(u+1)\). The nearby-cycle complex of the integral Kummer connection is therefore the natural place to retain the full centered Gross–Keating profile, rather than only its scalar Euler characteristic.
 
