@@ -835,3 +835,52 @@ g_0(u_\gamma)
 \]
 This is a genuine pairwise archimedean/finite compatibility, with no conjectural metric inserted. The remaining higher reciprocity is the second-jet statement: show that the full local quadratic profile \(\lambda(\gamma)\), together with the definite three-prime terms, is the finite realization of the same motivic trilogarithm and that the Hecke sum of these pairwise classes induces the Néron–Tate determinant.
 
+
+
+## 13. Exact local rank defect: indefinite versus definite neighbours
+
+The local second moments in Monroe's two pair geometries satisfy an exact comparison. At an inert prime \(q\), put
+\[
+\ell_q=2m_q\log q.
+\]
+For the indefinite-pair ideal profile,
+\[
+\lambda_q=(4m_q^2-1)\log^2q
+=\ell_q^2-\log^2q.
+\]
+For a vanishing prime in a definite triple,
+\[
+\kappa_q=(4m_q^2-3)\log^2q
+=\ell_q^2-3\log^2q.
+\]
+Hence
+\[
+\boxed{\quad \kappa_q=\lambda_q-2\log^2q\quad(q\ {\rm inert}).\quad}
+\]
+At the ramified prime \(11\), the two formulas agree:
+\[
+\ell_{11}=v_{11}(n)\log11,\qquad
+\lambda_{11}=\kappa_{11}=\ell_{11}^2.
+\]
+
+Equivalently, the normalized scalar factors
+\[
+\mathcal N_q^{\rm ind}(s)
+=q^{\,2m_qs-\frac12s^2},
+\qquad
+\mathcal N_q^{\rm def}(s)
+=q^{\,2m_qs-\frac32s^2}
+\]
+have expansions
+\[
+\mathcal N_q^{\rm ind}(s)
+=1+\ell_qs+\frac{\lambda_q}{2}s^2+O(s^3),
+\qquad
+\mathcal N_q^{\rm def}(s)
+=1+\ell_qs+\frac{\kappa_q}{2}s^2+O(s^3).
+\]
+Their ratio is exactly \(q^{-s^2}\). At \(11\), both reduce to
+\(11^{v_{11}(n)s}\), with no quadratic correction.
+
+Thus the passage from the indefinite pair to a definite three-prime neighbour changes the inert local second cumulant by precisely two logarithmic directions, while the ramified factor at \(11\) is unchanged. This is an exact arithmetic identity in the existing formulas. Its interpretation as the two extra directions in the adjoint rank-three derived coefficient is structurally compelling, but identifying these scalar factors with the actual normalized local Whittaker integrals remains part of the global comparison theorem.
+
