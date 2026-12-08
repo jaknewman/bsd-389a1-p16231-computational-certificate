@@ -161,6 +161,17 @@ They are conjugate over \(\mathbf Q\), but the diagonal conjugation uses a facto
 
 This factor must be compared with the integral relative-trace defect and with the \(40^2=1600\) modular projection. It must not be silently absorbed into either normalization. The divided-power convention is the one compatible with the target \(\Gamma^2U\) and its form \(\delta_U\).
 
+In the basis of \(\Gamma^2L\), the form \(\delta\) has determinant \(2\). Restricting it to the index-\(2\) jet lattice \(J^2\) changes the Gram determinant by \(2^2=4\). This is a normalization audit, not a new asserted denominator. Even if this factor \(4\) survives in the final scalar normalization, the existing interval gives
+\[
+6399.507244256641
+<
+6400\,\Xi_E
+<
+6400.487588663040,
+\]
+which contains only the integer \(6400\). Thus the interval still forces \(\Xi_E=1\) once the correct integral lattice statement is proved; what remains open is proving that integrality with the exact lattice, not numerical separation.
+
+
 
 ### Picard–Fuchs equation and the derived inhomogeneous equation
 
