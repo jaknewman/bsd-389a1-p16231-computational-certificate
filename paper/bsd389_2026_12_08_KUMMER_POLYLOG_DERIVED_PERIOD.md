@@ -794,7 +794,19 @@ Moreover, Monroe's ideal
 \mathfrak a_\gamma=\xi_\gamma\mathfrak n^{-1},
 \qquad N(\mathfrak n)=389,\qquad N(\mathfrak a_\gamma)=n,
 \]
-is the exact source of the finite local data \(\lambda(\gamma)\): Theorem 18.2 proves that the split-prime differences and inert-prime Gross lengths in \(\lambda(\gamma)\) are the even second moments of the local factors attached to \(\mathfrak a_\gamma\). Thus the same decorated pair carries both:
+is the exact source of the finite local data \(\lambda(\gamma)\): Theorem 18.2 proves that the split-prime differences and inert-prime Gross lengths in \(\lambda(\gamma)\) are the even second moments of the local factors attached to \(\mathfrak a_\gamma\). Explicitly,
+\[
+\lambda(\gamma)=
+\sum_{p\ {\rm split}}
+\bigl(v_{\mathfrak p}(\mathfrak a_\gamma)-v_{\bar{\mathfrak p}}(\mathfrak a_\gamma)\bigr)^2\log^2p
++
+\sum_{p\ {\rm inert}}(4m_p^2-1)\log^2p
++
+v_{11}(n)^2\log^2 11,
+\qquad
+m_p=\frac{v_p(n)+1}{2}.
+\]
+ Thus the same decorated pair carries both:
 - the archimedean rational argument \(y_\gamma=N(\xi_\gamma)/N(\eta_\gamma)\);
 - the finite ideal \(\mathfrak a_\gamma\) and its exact local second-moment profile.
 
