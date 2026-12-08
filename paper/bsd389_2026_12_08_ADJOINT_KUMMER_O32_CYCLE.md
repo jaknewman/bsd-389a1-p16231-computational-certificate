@@ -274,9 +274,12 @@ are not proved here:
 - construct the transition correspondences between the distinct
   coherent-neighbor rational quadratic spaces and identify them with
   the pair's CM isogeny arrows;
-- the four-vector Whittaker/Green coefficient for \(T_\gamma\) must be
-  matched exactly to the Monroe coefficient
-  \(6g_2(u_\gamma)+3(\gamma_E^2+\zeta(2)+\lambda(\gamma))g_0(u_\gamma)\);
+- the four-vector Whittaker/Green coefficient for \(T_\gamma\) must first
+  be separated by vanishing order: for a triple \(|S|=3\) sector its
+  third jet is \(6g_0(u_\gamma)\prod_{q\in S}\ell_q\), whereas
+  \(6g_2(u_\gamma)+3(\gamma_E^2+\zeta(2)+\lambda(\gamma))g_0(u_\gamma)\)
+  belongs to a one-simple-zero sector; neither identification follows
+  from the first-derivative Bruinier–Yang formula;
 - the push-pull along the pair-level correspondences and the split
   \(f\otimes f\) projector must be shown to equal the Néron–Tate
   determinant, with the already fixed \(40^2=1600\) normalization.
@@ -295,3 +298,65 @@ proof.
   paper/bsd389_2026_12_07_PAIR_DEPENDENT_RELATIVE_TRACE_MAP.md.
 - Exact Kummer-polylogarithmic period:
   paper/bsd389_2026_12_08_KUMMER_POLYLOG_DERIVED_PERIOD.md.
+
+
+## Critical audit added 8 December 2026
+
+The construction above is an auxiliary arithmetic cycle on the fixed split
+space. It must not be identified with the triple-incoherent Monroe object
+without a further theorem.
+
+First, the relative-trace map \(\Phi_\gamma:B_S^0\to\mathfrak{sl}(K)\)
+is only a rational linear isomorphism. At every \(q\in S\), the local
+quaternion algebra \(B_{S,q}\) is division, whereas the adjoint
+quaternion underlying \(\mathfrak{sl}_2(\mathbb Q_q)\) is split. Their
+trace-zero ternary quadratic forms have different Clifford invariants;
+at infinity the former is definite and the latter has signature \((2,1)\).
+Witt cancellation shows that adding a hyperbolic plane cannot turn this
+into an isometry. Thus \(\Phi_\gamma\) transports a lattice but not
+the local quaternionic quadratic form.
+
+Second, for the fixed split space \(W_U\), the incoherent quadratic
+space used in Bruinier–Yang has finite components equal to \(W_U\) and
+positive-definite component at infinity. Since \(T_\gamma\) is
+represented by the rational tuple \((x_1,\ldots,x_4)\) at every finite
+place and has signature \((3,1)\), its Diff set is exactly
+\(\{\infty\}\). Theorem 1.2(2) therefore gives a first derivative
+whose only differentiated local factor is the archimedean one. It does
+not give three finite simple zeros at the primes in \(S\). If instead
+one uses incoherent data for which \(\operatorname{Diff}(C,T)=S\)
+with \(|S|=3\), Theorem 1.2(1) says the *first* derivative vanishes;
+a nonzero third derivative requires a higher-order arithmetic
+Siegel–Weil theorem.
+
+Third, the jet bookkeeping separates the two Monroe sectors. If
+\[
+A_\gamma(s)=g_0+g_2s^2+O(s^4),\qquad
+F_q(s)=\ell_qs+O(s^3),
+\]
+then for three distinct simple-zero places
+\[
+\left.\frac{d^3}{ds^3}
+ A_\gamma(s)\prod_{q\in S}F_q(s)\right|_{s=0}
+=6g_0\prod_{q\in S}\ell_q.
+\]
+The terms \(g_2\), \(\lambda(\gamma)\), and the quadratic gamma
+normalization first enter at order five in this three-zero sector.
+By contrast, for one simple zero
+\[
+D_\gamma(s)=s\exp(C_\gamma s^2/2),
+\]
+one has
+\[
+(A_\gamma D_\gamma)'''(0)
+=6g_2+3C_\gamma g_0.
+\]
+Hence the latter coefficient is the one-zero sector and must not be
+assigned to the triple-\(S\) four-vector cycle.
+
+The corrected target is a third-order arithmetic theta class for the
+incoherent local datum with the three division places, together with a
+derived gluing of its coherent neighbors. Its degree must realize the
+third derivative of the full local Whittaker product. The fixed split
+\(O(3,2)\) cycle remains useful as an auxiliary determinant-lattice
+construction, but it does not close this comparison.
