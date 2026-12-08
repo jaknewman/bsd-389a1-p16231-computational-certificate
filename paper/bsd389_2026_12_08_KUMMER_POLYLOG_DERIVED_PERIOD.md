@@ -1,0 +1,253 @@
+# BSD 389a1 — 8 December 2026: exact Kummer-period model for the second derived Green term
+
+## Purpose
+
+This note isolates the archimedean term that actually occurs in Monroe's third-order kernel. The ordinary adjoint/weight-four Green height is only the first layer; the target \(g_2\) is a second-derived, length-three period. The distinction matters: identifying \(g_2\) with an ordinary weight-four Green function would be false.
+
+The construction below is independent of \(L\)-values and of \(\Sha\). It gives an explicit algebraic unipotent connection whose real period is exactly \(g_2+\zeta(2)g_0\).
+
+## 1. Exact conversion of Monroe's Green-coordinate integral
+
+Recall
+\[
+G_0=\log(1+u^{-1}),\qquad w(G)=(e^G-1)^{-1},
+\]
+and
+\[
+\Gamma(1+s)\Gamma(1-s)g(u,s)
+=
+\int_0^{G_0}
+\left(\frac{w(G)}{w(G_0-G)}\right)^s\,dG,
+\]
+with
+\[
+g(u,s)=g_0(u)+s^2g_2(u)+O(s^4),\qquad
+g_0(u)=G_0.
+\]
+
+Put
+\[
+a=e^{-G_0}=\frac{u}{u+1},\qquad x=e^{-G},\qquad
+t=\frac{x-a}{1-a}.
+\]
+Then
+\[
+x=\frac{u+t}{u+1},\qquad
+w(G)=\frac{u+t}{1-t},\qquad
+w(G_0-G)=\frac{u}{t},\qquad
+dG=-\frac{dt}{u+t}.
+\]
+The endpoints \(G=0,G_0\) correspond to \(t=1,0\). Hence the identity becomes
+\[
+\boxed{\quad
+\Pi_u(s):=
+\int_0^1
+\left(\frac{t(u+t)}{u(1-t)}\right)^s
+\frac{dt}{u+t}
+=
+\Gamma(1+s)\Gamma(1-s)g(u,s).
+\quad}
+\]
+Define
+\[
+r_u(t)=\frac{t(u+t)}{u(1-t)},\qquad
+\eta_u=\frac{dt}{u+t}.
+\]
+Then
+\[
+\Pi_u(s)=\int_0^1r_u(t)^s\eta_u.
+\]
+
+The involution
+\[
+t\longmapsto t^\ast=\frac{u(1-t)}{u+t}
+\]
+reverses the interval, preserves the measure \(\eta_u\) with orientation reversal, and sends \(r_u\) to \(r_u^{-1}\). Consequently \(\Pi_u(s)\) is even and \(\Pi'_u(0)=0\).
+
+Since
+\[
+\Gamma(1+s)\Gamma(1-s)
+=\frac{\pi s}{\sin(\pi s)}
+=1+\zeta(2)s^2+O(s^4),
+\]
+we obtain the exact formula
+\[
+\boxed{\quad
+g_2(u)=\frac12\Pi_u''(0)-\zeta(2)\Pi_u(0)
+=
+\frac12\int_0^1\log^2(r_u(t))\,\frac{dt}{u+t}
+-\zeta(2)\log(1+u^{-1}).
+\quad}
+\]
+This is the desired archimedean period identity, not a numerical approximation.
+
+## 2. The algebraic object behind the period
+
+Let
+\[
+U_u=\mathbf P^1_{\mathbf Q}\setminus\{0,1,-u,\infty\}.
+\]
+The divisor of the rational function \(r_u\) is
+\[
+\operatorname{div}(r_u)=[0]+[-u]-[1]-[\infty],
+\]
+and
+\[
+\omega_u=d\log r_u
+=\frac{dt}{t}+\frac{dt}{t+u}+\frac{dt}{1-t},
+\qquad
+\eta_u=d\log(t+u).
+\]
+Thus \(U_u\) is the four-punctured projective line with rational cross-ratio \(-u\), and both differential forms are defined over \(\mathbf Q\).
+
+For formal \(s\), consider the rank-one Kummer connection
+\[
+\mathcal L_{u,s}
+=
+\bigl(\mathcal O_{U_u}[[s]],\ \nabla_s=d-s\,\omega_u\bigr).
+\]
+Its horizontal section is \(r_u^s\). Its second jet at \(s=0\) is the length-three unipotent connection
+\[
+\mathcal U_u^{(2)}
+=
+\left(\mathcal O_{U_u}^{\oplus3},
+d-N\omega_u\right),
+\qquad
+N=
+\begin{pmatrix}
+0&1&0\\
+0&0&1\\
+0&0&0
+\end{pmatrix}.
+\]
+Indeed,
+\[
+e^{N\log r_u}e_3
+=
+e_3+(\log r_u)e_2+\frac12(\log r_u)^2e_1.
+\]
+Pairing this horizontal section with \(e_1^\vee\) and integrating against \(\eta_u\) gives exactly \(\frac12\Pi_u''(0)\).
+
+Therefore the non-gamma part of \(g_2\) is the period of a canonical length-three unipotent Kummer object on \(U_u\). The correction \(-\zeta(2)g_0\) is the quadratic term of the universal archimedean factor \((\Gamma(1+s)\Gamma(1-s))^{-1}\); it must be retained as the Gamma-class correction in the determinant metric.
+
+The endpoints \(0,1\) are interpreted with the standard positive-real tangential basepoints. This makes the relative period and its unipotent regularization canonical.
+
+## 3. Why the ordinary adjoint Green height is not yet \(g_2\)
+
+For \(u\to0^+\), \(G_0\to+\infty\), and the integral above gives
+\[
+g_2(u)=\frac{G_0^3}{6}+O(G_0^2).
+\]
+By contrast, the ordinary weight-four higher Green kernel is
+\[
+Q_1^{(\infty)}(1+2u)
+=
+\left(u+\frac12\right)G_0-1
+=O(G_0).
+\]
+So an ordinary weight-four Green function, even after adding a multiple of \(g_0\), cannot equal \(g_2\). The cubic-log singularity proves that a second-derived extension is required.
+
+This refines the role of the existing adjoint Green construction:
+
+- Liu's \(m=3,\lambda=(1,0,-1)\) theorem gives a canonical **first-order** adjoint-valued Green height and its Whittaker realization.
+- Brown–Fonseca construct a mixed modular biextension whose full \(3\times3\) matrix of single-valued periods is the weight-two coefficient-system Green object. They explicitly note that tensor-product \(L\)-values require the full matrix, not only its central scalar entry.
+- The present \(g_2\) is the next, length-three Kummer jet. It must be obtained by a derived/iterated construction from the adjoint biextension, not by identifying it with the first-order height.
+
+This is the precise correction to the direct local-seesaw proposal in the earlier adjoint-Green note.
+
+## 4. Finite local realization and the existing Gross data
+
+For a finite place \(q\), the natural local family is the normalized Kummer zeta integral
+\[
+\Pi_{u,q}(s;\Phi_{S,\gamma,q})
+=
+\int_{\mathbf Q_q}
+\Phi_{S,\gamma,q}(t)\,
+|r_u(t)|_q^s\,\eta_u(t),
+\]
+where the test function \(\Phi_{S,\gamma,q}\) must be the integral local section determined by the pair-dependent relative-trace lattice. The local integral is understood with the standard regularization and Haar normalization of the corresponding Whittaker model.
+
+The first two logarithmic derivatives of its normalized version are required to recover Monroe's exact local moments:
+\[
+\ell_q=2m_q\log q,\qquad
+\kappa_q=(4m_q^2-3)\log^2q
+\quad(q\ \text{inert}),
+\]
+while at the ramified prime \(11\),
+\[
+\ell_{11}=v_{11}(n)\log 11,\qquad
+\kappa_{11}=v_{11}(n)^2\log^2 11.
+\]
+The \(-3\) term at inert primes and its absence at \(11\) must come from the normalized local section/Gamma factor; it must not be inserted by hand.
+
+The four punctures of \(U_u\) collide in the special fibre precisely at primes dividing the cross-ratio discriminant \(u(u+1)\). The nearby-cycle complex of the integral Kummer connection is therefore the natural place to retain the full centered Gross–Keating profile, rather than only its scalar Euler characteristic.
+
+The exact finite comparison still required is:
+\[
+\det R\Psi_q(\mathcal U_u^{(2)},\Phi_{S,\gamma,q})
+\stackrel{?}{\simeq}
+\det\mathcal C_{S,\gamma}^{\bullet},
+\]
+with the already computed defect
+\[
+\mathfrak d_{S,\gamma}
+=
+\frac{(389d)^2I_\gamma}{\operatorname{nrd}(\gamma)}
+\]
+and with the special \(11\)-adic convention preserved. This is a determinant-level comparison to prove, not an established quasi-isomorphism.
+
+A recent independent template is Bordignon–Hassan, *p-adic higher Green functions and heights on Shimura curves* (3 Dec 2026): their Theorem C computes local \(p\)-adic heights of weight-four Heegner cycles by \(p\)-adic higher Green functions. Their stated setup assumes two CM fields with coprime discriminants, whereas our pair uses two embeddings of the same \(K=\mathbf Q(\sqrt{-11})\); their theorem is therefore a template, not a direct application. The same-field derived extension is exactly what is needed here.
+
+## 5. Gluing to the pair-dependent adjoint correspondence
+
+For each decorated pair \((S,\gamma)\), the relative-trace construction supplies the rational adjoint correspondence
+\[
+\Phi_\gamma:B_S^0\xrightarrow{\sim}\mathfrak{sl}(K)
+\]
+and its exact integral defect. The pair determines the rational cross-ratio parameter \(u=u(S,\gamma)>0\), equivalently the hyperbolic separation of its two CM points.
+
+The proposed derived class is the pullback of the universal length-three Kummer object \(\mathcal U^{(2)}\) on the four-punctured line along this pair parameter, coupled to the adjoint graph-cycle motive on
+\[
+\mathscr A=\mathscr E\times_{X_0(389)}\mathscr E.
+\]
+The Hecke sum is taken on the split modular source; the definite quaternionic pair groupoid supplies the integral pair labels and local test functions. No direct Jacquet–Langlands transfer of \(f\) to a division algebra is used.
+
+The archimedean regulator of each coefficient is now exactly known: it is \(g_2(u)+\zeta(2)g_0(u)\), followed by the universal Gamma correction. The finite realizations are specified by the same Kummer connection and the relative-trace test functions.
+
+## 6. The global identity that would finish the BSD comparison
+
+The single global theorem to establish is the Hecke-equivariant arithmetic comparison for the resulting derived class:
+\[
+\boxed{\quad
+\widehat{\deg}\bigl(\widehat{\mathfrak Z}^{(2)}_{E,K}\bigr)
+=
+\operatorname{Reg}_{\mathbf Q}(E),
+\quad}
+\]
+or, equivalently, after the \(f\otimes f\) projection,
+\[
+h_{\rm ad,\,f\otimes f}
+=
+\lambda_{\rm NT,U}\circ\delta_U
+\quad\text{on }(\Gamma^2U)^{\otimes2}.
+\]
+This theorem must follow from the Kummer connection, the integral graph-cycle model, the finite nearby-cycle comparison, and the common Gamma normalization. It cannot be imposed as the definition of the height.
+
+If this comparison and Monroe's analytic identity are proved, the rank-two determinant is the Néron–Tate regulator; the rank-one Gross–Zagier factor for \(E^{-11}\) supplies \(8\widehat h_{E^{-11}}(Q_D)\). Only then can the existing interval for \(\Xi_E\) be combined with a proved integral normalization. The modular denominator \(40^2=1600\) alone still does not establish \(1600\Xi_E\in\mathbf Z\).
+
+## Status
+
+**Proved exactly in this note:** the change of variables from Monroe's Green-coordinate formula to the four-punctured Kummer period; the rank-three unipotent connection whose second-jet period is \(\frac12\Pi_u''(0)\); and the Gamma correction giving \(g_2\).
+
+**Geometric framework available:** the adjoint graph-cycle model, Liu's first-order adjoint Green height, and Brown–Fonseca's motivic biextension framework.
+
+**Not yet proved:** the lift of the length-three Kummer jet to the global adjoint graph-cycle motive; the finite nearby-cycle/determinant comparison with \(\mathcal C_{S,\gamma}^{\bullet}\); and the global \(f\otimes f\) height identity with the Néron–Tate determinant.
+
+This is the concrete derived class to pursue. It advances the construction independently of \(\Sha\), but it does not yet prove the global BSD equality.
+
+## References
+
+- S. Monroe, Version 15 (3 Dec 2026), §§16.5 and 18.6: Green-coordinate identity and the \(g_2\) moment.
+- Y. Liu, *Archimedean arithmetic Siegel–Weil formula for general weights over Shimura curves*, arXiv:2605.01646v1, Theorem 6.6.
+- F. Brown and T. J. Fonseca, *Single-valued periods of meromorphic modular forms and a motivic interpretation of the Gross–Zagier conjecture*, arXiv:2508.04844v2, Theorems 1.1–1.5 and Appendix C.
+- P. Bordignon and H. Hassan, *p-adic higher Green functions and heights on Shimura curves*, arXiv:2612.06009 (3 Dec 2026), Theorems B and C.
