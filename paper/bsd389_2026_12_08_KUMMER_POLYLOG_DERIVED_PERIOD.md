@@ -537,65 +537,72 @@ Thus the new object must be a genuine second-derived extension of the adjoint co
 
 
 
-## 9. Explicit integral adjoint–Kummer coefficient connection
+## 9. Integral monodromy audit: the divided-power lattice is mandatory
 
-The corrected coefficient object in §8 can be constructed explicitly at the level of integral flat connections. Let
+The de Rham jet connection is
 \[
-\mathbb L_{\rm ad,\mathbf Z}
-=\operatorname{End}_{\operatorname{tr}=0}(\mathbb H_{\mathbf Z}),
+\nabla_{\rm jet}=d-N_{\rm jet}\omega_u,\qquad
+N_{\rm jet}=\begin{pmatrix}0&1&0\\0&0&1\\0&0&0\end{pmatrix}.
+\]
+A small loop around a simple zero of \(r_u\) has de Rham monodromy
+\[
+\exp(2\pi iN_{\rm jet}).
+\]
+After the usual Tate normalization of the Betti basis, the corresponding rational unipotent matrix is
+\[
+\exp(N_{\rm jet})
+=
+\begin{pmatrix}
+1&1&1/2\\
+0&1&1\\
+0&0&1
+\end{pmatrix}.
+\]
+**This does not preserve the naive lattice \(\mathbf Z^3\).** Thus the length-three jet basis is a rational de Rham basis, not by itself the required integral Betti lattice.
+
+The integral adjoint/divided-power lattice has nilpotent
+\[
+N_{\rm ad}=
+\begin{pmatrix}
+0&2&0\\
+0&0&1\\
+0&0&0
+\end{pmatrix},
 \qquad
-\mathbb H_{\mathbf Z}=R^1\pi_*\mathbf Z,
+\exp(N_{\rm ad})=
+\begin{pmatrix}
+1&2&1\\
+0&1&1\\
+0&0&1
+\end{pmatrix}\in\operatorname{GL}_3(\mathbf Z).
 \]
-with its Gauss–Manin connection \(\nabla_{\rm ad}\) and invariant trace pairing. On the universal four-punctured line use
+If \(f_0,f_1,f_2\) is its basis, then the jet basis is
 \[
-\omega_u=d\log r_u,\qquad
-N=\begin{pmatrix}0&1&0\\0&0&1\\0&0&0\end{pmatrix}.
+e_0=2f_0,\qquad e_1=f_1,\qquad e_2=f_2.
 \]
-The rank-three Kummer jet has connection \(d-N\omega_u\). Its monodromies around \(0,-u,1,\infty\) are respectively
+Indeed \(N_{\rm ad}e_1=e_0\) and \(N_{\rm ad}e_2=e_1\), so the connection matrix in the \(e\)-basis is \(N_{\rm jet}\). The jet lattice
 \[
-\exp(2\pi iN),\quad \exp(2\pi iN),\quad
-\exp(-2\pi iN),\quad \exp(-2\pi iN),
+J^2=\mathbf Z(2f_0)\oplus\mathbf Zf_1\oplus\mathbf Zf_2
 \]
-up to the chosen orientation of the small loops. Since \(N\) is integral nilpotent, these matrices preserve the standard rank-three lattice.
+is an index-\(2\) sublattice of the stable adjoint lattice
+\[
+\Gamma^2L=\mathbf Zf_0\oplus\mathbf Zf_1\oplus\mathbf Zf_2.
+\]
+The top-right period coefficient is still \(\frac12\log^2r_u\), because \(e_0=2f_0\). The factor \(2\) is therefore not optional: it is exactly the lattice correction needed to make the unipotent monodromy integral.
 
-On the product of the modular base with the universal four-punctured line, define the rank-nine connection
+The correctly constructed integral coefficient connection is consequently
 \[
 \boxed{\quad
 \nabla_{\rm ad-K}
 =
-\nabla_{\rm ad}\otimes I_3-I_3\otimes N\,\omega_u.
+\nabla_{\rm ad}\otimes I_3-I_3\otimes N_{\rm ad}\,\omega_u
 \quad}
 \]
-It is flat: \(\nabla_{\rm ad}^2=0\), \(d\omega_u=0\), and the two tensor factors commute. Its integral lattice is
-\(\mathbb L_{\rm ad,\mathbf Z}\otimes\mathbf Z^3\). The trace pairing on the adjoint factor is preserved.
+on the rank-nine lattice
+\[
+\mathbb L_{{\rm ad},\mathbf Z}\otimes\Gamma^2L.
+\]
+It is flat, since \(\nabla_{\rm ad}\) is flat, \(d\omega_u=0\), and the tensor factors commute. Its monodromy around the four punctures is given by \(\exp(\pm N_{\rm ad})\), hence is integral. In the rational jet basis this same connection is \(d-N_{\rm jet}\omega_u\), and its period is precisely the Kummer second-jet period already computed.
 
-Equip the Kummer factor with its standard three-step Tate weight filtration, with graded pieces
-\[
-\operatorname{gr}^W\mathcal U^{(2)}
-\simeq \mathbf Z(0)\oplus\mathbf Z(-1)\oplus\mathbf Z(-2).
-\]
-The resulting adjoint coefficient has graded pieces
-\[
-\mathbb V_{\rm ad},\quad
-\mathbb V_{\rm ad}(-1),\quad
-\mathbb V_{\rm ad}(-2).
-\]
-This is the correct rank-nine coefficient type for a second-derived adjoint object.
-
-There is a useful exact compatibility with the first modular biextension. Brown–Fonseca's \(k=2\) sequence is
-\[
-0\to\operatorname{Sym}^2H^1(E_z)
-\to M_{z,w}^{(2)}
-\to\operatorname{Sym}^2H^1(E_w)(-1)\to0.
-\]
-Since \(\det\mathbb H=\mathbf Z(-1)\), we have
-\(\mathbb V_{\rm ad}=\operatorname{Sym}^2\mathbb H(1)\). Twisting the sequence by \((1)\) gives
-\[
-0\to\mathbb V_{{\rm ad},z}
-\to M_{z,w}^{(2)}(1)
-\to\mathbb V_{{\rm ad},w}(-1)\to0.
-\]
-Thus the known modular biextension has exactly the first two adjoint Tate grades required by the Kummer filtration. The proposed second-derived object adds the third grade \(\mathbb V_{\rm ad}(-2)\).
-
-This is a **graded compatibility**, not yet an isomorphism of extensions: equality of the first extension class and compatibility of the new second extension class still have to be proved. The explicit rank-nine flat connection, its integral monodromy, and its Tate-graded coefficient are now constructed; the remaining global step is to realize it as the Hecke-projected relative cohomology of the isogeny-decorated CM-pair groupoid and prove its arithmetic height identity.
+This closes the **local integral monodromy/lattice issue**: the stable lattice is the adjoint divided-power lattice, and the naive jet lattice has index \(2\). It does not yet construct the global Hecke-equivariant morphism from the modular relative-cohomology object to this rank-nine connection, nor prove the arithmetic height identity.
 
