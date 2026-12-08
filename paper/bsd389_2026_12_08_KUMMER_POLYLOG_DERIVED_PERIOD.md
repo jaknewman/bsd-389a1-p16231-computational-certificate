@@ -713,3 +713,41 @@ For rational \(u>0\), \(y\in\mathbf Q\cap(0,1)\). Hence the archimedean term is 
 
 **What this closes:** the archimedean scalar coefficient has an explicit weight-three multiple-polylogarithm expression and an explicit motivic iterated-integral representative. **What it does not close:** the map from this mixed-Tate coefficient into the adjoint modular biextension, its finite integral realizations, and the global Néron–Tate determinant identity.
 
+
+
+## 11. Rationality of the cross-ratio for the fixed CM field \(K=\mathbf Q(\sqrt{-11})\)
+
+For two distinct CM representatives attached to the same order of discriminant \(-11\), write
+\[
+z=\frac{-b+\sqrt{-11}}{2a},\qquad
+w=\frac{-b'+\sqrt{-11}}{2a'},
+\]
+where \(b^2-4ac=b'^2-4a'c'=-11\). Then
+\[
+\operatorname{Im}(z)=\frac{\sqrt{11}}{2a},\qquad
+\operatorname{Im}(w)=\frac{\sqrt{11}}{2a'},
+\]
+and a direct calculation gives
+\[
+|z-w|^2
+=
+\frac{(ab'-a'b)^2+11(a-a')^2}{4a^2a'^2}.
+\]
+Consequently the pair parameter is
+\[
+\boxed{\quad
+u(z,w)
+=\frac{|z-w|^2}{4\operatorname{Im}(z)\operatorname{Im}(w)}
+=
+\frac{(ab'-a'b)^2+11(a-a')^2}{44aa'}
+\in\mathbf Q_{>0}.
+\quad}
+\]
+It is positive precisely when the two representatives are distinct. Therefore
+\[
+x=(1+u)^{-1}\in\mathbf Q\cap(0,1),
+\qquad
+y=u/(1+u)\in\mathbf Q\cap(0,1).
+\]
+The classical trilogarithm formula in §10 is thus evaluated at a rational argument for every pair in the same-\(K\) groupoid. The archimedean coefficient is genuinely a motivic-polylogarithm period over \(\mathbf Q\), not merely a real-analytic function of an arbitrary transcendental distance.
+
