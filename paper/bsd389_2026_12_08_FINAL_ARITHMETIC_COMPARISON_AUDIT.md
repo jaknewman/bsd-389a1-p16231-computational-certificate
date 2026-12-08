@@ -283,3 +283,14 @@ takes the invariant form \(-\operatorname{tr}(XY)\) exactly to \(\delta_U\). The
 \]
 The full matrix comparison is reduced to one scalar. The required scalar is \(\operatorname{Reg}_{\mathbf Q}(E)\); the remaining proof is to construct the integral Hecke-projected derived class and establish the scalar's exact normalization. The interval for \(\Xi_E\) then forces equality if \(1600\Xi_E\in\mathbf Z\) is proved. That integrality is still open.
 
+
+
+## 9. Status against Monroe v15
+
+The current public Version 15 of Monroe's paper still labels the closed trilogarithmic form of \(g_2\) as a numerical identification (checked to 12 digits), while Conjecture 17.4(a) remains open pending exact kernel normalization/regularization and Question 17.5 remains open. The differential-equation integration in the Kummer note now gives an exact proof of the classical formula
+\[
+g_2(u)=\frac16G^3+\zeta(2)G+G\operatorname{Li}_2(y)+2\operatorname{Li}_3(y)-2\zeta(3),
+\quad G=-\log y,\quad y=u/(1+u).
+\]
+This closes that specific archimedean closed-form identification. It does **not** close the exact regularization of the full Rankin–Selberg kernel or the global arithmetic intersection identity.
+
