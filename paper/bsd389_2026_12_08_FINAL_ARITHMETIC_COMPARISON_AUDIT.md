@@ -179,3 +179,59 @@ Consequently the arithmetic comparison is not yet proved, and BSD must not be de
 - S. Monroe, Version 15 (3 Dec 2026), §§11.1–11.3, 17.3–17.5, 18.6: https://www.academia.edu/182814262/Explicit_Kolyvagin_classes_and_the_anticyclotomic_Selmer_module_of_the_rank_two_curve_389a1_at_p_5
 - T. Du, *Modularity of Heegner Cycles and Arithmetic Inner Products on Kuga–Sato Varieties*, arXiv:2611.31153v1 (23 Nov 2026): https://arxiv.org/abs/2611.31153
 - Existing project note: \`bsd389_2026_12_07_PAIR_DEPENDENT_RELATIVE_TRACE_MAP.md\`.
+
+
+## 5. Pairwise Kummer symbol and exact local/archimedean matching (8 Dec update)
+
+The new Kummer calculation gives a closed classical-polylogarithm expression:
+\[
+g_2(u)=\frac16G^3+\zeta(2)G+G\operatorname{Li}_2(y)
++2\operatorname{Li}_3(y)-2\zeta(3),
+\quad
+G=-\log y,\quad y=\frac{u}{1+u}.
+\]
+For Monroe's indefinite pair \(\gamma\), Theorem 18.2 gives
+\[
+N(\xi_\gamma)=389n,\quad
+N(\eta_\gamma)-N(\xi_\gamma)=11m,\quad
+u_\gamma=\frac{N(\xi_\gamma)}{11m}.
+\]
+Consequently
+\[
+y_\gamma=\frac{N(\xi_\gamma)}{N(\eta_\gamma)}
+=\frac{389n}{11m+389n}\in\mathbf Q^\times.
+\]
+The same theorem gives the ideal
+\(\mathfrak a_\gamma=\xi_\gamma\mathfrak n^{-1}\) of norm \(n\), whose local valuations produce Monroe's exact quadratic profile \(\lambda(\gamma)\). The first-order product formula is therefore
+\[
+g_0(u_\gamma)=\log\frac{N(\eta_\gamma)}{N(\xi_\gamma)}
+=-\log y_\gamma=-\sum_p v_p(y_\gamma)\log p.
+\]
+Thus the rational Kummer argument and the finite ideal are attached to the same decorated pair.
+
+For inert \(q\), the indefinite and definite local second moments obey
+\[
+\lambda_q=(4m_q^2-1)\log^2q=\ell_q^2-\log^2q,
+\qquad
+\kappa_q=(4m_q^2-3)\log^2q=\ell_q^2-3\log^2q,
+\]
+so \(\kappa_q=\lambda_q-2\log^2q\). At \(11\), both are \(v_{11}(n)^2\log^2 11\). This is an exact local rank-defect identity; its interpretation as the two additional adjoint directions is plausible, but its identification with the normalized Whittaker factor is not yet proved.
+
+The pairwise archimedean-plus-mixed coefficient is now explicitly
+\[
+G_\gamma^3+6G_\gamma\operatorname{Li}_2(y_\gamma)
++12\operatorname{Li}_3(y_\gamma)-12\zeta(3)
++3\bigl(\gamma_E^2+3\zeta(2)+\lambda(\gamma)\bigr)G_\gamma,
+\quad G_\gamma=-\log y_\gamma.
+\]
+No unevaluated archimedean integral remains.
+
+The trace-splitting audit also identifies a canonical index \(2\):
+\(\mathbf ZI+\mathfrak{sl}(\mathcal O_K)\) has index \(2\) in
+\(\operatorname{End}_{\mathbf Z}(\mathcal O_K)\), because
+\(\operatorname{tr}(I)=2\). This is the integral source of the half-trace in \(\Phi_\gamma\), and must be combined with the index-two divided-power Kummer lattice before fixing the final determinant normalization.
+
+**Updated status:** the pairwise scalar Kummer period, rational argument, ideal-theoretic local second moments, and the two index-two lattice defects are now explicit. The only remaining mathematical statement is still the Hecke-equivariant global determinant identity identifying the sum of these pairwise classes with \(\lambda_{\rm NT,U}\circ\delta_U\), together with the exact analytic normalization in Monroe's Conjecture 17.4(a). This remains open; it is not a consequence of the local formulas or of the interval for \(\Xi_E\).
+
+See bsd389_2026_12_08_KUMMER_POLYLOG_DERIVED_PERIOD.md, §§8–14, for the detailed derivations.
+
