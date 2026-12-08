@@ -157,7 +157,7 @@ N_{\rm jet}=
 0&0&0
 \end{pmatrix}.
 \]
-They are conjugate over \(\mathbf Q\), but the diagonal conjugation uses a factor \(2\); it is not unimodular for the naive symmetric-square lattice. Thus the rational representation is exactly adjoint, while the integral identification requires the divided-power lattice and an explicit index-\(2\) audit. On determinant lines this changes the lattice covolume by a factor \(2^2\).
+They are conjugate over \(\mathbf Q\), but the diagonal conjugation uses a factor \(2\); it is not unimodular for the naive symmetric-square lattice. Thus the rational representation is exactly adjoint, while the integral identification requires the divided-power lattice and an explicit index-\(2\) audit. On determinant lines this changes the lattice covolume by a factor \(2\); the determinant of a bilinear form changes by \(2^2\).
 
 This factor must be compared with the integral relative-trace defect and with the \(40^2=1600\) modular projection. It must not be silently absorbed into either normalization. The divided-power convention is the one compatible with the target \(\Gamma^2U\) and its form \(\delta_U\).
 
