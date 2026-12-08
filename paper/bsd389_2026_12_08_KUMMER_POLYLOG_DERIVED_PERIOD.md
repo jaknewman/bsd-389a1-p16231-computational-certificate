@@ -314,7 +314,18 @@ identifies the adjoint representation with the symmetric-square representation. 
 \]
 is therefore the correct rational carrier for the adjoint Kummer jet. The Kummer 2-jet is not an unrelated scalar gadget: it is the unipotent adjoint/symmetric-square representation of the rank-two Kummer extension, in a basis adapted to its filtration.
 
-The integral comparison is subtler than the rational representation identity. The jet basis and the ordinary symmetric-square basis are conjugate by a diagonal matrix of determinant \(1/2\). The divided-power lattice must be used to compare with \(\Gamma^2U\), and the index \(2\) must be combined with the exact relative-trace defect \(\mathfrak d_{S,\gamma}\) before making any claim about the final modular denominator.
+The integral comparison is subtler than the rational representation identity. In a filtration basis \(e_0,e_1\), the jet lattice can be written (up to reversing the filtration) as
+\[
+J^2=\mathbf Z e_0^2\oplus\mathbf Z(e_0e_1)\oplus
+\mathbf Z(e_1^2/2),
+\]
+whereas
+\[
+\Gamma^2L
+=\mathbf Z(e_0^2/2)\oplus\mathbf Z(e_0e_1)\oplus
+\mathbf Z(e_1^2/2).
+\]
+Thus \(J^2\subset\Gamma^2L\) has index \(2\). Equivalently, the jet basis and the ordinary symmetric-square basis are conjugate by a diagonal matrix of determinant \(1/2\). The divided-power lattice must be used to compare with \(\Gamma^2U\), and the index \(2\) must be combined with the exact relative-trace defect \(\mathfrak d_{S,\gamma}\) before making any claim about the final modular denominator.
 
 At finite \(q\), the lattice \(\Lambda_{S,\gamma}\) gives the canonical adjoint Schwartz function. Its zero-jet volume is already exactly the determinant norm of \(\mathcal C_{S,\gamma}^{\bullet}\). The remaining map is the pullback of this three-dimensional adjoint test function to the one-dimensional Kummer orbit coordinate; its higher logarithmic moments must then give the Gross coefficients. This is the precise local arithmetic Siegel–Weil comparison.
 
