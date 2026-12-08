@@ -266,7 +266,7 @@ The already established relative-trace calculation gives
 For each prime \(q\), normalize Haar measure by
 \(\operatorname{vol}(\Lambda_K\otimes\mathbf Z_q)=1\), and take the canonical local test function to be the characteristic function of the image lattice:
 \[
-\Phi_{S,\gamma,q}
+\varphi_{S,\gamma,q}
 =\mathbf 1_{\Lambda_{S,\gamma}\otimes\mathbf Z_q}.
 \]
 Then
