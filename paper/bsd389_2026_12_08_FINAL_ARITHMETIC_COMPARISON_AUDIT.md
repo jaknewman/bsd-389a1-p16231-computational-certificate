@@ -269,3 +269,17 @@ The invariant trace-form Gram determinant is \(2\) in the divided-power adjoint 
 \]
 So the Kummer index-two lattice is essential for integral monodromy, but it does not automatically introduce a factor \(4\) into the pulled-back rank-three determinant. The modular denominator should not be changed from \(1600\) to \(6400\) by this lattice change alone. The remaining integrality statement is \(1600\Xi_E\in\mathbf Z\), which is still not proved.
 
+
+
+## 8. Rational shape of the BSD pairing is now forced
+
+The integral adjoint identification
+\[
+\Gamma^2U\simeq\mathfrak{sl}(U)\otimes\det U
+\]
+takes the invariant form \(-\operatorname{tr}(XY)\) exactly to \(\delta_U\). The \(3\)-dimensional \(\operatorname{Sym}^2\) representation of \(\operatorname{SL}_2\) is irreducible, so its invariant symmetric bilinear form is unique up to scalar. Hence a basis-independent Hecke-equivariant global arithmetic pairing on this determinant module must be
+\[
+\mathcal H_{\rm ar}=c_E\,\delta_U.
+\]
+The full matrix comparison is reduced to one scalar. The required scalar is \(\operatorname{Reg}_{\mathbf Q}(E)\); the remaining proof is to construct the integral Hecke-projected derived class and establish the scalar's exact normalization. The interval for \(\Xi_E\) then forces equality if \(1600\Xi_E\in\mathbf Z\) is proved. That integrality is still open.
+
