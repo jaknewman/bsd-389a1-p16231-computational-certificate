@@ -227,3 +227,32 @@ This is a more concrete arithmetic-geometric construction than the earlier abstr
 - Existing project notes:
   - bsd389_2026_12_07_PAIR_DEPENDENT_RELATIVE_TRACE_MAP.md
   - bsd389_2026_12_08_FINAL_ARITHMETIC_COMPARISON_AUDIT.md
+
+
+## 8. Correction and refinement — second-derived, not first-order, Green term
+
+The boxed local-seesaw identity proposed in §4 is a target to test, **not an established identity**, and should not be used as if Liu's first Whittaker derivative were already Monroe's \(g_2\).
+
+The distinction is now explicit. The ordinary weight-four higher Green kernel is
+\[
+Q_1^{(\infty)}(1+2u)
+=\left(u+\frac12\right)g_0(u)-1,
+\]
+which has only logarithmic growth as \(u\to0^+\). Monroe's Green-coordinate formula instead gives
+\[
+g_2(u)\sim\frac16\log^3(1+u^{-1}).
+\]
+Thus the ordinary \(b=1\) adjoint height is only the first layer; it cannot by itself be the required second-derived archimedean term.
+
+The exact replacement is the length-three Kummer period on
+\(\mathbf P^1\setminus\{0,1,-u,\infty\}\), constructed in
+bsd389_2026_12_08_KUMMER_POLYLOG_DERIVED_PERIOD.md:
+\[
+g_2(u)
+=\frac12\left.\frac{d^2}{ds^2}
+\int_0^1
+\left(\frac{t(u+t)}{u(1-t)}\right)^s
+\frac{dt}{u+t}\right|_{s=0}
+-\zeta(2)g_0(u).
+\]
+The remaining comparison is the lift of this second jet to the adjoint graph-cycle motive and its finite determinant complexes. Liu's theorem supplies the canonical first-order adjoint Green height; Brown–Fonseca's biextension framework supplies the motivic first layer; neither alone supplies this second-derived extension.
