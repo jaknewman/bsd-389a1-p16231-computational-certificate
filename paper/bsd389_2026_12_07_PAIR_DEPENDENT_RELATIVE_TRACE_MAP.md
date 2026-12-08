@@ -369,7 +369,24 @@ The invariant trace-form Gram determinant is \(2\) in the divided-power adjoint 
 8\left(\frac1{242}\right)^2
 =\frac2{121^2}.
 \]
-So the index-two change of basis does **not** create an extra factor \(4\) in this rank-three pulled-back determinant. The lattice index remains essential for integral monodromy and for the determinant line, but it must be paired with the transformed relative-trace map. In particular, one must not automatically replace the modular denominator \(1600\) by \(6400\).
+So the index-two change of basis does **not** create an extra factor \(4\) in this rank-three pulled-back determinant. The lattice index remains essential for integral monodromy and for the determinant line, but it must be paired with the transformed relative-trace map. In particular, one must not automatically replace the modular denominator \(1600\) by \(6400\). In particular, relative to the jet basis \(J^2\),
+\[
+|\det\Phi_\gamma|_{J^2}
+=\frac{\mathfrak d_{S,\gamma}}{242m^3},
+\qquad
+\det(G_{\rm ad}|_{J^2})=8,
+\]
+and the exact pulled-back Gram determinant is
+\[
+\boxed{\quad
+\det(\Phi_\gamma^*G_{\rm ad})
+=
+8\left(\frac{\mathfrak d_{S,\gamma}}{242m^3}\right)^2
+=
+2\left(\frac{\mathfrak d_{S,\gamma}}{121m^3}\right)^2.
+\quad}
+\]
+
 
 
 
