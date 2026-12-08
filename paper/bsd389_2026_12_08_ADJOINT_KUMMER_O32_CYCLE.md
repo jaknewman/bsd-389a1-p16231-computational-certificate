@@ -251,9 +251,13 @@ The construction now provides:
 5. An existing arithmetic Siegel–Weil theorem evaluating the arithmetic
    degree of each associated top-degree cycle.
 
-The construction deliberately keeps the newform \(f\) on the split
-\(\operatorname{SO}(L)\simeq\operatorname{PGL}_2\) modular source. It does
-not transfer \(f\) to any division quaternion algebra.
+The automorphic projector for the newform \(f\) remains on the original
+split \(\operatorname{PGL}_2\) modular source; this construction does
+not transfer \(f\) to any division quaternion algebra. No Shimura
+embedding of that modular curve into \(\operatorname{Sh}(\operatorname{SO}(W_U))\)
+is asserted here. The required relative theta/Hecke correspondence
+between the split modular source and the O(3,2) arithmetic cycles is
+part of the single comparison theorem below.
 
 The one remaining theorem is now sharply formulated: prove that the
 weighted \(f\otimes f\)-projection of these pair-indexed arithmetic
