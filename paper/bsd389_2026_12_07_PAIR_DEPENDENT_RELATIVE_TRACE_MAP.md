@@ -390,3 +390,65 @@ and the exact pulled-back Gram determinant is
 
 
 
+
+
+## 8. Integral adjoint identification and one-dimensionality of the global comparison
+
+The rank-two adjoint identification is integral, not merely rational. For
+\(L=\mathbf Z e_1\oplus\mathbf Z e_2\), let
+\[
+f_0=\gamma_2(e_1),\quad f_1=e_1e_2,\quad f_2=\gamma_2(e_2),
+\qquad \delta=e_1\wedge e_2.
+\]
+The map
+\[
+\Gamma^2L\longrightarrow\mathfrak{sl}(L)\otimes\det L
+\]
+given by
+\[
+f_0\mapsto -E_{12}\otimes\delta,\qquad
+f_1\mapsto
+\begin{pmatrix}1&0\\0&-1\end{pmatrix}\otimes\delta,\qquad
+f_2\mapsto E_{21}\otimes\delta
+\]
+is an integral equivariant isomorphism. The raising operator sends
+\(f_1\mapsto2f_0,\ f_2\mapsto f_1\), exactly matching
+\(\operatorname{ad}(E_{12})\) on the displayed basis. Moreover, the invariant form
+\(-\operatorname{tr}(XY)\) pulls back to \(\delta_L\). In the ordered basis
+\((f_0,f_1,f_2)\), both have Gram matrix
+\[
+\begin{pmatrix}
+0&0&1\\
+0&-2&0\\
+1&0&0
+\end{pmatrix}.
+\]
+
+Using the fixed integral frame
+\(\varphi:\mathcal O_K\to U\), the split adjoint module
+\(\mathfrak{sl}(K)\) is therefore identified with the BSD determinant module
+\(\Gamma^2U\), and its trace form is exactly \(\delta_U\). This does not make
+\(\Phi_\gamma\) an isometry from the definite quaternion norm; it identifies
+the *pulled-back relative-trace form* with the correct adjoint form.
+
+There is also a representation-theoretic reduction. The \(3\)-dimensional
+\(\operatorname{Sym}^2\) representation of \(\operatorname{SL}_2\) is
+irreducible, and its invariant symmetric bilinear form is unique up to scalar.
+Consequently, any basis-independent, Hecke-equivariant global arithmetic
+pairing on \(\Gamma^2U\) with values in \((\det U)^{\otimes2}\) must have the
+form
+\[
+\boxed{\quad
+\mathcal H_{\rm ar}=c_E\,\delta_U.
+\quad}
+\]
+The BSD comparison is therefore reduced to determining the single scalar
+\(c_E\), rather than proving three independent matrix-entry identities. The
+required scalar is
+\[
+c_E=\operatorname{Reg}_{\mathbf Q}(E).
+\]
+The interval for \(\Xi_E\) and the \(1600\)-integrality criterion would force
+this scalar equality, but the integral Hecke-projected class establishing
+\(1600\Xi_E\in\mathbf Z\) has not yet been constructed.
+
