@@ -300,6 +300,25 @@ The Hecke sum is taken on the split modular source; the definite quaternionic pa
 
 The archimedean regulator of each coefficient is now exactly known: it is \(g_2(u)+\zeta(2)g_0(u)\), followed by the universal Gamma correction. The finite realizations are specified by the same Kummer connection and the relative-trace test functions.
 
+### Representation-theoretic identification
+
+For a rank-two object \(L\), the canonical identity
+\[
+\operatorname{End}^0(L)
+\simeq \operatorname{Sym}^2(L)\otimes(\det L)^{-1}
+\]
+identifies the adjoint representation with the symmetric-square representation. The pair-dependent relative-trace map already constructed in the project,
+\[
+\Phi_\gamma:B_S^0\xrightarrow{\sim}\mathfrak{sl}(K)
+=\operatorname{End}^0(K),
+\]
+is therefore the correct rational carrier for the adjoint Kummer jet. The Kummer 2-jet is not an unrelated scalar gadget: it is the unipotent adjoint/symmetric-square representation of the rank-two Kummer extension, in a basis adapted to its filtration.
+
+The integral comparison is subtler than the rational representation identity. The jet basis and the ordinary symmetric-square basis are conjugate by a diagonal matrix of determinant \(1/2\). The divided-power lattice must be used to compare with \(\Gamma^2U\), and the index \(2\) must be combined with the exact relative-trace defect \(\mathfrak d_{S,\gamma}\) before making any claim about the final modular denominator.
+
+At finite \(q\), the lattice \(\Lambda_{S,\gamma}\) gives the canonical adjoint Schwartz function. Its zero-jet volume is already exactly the determinant norm of \(\mathcal C_{S,\gamma}^{\bullet}\). The remaining map is the pullback of this three-dimensional adjoint test function to the one-dimensional Kummer orbit coordinate; its higher logarithmic moments must then give the Gross coefficients. This is the precise local arithmetic Siegel–Weil comparison.
+
+
 ## 6. The global identity that would finish the BSD comparison
 
 The single global theorem to establish is the Hecke-equivariant arithmetic comparison for the resulting derived class:
