@@ -751,3 +751,59 @@ y=u/(1+u)\in\mathbf Q\cap(0,1).
 \]
 The classical trilogarithm formula in §10 is thus evaluated at a rational argument for every pair in the same-\(K\) groupoid. The archimedean coefficient is genuinely a motivic-polylogarithm period over \(\mathbf Q\), not merely a real-analytic function of an arbitrary transcendental distance.
 
+
+
+## 12. Exact pairwise arithmetic argument of the trilogarithm
+
+The same-field pair parametrization in Monroe, Theorem 18.2, gives a stronger formula than rationality alone. For an indefinite pair \(\gamma\), Monroe constructs
+\[
+\xi_\gamma,\eta_\gamma\in\mathcal O_K,\qquad
+N(\xi_\gamma)=389\,n,\qquad
+N(\eta_\gamma)-N(\xi_\gamma)=11m,
+\]
+and proves
+\[
+u_\gamma=\sinh^2\!\left(\frac{d(\tau,\gamma\tau)}2\right)
+=\frac{N(\xi_\gamma)}{11m}
+=\frac{389n}{11m}.
+\]
+It follows that
+\[
+1+u_\gamma=\frac{N(\eta_\gamma)}{11m},
+\qquad
+\boxed{\quad
+y_\gamma:=\frac{u_\gamma}{1+u_\gamma}
+=\frac{N(\xi_\gamma)}{N(\eta_\gamma)}
+=\frac{389n}{11m+389n}\in\mathbf Q\cap(0,1).
+\quad}
+\]
+The exact classical formula from §10 is therefore
+\[
+g_2(u_\gamma)
+=
+\frac16\log^3\!\frac{N(\eta_\gamma)}{N(\xi_\gamma)}
++\zeta(2)\log\!\frac{N(\eta_\gamma)}{N(\xi_\gamma)}
++\log\!\frac{N(\eta_\gamma)}{N(\xi_\gamma)}
+ \operatorname{Li}_2\!\left(\frac{N(\xi_\gamma)}{N(\eta_\gamma)}\right)
++2\operatorname{Li}_3\!\left(\frac{N(\xi_\gamma)}{N(\eta_\gamma)}\right)
+-2\zeta(3).
+\]
+
+Moreover, Monroe's ideal
+\[
+\mathfrak a_\gamma=\xi_\gamma\mathfrak n^{-1},
+\qquad N(\mathfrak n)=389,\qquad N(\mathfrak a_\gamma)=n,
+\]
+is the exact source of the finite local data \(\lambda(\gamma)\): Theorem 18.2 proves that the split-prime differences and inert-prime Gross lengths in \(\lambda(\gamma)\) are the even second moments of the local factors attached to \(\mathfrak a_\gamma\). Thus the same decorated pair carries both:
+- the archimedean rational argument \(y_\gamma=N(\xi_\gamma)/N(\eta_\gamma)\);
+- the finite ideal \(\mathfrak a_\gamma\) and its exact local second-moment profile.
+
+The ordinary product formula for the rational number \(y_\gamma\) gives the exact first-order reciprocity
+\[
+g_0(u_\gamma)
+=\log\frac{N(\eta_\gamma)}{N(\xi_\gamma)}
+=-\log y_\gamma
+=-\sum_p v_p(y_\gamma)\log p.
+\]
+This is a genuine pairwise archimedean/finite compatibility, with no conjectural metric inserted. The remaining higher reciprocity is the second-jet statement: show that the full local quadratic profile \(\lambda(\gamma)\), together with the definite three-prime terms, is the finite realization of the same motivic trilogarithm and that the Hecke sum of these pairwise classes induces the Néron–Tate determinant.
+
