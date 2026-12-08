@@ -250,6 +250,38 @@ with the already computed defect
 \]
 and with the special \(11\)-adic convention preserved. This is a determinant-level comparison to prove, not an established quasi-isomorphism.
 
+### The zero-jet finite determinant comparison is already exact
+
+There is one finite part that does not need to remain conjectural. Put
+\[
+\Lambda_K=\operatorname{Bil}_0(\mathcal O_K,\mathbf Z),\qquad
+\Lambda_{S,\gamma}=\Theta^\flat_\gamma(R_S^0)\subset\Lambda_K.
+\]
+The already established relative-trace calculation gives
+\[
+[\Lambda_K:\Lambda_{S,\gamma}]
+=\mathfrak d_{S,\gamma}
+=\frac{(389d)^2I_\gamma}{\operatorname{nrd}(\gamma)}.
+\]
+For each prime \(q\), normalize Haar measure by
+\(\operatorname{vol}(\Lambda_K\otimes\mathbf Z_q)=1\), and take the canonical local test function to be the characteristic function of the image lattice:
+\[
+\Phi_{S,\gamma,q}
+=\mathbf 1_{\Lambda_{S,\gamma}\otimes\mathbf Z_q}.
+\]
+Then
+\[
+\operatorname{vol}(\Phi_{S,\gamma,q})
+=q^{-v_q(\mathfrak d_{S,\gamma})},
+\qquad
+\operatorname{length}_{\mathbf Z_q}
+H^1(\mathcal C_{S,\gamma}^{\bullet})=v_q(\mathfrak d_{S,\gamma}).
+\]
+Thus the **zero-jet determinant norm** of the local Kummer test function agrees exactly with the determinant norm of the relative-trace complex. The ramified prime \(11\) remains inside \(\mathcal O_K\) and is not discarded.
+
+What remains at finite \(q\) is genuinely the higher-jet statement: prove that the first and second logarithmic derivatives of the normalized local Kummer zeta integral with this characteristic function give \(\ell_q,\kappa_q\), and that its full nearby-cycle profile is the centered Gross–Keating profile. The determinant/volume term itself is closed.
+
+
 A recent independent template is Bordignon–Hassan, *p-adic higher Green functions and heights on Shimura curves* (3 Dec 2026): their Theorem C computes local \(p\)-adic heights of weight-four Heegner cycles by \(p\)-adic higher Green functions. Their stated setup assumes two CM fields with coprime discriminants, whereas our pair uses two embeddings of the same \(K=\mathbf Q(\sqrt{-11})\); their theorem is therefore a template, not a direct application. The same-field derived extension is exactly what is needed here.
 
 ## 5. Gluing to the pair-dependent adjoint correspondence
