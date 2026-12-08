@@ -403,25 +403,37 @@ Thus \(J^2\subset\Gamma^2L\) has index \(2\). Equivalently, the jet basis and th
 At finite \(q\), the lattice \(\Lambda_{S,\gamma}\) gives the canonical adjoint Schwartz function. Its zero-jet volume is already exactly the determinant norm of \(\mathcal C_{S,\gamma}^{\bullet}\). The remaining map is the pullback of this three-dimensional adjoint test function to the one-dimensional Kummer orbit coordinate; its higher logarithmic moments must then give the Gross coefficients. This is the precise local arithmetic Siegel–Weil comparison.
 
 
-## 6. The single theorem to prove: derived adjoint–Kummer reciprocity
+## 6. The corrected global theorem: derived adjoint–Kummer reciprocity
 
-The preceding constructions point to one precise statement. For each decorated pair \((S,\gamma)\), let \(\mathscr B_{S,\gamma}\) be the first-order modular biextension with adjoint coefficient \(\operatorname{End}^0(\mathbb H)\). Its second Yoneda jet, taken with the divided-power lattice, should satisfy
+The Kummer connection is not the whole modular biextension. The type-correct target is the second-derived adjoint object
+\[
+\mathscr B^{[2]}_{\rm ad}
+\]
+together with a Hecke-equivariant comparison
 \[
 \boxed{\quad
-\mathscr B_{S,\gamma}^{[2]}
-\ \simeq\
-\Phi_\gamma^{*}\mathcal U_{u(S,\gamma)}^{(2)}
+\kappa^{[2]}:
+\mathbb V_{\rm ad}\otimes c^*\mathcal U^{(2)}
+\longrightarrow
+\mathscr B^{[2]}_{\rm ad},
 \quad}
 \]
-as a filtered derived object with Betti, de Rham, and integral realizations. Here the right side is the length-three Kummer connection on the four-punctured line, and \(\Phi_\gamma\) is the pair-dependent relative-trace correspondence.
+where
+\[
+\mathbb V_{\rm ad}
+=\operatorname{End}_{\operatorname{tr}=0}(\mathbb H)
+\simeq \operatorname{Sym}^2(\mathbb H)\otimes(\det\mathbb H)^{-1},
+\qquad \mathbb H=R^1\pi_*\mathbf Q,
+\]
+and \(c:\mathscr P_{\rm CM}\to\mathcal M_{0,4}\) is the cross-ratio map \(c(S,\gamma)=-u(S,\gamma)\). The relative-trace map \(\Phi_\gamma\) identifies the adjoint coefficient fibre with \(\mathfrak{sl}(K)\); it is not the base pullback. The Tate twists and divided-power lattice are fixed by the Betti/de Rham comparison.
 
-The statement has three compatible realizations, not three unrelated tasks:
+The morphism must have three compatible realizations:
 
-1. **At infinity:** the single-valued period of the second jet is \(g_2(u)+\zeta(2)g_0(u)\); the Gamma normalization subtracts \(\zeta(2)g_0(u)\).
-2. **At finite \(q\):** the nearby-cycle determinant of the same integral object is \(\mathcal C_{S,\gamma}^{\bullet}\), and the first two logarithmic jets of its local Whittaker/Kummer integral are \(\ell_q,\kappa_q\). The zero-jet determinant volume has already been checked exactly.
+1. **At infinity:** its contracted single-valued period is \(g_2(u)+\zeta(2)g_0(u)\), with the Gamma-class correction giving \(g_2(u)\).
+2. **At finite \(q\):** its nearby-cycle determinant is \(\mathcal C_{S,\gamma}^{\bullet}\); the zero-jet lattice volume is already exact, while the first two normalized Whittaker/Kummer jets must give \(\ell_q,\kappa_q\).
 3. **Globally:** the Hecke-equivariant sum over the isogeny-decorated pair groupoid, projected on the split modular source to \(f\otimes f\), has arithmetic height \(\lambda_{\rm NT,U}\circ\delta_U\).
 
-Brown–Fonseca's biextension is the first-order motivic layer; their paper explicitly identifies the full matrix-valued Green function, rather than only its central scalar entry, as the relevant object for tensor-product \(L\)-values. The new assertion here is the second Yoneda jet and its integral relative-trace comparison. Bordignon–Hassan supply a \(p\)-adic height formula for the first weight-four Heegner-cycle layer, but their stated coprime-discriminant hypothesis excludes the same-\(K\) pair used here. The derived same-field extension is therefore essential.
+This is a proposed morphism, not a constructed one. Its existence, integral descent, and height identity are precisely the remaining theorem. Section 8 explains why the adjoint coefficient cannot be omitted.
 
 ## 7. The global identity that would finish the BSD comparison
 
