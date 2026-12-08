@@ -535,3 +535,67 @@ Thus the new object must be a genuine second-derived extension of the adjoint co
 
 **Status of this correction:** the rank, base, and coefficient types are now consistent. The Kummer period, the cross-ratio map, and the rational adjoint fibre map are explicit. The derived morphism \(\kappa^{[2]}\), its integral descent, and its global height identity remain to be constructed and proved. This replaces the over-strong direct-isomorphism wording in §6; it does not claim BSD is closed.
 
+
+
+## 9. Explicit integral adjoint–Kummer coefficient connection
+
+The corrected coefficient object in §8 can be constructed explicitly at the level of integral flat connections. Let
+\[
+\mathbb L_{\rm ad,\mathbf Z}
+=\operatorname{End}_{\operatorname{tr}=0}(\mathbb H_{\mathbf Z}),
+\qquad
+\mathbb H_{\mathbf Z}=R^1\pi_*\mathbf Z,
+\]
+with its Gauss–Manin connection \(\nabla_{\rm ad}\) and invariant trace pairing. On the universal four-punctured line use
+\[
+\omega_u=d\log r_u,\qquad
+N=\begin{pmatrix}0&1&0\\0&0&1\\0&0&0\end{pmatrix}.
+\]
+The rank-three Kummer jet has connection \(d-N\omega_u\). Its monodromies around \(0,-u,1,\infty\) are respectively
+\[
+\exp(2\pi iN),\quad \exp(2\pi iN),\quad
+\exp(-2\pi iN),\quad \exp(-2\pi iN),
+\]
+up to the chosen orientation of the small loops. Since \(N\) is integral nilpotent, these matrices preserve the standard rank-three lattice.
+
+On the product of the modular base with the universal four-punctured line, define the rank-nine connection
+\[
+\boxed{\quad
+\nabla_{\rm ad-K}
+=
+\nabla_{\rm ad}\otimes I_3-I_3\otimes N\,\omega_u.
+\quad}
+\]
+It is flat: \(\nabla_{\rm ad}^2=0\), \(d\omega_u=0\), and the two tensor factors commute. Its integral lattice is
+\(\mathbb L_{\rm ad,\mathbf Z}\otimes\mathbf Z^3\). The trace pairing on the adjoint factor is preserved.
+
+Equip the Kummer factor with its standard three-step Tate weight filtration, with graded pieces
+\[
+\operatorname{gr}^W\mathcal U^{(2)}
+\simeq \mathbf Z(0)\oplus\mathbf Z(-1)\oplus\mathbf Z(-2).
+\]
+The resulting adjoint coefficient has graded pieces
+\[
+\mathbb V_{\rm ad},\quad
+\mathbb V_{\rm ad}(-1),\quad
+\mathbb V_{\rm ad}(-2).
+\]
+This is the correct rank-nine coefficient type for a second-derived adjoint object.
+
+There is a useful exact compatibility with the first modular biextension. Brown–Fonseca's \(k=2\) sequence is
+\[
+0\to\operatorname{Sym}^2H^1(E_z)
+\to M_{z,w}^{(2)}
+\to\operatorname{Sym}^2H^1(E_w)(-1)\to0.
+\]
+Since \(\det\mathbb H=\mathbf Z(-1)\), we have
+\(\mathbb V_{\rm ad}=\operatorname{Sym}^2\mathbb H(1)\). Twisting the sequence by \((1)\) gives
+\[
+0\to\mathbb V_{{\rm ad},z}
+\to M_{z,w}^{(2)}(1)
+\to\mathbb V_{{\rm ad},w}(-1)\to0.
+\]
+Thus the known modular biextension has exactly the first two adjoint Tate grades required by the Kummer filtration. The proposed second-derived object adds the third grade \(\mathbb V_{\rm ad}(-2)\).
+
+This is a **graded compatibility**, not yet an isomorphism of extensions: equality of the first extension class and compatibility of the new second extension class still have to be proved. The explicit rank-nine flat connection, its integral monodromy, and its Tate-graded coefficient are now constructed; the remaining global step is to realize it as the Hecke-projected relative cohomology of the isogeny-decorated CM-pair groupoid and prove its arithmetic height identity.
+
