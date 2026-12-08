@@ -245,6 +245,15 @@ while at the ramified prime \(11\),
 \]
 The \(-3\) term at inert primes and its absence at \(11\) must come from the normalized local section/Gamma factor; it must not be inserted by hand.
 
+There is a useful structural diagnostic:
+\[
+\kappa_q=\ell_q^2-3\log^2q
+\quad(q\ \text{inert}),\qquad
+\kappa_{11}=\ell_{11}^2.
+\]
+The inert correction is exactly \(-\dim\mathfrak{sl}_2\cdot\log^2q\). This points to the normalization of the rank-three adjoint local factor; the ramified \(11\)-factor has a different normalization. It is a testable explanation of the \(-3\), not yet a proof of the local moment identity.
+
+
 The four punctures of \(U_u\) collide in the special fibre precisely at primes dividing the cross-ratio discriminant \(u(u+1)\). The nearby-cycle complex of the integral Kummer connection is therefore the natural place to retain the full centered Gross–Keating profile, rather than only its scalar Euler characteristic.
 
 The exact finite comparison still required is:
