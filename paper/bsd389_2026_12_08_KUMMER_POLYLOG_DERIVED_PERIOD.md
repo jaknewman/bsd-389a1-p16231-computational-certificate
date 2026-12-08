@@ -886,7 +886,7 @@ Thus the passage from the indefinite pair to a definite three-prime neighbour ch
 
 
 
-## 14. The two index-two defects are the same trace-splitting obstruction
+## 14. Two index-two defects: trace splitting and divided powers
 
 There is a second, independent-looking occurrence of the factor \(2\) in the relative-trace construction. Let
 \[
@@ -913,7 +913,7 @@ This is exactly the denominator appearing in the pair-dependent relative-trace m
 \Phi_\gamma(x)=T_{\gamma,x}
 -\frac12\operatorname{tr}(T_{\gamma,x})I.
 \]
-The Kummer jet has the matching index-two defect: its rational Jordan basis is an index-two sublattice of the stable adjoint divided-power lattice (§9). Both arise from splitting a rank-two endomorphism object into its scalar and trace-zero parts.
+The Kummer jet has the matching index-two defect: its rational Jordan basis is an index-two sublattice of the stable adjoint divided-power lattice (§9). They are structurally linked by the adjoint identification of the symmetric-square and trace-zero endomorphism representations, but they are two distinct lattice maps; their determinant contributions must not be identified without the comparison morphism.
 
 The integral construction must therefore retain the **full endomorphism lattice \(A_K\)** until after the derived Kummer filtration and the relative-trace map have been combined. Splitting \(A_K=\mathbf ZI\oplus A_K^0\) first, or using the naive Kummer jet lattice first, loses the same parity information. The two index-two maps must be placed in one determinant diagram before deciding whether their contributions multiply, cancel, or are absorbed by the relative-trace defect \(\mathfrak d_{S,\gamma}\).
 
