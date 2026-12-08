@@ -161,15 +161,11 @@ They are conjugate over \(\mathbf Q\), but the diagonal conjugation uses a facto
 
 This factor must be compared with the integral relative-trace defect and with the \(40^2=1600\) modular projection. It must not be silently absorbed into either normalization. The divided-power convention is the one compatible with the target \(\Gamma^2U\) and its form \(\delta_U\).
 
-In the basis of \(\Gamma^2L\), the form \(\delta\) has determinant \(2\). Restricting it to the index-\(2\) jet lattice \(J^2\) changes the Gram determinant by \(2^2=4\). This is a normalization audit, not a new asserted denominator. Even if this factor \(4\) survives in the final scalar normalization, the existing interval gives
+In the basis of \(\Gamma^2L\), the form \(\delta\) has determinant \(2\); in the index-\(2\) jet lattice \(J^2\), its Gram determinant is \(8\). But the relative-trace map determinant simultaneously changes from \(1/121\) to \(1/242\) (the Smith-form calculation is in §7 of bsd389_2026_12_07_PAIR_DEPENDENT_RELATIVE_TRACE_MAP.md). Hence the pulled-back determinant is unchanged:
 \[
-6399.507244256641
-<
-6400\,\Xi_E
-<
-6400.487588663040,
+2(1/121)^2=8(1/242)^2.
 \]
-which contains only the integer \(6400\). Thus the interval still forces \(\Xi_E=1\) once the correct integral lattice statement is proved; what remains open is proving that integrality with the exact lattice, not numerical separation.
+The index \(2\) is essential for integral monodromy, but it does **not** automatically multiply the final rank-three determinant by \(4\). The modular projection denominator remains \(1600\) at this stage; what is still unproved is the integrality statement \(1600\,\Xi_E\in\mathbf Z\). The existing interval would then force \(1600\,\Xi_E=1600\), hence \(\Xi_E=1\).
 
 
 
