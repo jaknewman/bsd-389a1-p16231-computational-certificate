@@ -88,14 +88,15 @@ Assume both of the following statements, with the same integral and archimedean 
 
 **(A) Exact analytic kernel identity.** The fully regularized third derivative of the Rankin kernel equals the sum of Monroe's decorated-pair third-order coefficients, with the exact factor relating that kernel to \(L^{(3)}(E/K,1)\).
 
-**(B) Arithmetic determinant identity.** The pairwise derived arithmetic class exists independently of all \(L\)-values, is Hecke-equivariant and integral, has the finite determinant complexes and the Kummer/Green archimedean realization constructed in the project, and its projected height is
+**(B) Full arithmetic determinant identity.** The pairwise derived arithmetic class exists independently of all \(L\)-values, is Hecke-equivariant and integral, and has the finite determinant and archimedean Kummer/Green realizations with one common normalization. Its archimedean \(f\otimes f\) component is
 \[
-\mathcal H_{\mathrm{ar}}
+\mathcal H_{\mathrm{ar},\infty}
 =
-\lambda_{\mathrm{NT},U}\circ\delta_U.
+\lambda_{\mathrm{NT},U}\circ\delta_U,
 \]
+while its finite determinant is exactly the global Selmer/Tamagawa/torsion factor required in the BSD determinant line (in particular, it must account for the full Tate–Shafarevich contribution, not merely the finitely many certified primary parts).
 
-Then (A) identifies the analytic leading coefficient with the sum of pair coefficients; (B) identifies that same sum with the Néron–Tate determinant. The rank-one Gross–Zagier factor for \(E^D\), together with the exact regulator factor in §2, cancels the rank-one contribution and leaves the rank-two BSD leading-term identity for \(E/\mathbf Q\), with the standard period, Tamagawa, torsion, and Tate–Shafarevich factors.
+Then (A) identifies the analytic leading coefficient with the sum of pair coefficients; (B) identifies the same global determinant with the complete BSD arithmetic line. The rank-one Gross–Zagier factor for \(E^D\), together with the exact regulator factor in §2, separates the rank-one contribution and leaves the full rank-two BSD leading-term identity for \(E/\mathbf Q\).
 
 This proves that the proposed global theorem is sufficient. It does **not** prove (A) or (B).
 
@@ -143,7 +144,7 @@ Already established in the project:
 
 Still unproved:
 - the exact global regularization/normalization in (A);
-- the Hecke-equivariant integral derived morphism and arithmetic height identity in (B);
+- the Hecke-equivariant integral derived morphism in (B), including its full finite Selmer determinant and its archimedean height identity;
 - consequently, the equality \(c_E=\operatorname{Reg}_{\mathbf Q}(E)\) and the integrality \(1600\Xi_E\in\mathbf Z\).
 
 Monroe's Version 15 explicitly leaves the analytic part of Conjecture 17.4 open, states that its arithmetic part is equivalent to BSD for \(E/K\), and leaves Question 17.5—the construction of the arithmetic pairing—open. The new calculations in this repository close several ingredients of that question, but they do not establish the missing global morphism.
