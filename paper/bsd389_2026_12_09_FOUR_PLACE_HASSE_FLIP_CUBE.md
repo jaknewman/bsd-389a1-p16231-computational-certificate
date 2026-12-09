@@ -152,6 +152,8 @@ For the target BSD formula over Q, the integral Mordell–Weil decomposition has
 
 Literature boundary: Du's 2026 arithmetic theta-product/doubling theorem at arbitrary level supplies an exact ordinary two-theta arithmetic product identity, including Green and common-component corrections. Its explicit scalar height formula, however, is stated on a Jacobi newform line attached to a weight-two newform of root number -1. The target newform 389a1 has root number +1 and analytic rank 2, so that scalar theorem does not provide the required rank-two L''(E,1) comparison. It is a model for the two-dimensional faces of this cube, not a proof of the third-jet determinant theorem.
 
+There is an exact reason the ordinary arithmetic theta lift cannot solve the target. For E=389a1, the root number is +1 and L'(E,1)=0. Du's Theorem 1.6 is a first-derivative height formula on a Jacobi newform line with root number -1; moreover Corollary 9.32 states that when L'(G,1)=0, the height radical is the entire preimage of that line. Thus the ordinary Mordell–Weil theta lift of the 389a1 line vanishes and cannot see its rank-two subgroup. The object required here is genuinely a **second derived arithmetic theta lift** for the root-number +1 form: its real regulator must be L''(E,1)/2, while the K=Q(sqrt(-11)) direction is contracted by Q_D^vee. The four-place cube is the proposed geometric model for this derived, rather than ordinary, lift.
+
 Still to construct:
 - The edge correspondences F_{J,v} as actual integral derived correspondences, with their composition laws and signs.
 - The derived cubical totalization and its perfectness/integral determinant line.
