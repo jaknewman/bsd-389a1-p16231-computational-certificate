@@ -110,6 +110,10 @@ Proved:
 5. The pair-dependent relative-trace determinant and the primitive all-odd 1+1+1 coefficient.
 6. The exact archimedean function g2(u) and the exact local Gross jet weights.
 
+Also closed algebraically: R_S is an Eichler order of squarefree level 389 and is hereditary. The rank-eight spin bimodule M_S is a finite torsion-free left R_S-module, hence projective. Therefore tensoring a right R_S-complex with M_S introduces no higher Tor; once the pair-groupoid action exists, the derived Morita transfer is perfect and exact.
+
+For the target BSD formula over Q, the integral Mordell–Weil decomposition has index one and Sha(E/Q)[2^infinity]=0 is already certified. The twist's 2-primary Sha is an extra issue only if one wants the full BSD formula over K; the direct rank-two determinant target over Q does not require a separate twist-Sha comparison.
+
 Still to construct:
 - The edge correspondences F_{J,v} as actual integral derived correspondences, with their composition laws and signs.
 - The derived cubical totalization and its perfectness/integral determinant line.
