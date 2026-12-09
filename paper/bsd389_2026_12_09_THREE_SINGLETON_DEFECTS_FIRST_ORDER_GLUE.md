@@ -400,10 +400,10 @@ A precise target is a perfect complex C_{S,gamma}^{der} on the common multi-RZ q
 where K_S is the derived correspondence kernel obtained from M_S and the Segre-decorated pair structure. The finite derived object can be written more concretely. Let P_{m,n,S} be the finite set of isogeny-decorated CM pairs above, and let C_{q_i,gamma} be the perfect local RZ intersection complex retaining the two O_K-actions and gamma. Define
   C_{S,m,n}^{RZ} =
     direct_sum_{gamma in P_{m,n,S}}
-      (C_{q1,gamma} tensor^L C_{q2,gamma} tensor^L C_{q3,gamma})
-on the common multi-RZ quotient. Its Euler characteristic in the 1+1+1 graded piece is
+      (C_{q1,gamma} boxtimes^L C_{q2,gamma} boxtimes^L C_{q3,gamma})
+on the common multi-RZ quotient. Its arithmetic degree in the 1+1+1 graded piece is
   6 * sum_{gamma in P_{m,n,S}} product_{q in S} ell_q,
-with ell_q=2m_q log q in the inert primitive sector. The Segre decoration is retained in the direct-sum index, so this is not the unrefined Fourier coefficient that sums over all tuples with Gram matrix T_gamma.
+with ell_q=2m_q log q in the inert primitive sector; the underlying local complex has integral length m_q, and ell_q includes the arithmetic log-normalization. The Segre decoration is retained in the direct-sum index, so this is not the unrefined Fourier coefficient that sums over all tuples with Gram matrix T_gamma.
 
 The rank-eight bimodule M_S carries the centralizer action of R_S. The derived integral transfer is therefore naturally sought as
   K_{S,m,n}^{der} = M_S tensor^L_{R_S} C_{S,m,n}^{RZ},
