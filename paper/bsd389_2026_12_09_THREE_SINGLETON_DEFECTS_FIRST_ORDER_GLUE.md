@@ -446,6 +446,8 @@ The morphism must be integral, compatible with the determinant defect
   |det Phi_gamma|=(389d)^2 I_gamma/(121m^4),
 and functorial in the three RZ legs. The existing rank-eight bimodule gives the algebraic lattice kernel; the derived extension and its comparison with the Kummer/Selmer complex are not yet proved.
 
+**Model sign audit.** For the displayed minimal model [0,1,1,-2,0], the minimal discriminant is +389, not -389: c_4=112, c_6=-856 and (c_4^3-c_6^2)/1728=389. This agrees with LMFDB's 389a1 record. The auxiliary quaternion parameter j^2=-389d is a separate choice used to obtain the definite algebra B_S; it must not be identified with the sign of the elliptic discriminant.
+
 ## 12. The 2-primary audit required by the base-change descent
 
 The restriction-of-scalars lattice ambiguity is already closed for this curve:
