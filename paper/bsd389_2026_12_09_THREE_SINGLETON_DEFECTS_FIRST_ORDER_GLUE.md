@@ -521,7 +521,15 @@ The three local degree functionals then combine by tensor product of determinant
 
 What remains unproved is the comparison morphism from the Segre-decorated RZ/Morita object to these local Bloch–Kato determinant ratios, with compatibility under the two Hecke actions and the real Green realization. If that map exists with the calculated local sections, the Selmer triangle supplies the global target and there is no further abstract “gluing of determinant lines” to invent.
 
-## 18. The one remaining global theorem
+## 19. Scope audit of the new arithmetic Siegel–Weil input
+
+Xuanyou Li's Theorem 1.1.1 is a genuine local theorem for every odd residue characteristic and a nonsingular tuple of length m−1 in the opposite-Hasse special-endomorphism space. It therefore supplies the local derived-intersection identity at each odd q_i in our rank-five, four-vector setting. The same paper's semi-global Theorem 1.1.2 explicitly assumes a totally real field F with [F:Q]>1; it does not supply the global arithmetic degree formula over Q. Its local theorem also assumes p≠2. These scope conditions are explicit in the paper's statement and introduction.
+
+Accordingly, in this project Li's theorem is used only for the odd-prime local RZ legs. The global comparison over Q must come from the separate global determinant/Selmer construction of §17–18, and any q_i=2 term must be treated by a genuinely dyadic input or excluded by a proved reorganization of the coefficient. Neither the local theorem nor the semi-global theorem is silently promoted to the missing global rank-two BSD comparison.
+
+Reference: Xuanyou Li, arXiv:2610.31173, Theorems 1.1.1–1.1.2 and lines 131–159 of the introduction.
+
+## 20. The one remaining global theorem
 
 The target is the **primitive integral rank-two derived zeta element over Q**, not a separate full BSD formula for the twist. Let N_S^{der} be the full Segre-decorated RZ groupoid complex, with its commuting (O_0,S)-actions and composition correspondences; its fixed (m,n,S) graded piece is N_{S,m,n}^{RZ} of §12. Let M_S be the rank-eight Ribet spin bimodule.
 
