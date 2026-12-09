@@ -82,7 +82,7 @@ For every vertex J, let C_J be the corresponding (coherent or incoherent) RZ/ari
 The proposed global object is the homotopy totalization of this four-cube:
   C_cube = Tot( J |-> C_J,  J -> J union {v} |-> F_{J,v} ).
 
-The chain-level candidate is explicit. Write C_J for the perfect complex at vertex J, and F_{J,v}:C_J -> C_{J union {v}}[1] for the edge correspondence (the shift records one unit of arithmetic jet). Then set
+The chain-level candidate is explicit. Write C_J for the perfect complex at vertex J, and F_{J,v}:C_J -> C_{J union {v}} for the degree-zero edge chain map. Then set
   Tot(C_cube) = direct_sum_{J subset R} C_J[-|J|],
 with total differential
   d = d_int + sum_{v notin J} (-1)^{#{u in J:u<v}} F_{J,v}.
