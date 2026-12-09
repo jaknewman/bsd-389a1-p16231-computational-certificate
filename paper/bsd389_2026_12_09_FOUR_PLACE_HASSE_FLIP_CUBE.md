@@ -1,0 +1,106 @@
+# BSD 389a1 — the four-place Hasse-flip cube and derived arithmetic descent
+
+Date: 2026-12-09
+
+## 1. The finite/archimedean defect set is one four-place object
+
+Fix the primitive triple S={q1,q2,q3} of finite inert primes in K=Q(sqrt(-11)), and add the real place. Let
+  R = {q1,q2,q3,infinity}.
+Start with the incoherent quaternionic datum B_empty,v which is division at each qi and split at every other place, including infinity. Its total Brauer invariant is
+  sum_v inv_v(B_empty,v) = 3/2 = 1/2 mod Z,
+so it is not the localization of a global quaternion algebra.
+
+For each subset J of R, flip the local invariant at precisely the places in J. The resulting local datum has
+  sum_v inv_v(B_J,v) = (3+|J|)/2 mod Z.
+Therefore:
+  B_J is coherent (comes from a global quaternion algebra) iff |J| is odd;
+  B_J is incoherent iff |J| is even.
+
+This is the Boolean four-cube of local Hasse flips. It is not a metaphor: each vertex is a specified collection of local quaternion algebras, and each edge changes exactly one local Brauer invariant.
+
+## 2. The eight coherent vertices
+
+For odd J, the global ramification set is
+  Ram(B_J) = (S minus (J intersect S)) union {infinity if infinity is in J}.
+
+The vertices most directly used in the rank-two comparison are:
+
+| J | Global algebra | Real form |
+|---|---|---|
+| {q1} | B_1, ramified at q2,q3 | indefinite |
+| {q2} | B_2, ramified at q1,q3 | indefinite |
+| {q3} | B_3, ramified at q1,q2 | indefinite |
+| {infinity} | B_S, ramified at q1,q2,q3,infinity | definite |
+| {q1,q2,q3} | M_2(Q) | split |
+| {infinity,q1,q2} | definite algebra ramified at q3,infinity | definite |
+| {infinity,q1,q3} | definite algebra ramified at q2,infinity | definite |
+| {infinity,q2,q3} | definite algebra ramified at q1,infinity | definite |
+
+For each coherent vertex put
+  W_J = B_J^0 orthogonal-sum H,
+where H is a hyperbolic plane. If infinity is not in J, W_J has signature (3,2); if infinity is in J, W_J is positive definite of signature (5,0).
+
+The split vertex J=S is the SO(2,2) source X_0(389) x X_0(389), embedded as the stabilizer of a positive line in the split SO(3,2) Shimura variety. The three singleton vertices J={qi} are the coherent neighbours with one finite defect removed. The vertex J={infinity} is the compact inner group I_S=GSpin(W_S) that simultaneously uniformizes all three local RZ legs.
+
+## 3. Why the same compact inner group appears at all three primes
+
+Let B_S=(a,b) be the definite quaternion algebra ramified at S and infinity. Its norm form is
+  Nrd_B = <1,-a,-b,ab>.
+The positive-definite five-space
+  W_S = (B_S,Nrd_B) orthogonal-sum <1>
+has even Clifford algebra
+  C^+(W_S) ~= M_2(B_S).
+
+At qi, the special quasi-endomorphism space for the split coherent neighbour W_{qi} has the opposite-Hasse local form. In diagonal notation it is
+  W'_{qi} = <a,b,-ab,1,-1>,
+whereas
+  W_S,qi = <1,-a,-b,ab,1>.
+Both have the same square determinant and the same Hasse invariant
+  (a,b)_qi (-1,-1)_qi.
+Hence W_S,qi ~= W'_{qi} for every qi in S.
+
+Thus the three basic quasi-isogeny groups J_{b_i} are all identified with the localizations of one global group I_S=GSpin(W_S), up to the standard central similitude convention. The three RZ legs are not three unrelated inner forms: they are three local realizations of one compact-at-infinity global inner form.
+
+## 4. The cube explains the derivative partitions
+
+The third derivative of a product of local Whittaker factors decomposes by partitions of 3:
+  3, 2+1, 1+1+1.
+
+The four-place cube gives a geometric organization of these strata:
+
+- 1+1+1: the three finite edges q1,q2,q3 are all used once. This is the primitive triple term already computed exactly for S={7,13,19}.
+- 2+1: one finite edge carries a second-order local deformation/contact and another edge contributes a simple first jet. These are the two-parameter Gross sectors.
+- 3: one local edge contributes its full third jet. The one-finite-place terms contain the lambda_q and compact angular corrections.
+- The infinity edge carries the archimedean Green/Deligne jet. Its second coefficient is the exact trilogarithmic g2(u), and its normalization is coupled to the finite edge terms by the product rule.
+
+The cube therefore puts the finite Gross filtrations and the archimedean Green complex in a single combinatorial object. In particular, the g2 term is not an unrelated correction to be appended after the finite calculation: it is the real-place edge contribution in the same Hasse-flip diagram.
+
+## 5. The proposed derived totalization
+
+For every vertex J, let C_J be the corresponding (coherent or incoherent) RZ/arithmetic cycle complex. For every edge J -> J union {v}, let F_{J,v} be the specialization/Green correspondence changing the local invariant at v. At finite v=qi the correspondence is to be built from the rank-eight integral spin bimodule M_S and the local RZ intersection complex; at v=infinity it is the Deligne Green complex with the g2 jet.
+
+The proposed global object is the homotopy totalization of this four-cube:
+  C_cube = Tot( J |-> C_J,  J -> J union {v} |-> F_{J,v} ).
+
+The cubical differential is the alternating sum of the four edge maps. Its third graded determinant is expected to contain exactly the 3, 2+1 and 1+1+1 strata, with no arbitrary choice of coherent neighbour. The f tensor f projector remains on the split J=S source; the common inner group I_S controls the three finite uniformizations.
+
+The desired final map is then
+  det(e_{f tensor f} C_cube)  --->  det_{Z_p} C_f(E/Q,T_pE),
+with the integral Q_D^vee contraction on the rank-one anti-invariant free factor and the exact archimedean Green normalization. Its f tensor f pairing must be lambda_NT,U composed with delta_U, with scalar Reg_Q(E).
+
+## 6. What is proved and what is still conjectural
+
+Proved:
+1. The Brauer parity formula and the complete four-place vertex table.
+2. The three singleton coherent neighbours B_i, the compact vertex B_S, and the split SO(2,2) source.
+3. The finite local isometries W_S,qi ~= W'_{qi}, so the same I_S uniformizes all three RZ legs.
+4. The rank-eight Ribet bimodule is the integral spin module for C^+(W_S) ~= M_2(B_S), with centralizer R_S.
+5. The pair-dependent relative-trace determinant and the primitive all-odd 1+1+1 coefficient.
+6. The exact archimedean function g2(u) and the exact local Gross jet weights.
+
+Still to construct:
+- The edge correspondences F_{J,v} as actual integral derived correspondences, with their composition laws and signs.
+- The derived cubical totalization and its perfectness/integral determinant line.
+- The Hecke-equivariant f tensor f projection of this totalization and its comparison with the Bloch–Kato Selmer determinant.
+
+This is a concrete formulation of the single global recollement theorem. It does not claim the cubical derived correspondences or BSD are already proved.
