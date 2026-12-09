@@ -412,7 +412,7 @@ If that derived correspondence makes Q_ar integral and Hecke-equivariant on Gamm
   Q_ar = c_E delta_U
 for one scalar c_E. The required arithmetic comparison is exactly c_E=Reg_Q(E). This reduces the matrix comparison to one scalar, but the canonical derived cycle/regularization proving that Q_ar is an integral arithmetic class is still not constructed.
 
-## 10. The rank-eight Ribet bimodule is the integral spin module
+## 11. The rank-eight Ribet bimodule is the integral spin module
 
 The common quadratic space has
   C^+(W_S) ~= M_2(B_S).
@@ -424,7 +424,7 @@ The RZ complex must be a right R_S-module by composition of the isogeny decorati
 
 Molina's Theorem 4.6 gives the exact integral tensor functor on the level of locally free bimodules: if Lambda=End_S^{O_0}(M_S), then locally free rank-one right Lambda-modules I correspond to bimodules I tensor_Lambda M_S. This is the established Morita-type mechanism needed here, not an invented transfer. What remains is its derived extension from locally free modules to the three-leg RZ intersection complex and the proof that the resulting f-isotypic determinant is the Selmer determinant.
 
-## 11. Why the f x f bridge is not supplied by ordinary Yoshida/Jacquet–Langlands transfer
+## 12. Why the f x f bridge is not supplied by ordinary Yoshida/Jacquet–Langlands transfer
 
 At every odd inert q in S, both pi_{f,q} and pi_{f^{-11},q} are unramified principal series: q is prime to the conductor 389 and chi_{-11} is unramified at q. The standard global endoscopic lifting to an inner form GU_D(2) described by the literature starts from two GL_2 forms whose ramification sets partition the finite discriminant of D; at a place where D is ramified, at least one source factor is Steinberg/discrete series. That hypothesis fails at every q in S for the pair (f,f^{-11}).
 
@@ -460,7 +460,7 @@ and functorial in the three RZ legs. The existing rank-eight bimodule gives the 
 
 **Model sign audit.** For the displayed minimal model [0,1,1,-2,0], the minimal discriminant is +389, not -389: c_4=112, c_6=-856 and (c_4^3-c_6^2)/1728=389. This agrees with LMFDB's 389a1 record. The auxiliary quaternion parameter j^2=-389d is a separate choice used to obtain the definite algebra B_S; it must not be identified with the sign of the elliptic discriminant.
 
-## 12. The 2-primary audit required by the base-change descent
+## 13. The 2-primary audit required by the base-change descent
 
 The restriction-of-scalars lattice ambiguity is already closed for this curve:
   [E(K):E(Q)+phi(E^{-11}(Q))]=1.
@@ -480,7 +480,7 @@ the generator is Q_D=(-11/4,117/8); after x_LMFDB=x_D-4 this is the generator (-
 
 This is not an unrelated extra project: Monroe v15 §18.4–18.5 explicitly warns that the rank-three base-change leading-term comparison remains determined only up to a power of 2 unless the 2-primary Sha comparison is supplied. The MW index-one and height/period calculations remove the lattice and normalization ambiguities, but they do not prove the missing twist 2-Selmer bound. The final determinant morphism must either incorporate this 2-primary Selmer comparison or avoid the rank-one twist descent entirely.
 
-## 13. The one remaining global theorem
+## 14. The one remaining global theorem
 
 The target is now a single, explicit derived determinant comparison. Let
   C_{S,m,n}^{RZ}
