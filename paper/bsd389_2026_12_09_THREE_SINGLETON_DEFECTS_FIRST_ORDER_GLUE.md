@@ -124,6 +124,28 @@ It is an exact determinant identity, not a conjectural height formula. The local
   sum_{k=1}^{m_q} w_3(k)=2m_q(4m_q^2-3).
 The remaining local identification is to prove that the branch filtration used in the derived intersection is the same filtered localization of C_gamma (not merely that their total indices agree). Monroe's two-parameter sector profile supplies the finer branch data needed for this comparison.
 
+### Exact coordinate determinant and the local sector parameter
+
+There is a useful closed form for the index I_gamma. Write B_S=K+Kj, j^2=-389d, ja=bar(a)j, and gamma=alpha+beta j with m=N(alpha)+389d N(beta). Let
+  mu_gamma: O_K tensor O_K --> B_S,
+  b tensor a |--> gamma^(-1) b gamma a.
+In the bases (1,omega) tensor (1,omega) and (1,omega,j,omega j), where omega=(1+sqrt(-11))/2, a direct 4-by-4 determinant calculation gives
+  det(mu_gamma) = -11 N(alpha)N(beta)/m^2.
+Since bar(gamma)b gamma a = m mu_gamma(b tensor a), the lattice Lambda_gamma has covolume 11 m^2 N(alpha)N(beta) relative to O_K+O_Kj. The latter order has index 11 in R_S. Therefore
+  I_gamma = 121 m^2 N(alpha)N(beta).
+
+Using Monroe's norm coordinates N(a')=11N(alpha)=11m-389n and N(b')=11N(beta)=n/d, this becomes the exact identity
+  I_gamma = m^2 n(11m-389n)/d.
+Substitution in the already proved relative-trace determinant yields
+  |det Phi_gamma| = 389^2 d n(11m-389n)/(121 m^2).
+
+For an inert q in S with q≠11, put v=v_q(n) (odd) and a=v_q(11m-389n) (even, since this is a norm from the unramified quadratic K_q). The two summands in
+  11m = (11m-389n)+389n
+have valuations a and v, of opposite parity; hence v_q(m)=min(a,v), and
+  v_q(det Phi_gamma)=1+|a-v|.
+
+If a=0, this is v+1=2m_q, exactly the first Gross moment. In general it records the relative-position parameter as well as the Gross depth; it is not just the first moment. This is the algebraic reason the two-parameter branch filtration of Monroe §13–14 is needed: the determinant line remembers the relative position, while the Gross filtration supplies the full weighted layer profile. The ramified place 11 is governed separately by the corrected two-branch factor of §19.1.
+
 This constructs the **finite lattice determinant line** canonically. It does not yet construct the map from that line to the Selmer determinant: the latter also requires the archimedean Green 2-jet and the integral f⊗f correspondence.
 
 ## 8. The actual remaining object
