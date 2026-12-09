@@ -112,6 +112,22 @@ Proved:
 
 There is a useful scalar-normalization shortcut. The Hecke-equivariant pairing on Sym^2 U is unique up to one scalar, since the E-isotypic Sym^2 representation is irreducible. The primitive coefficient S={7,13,19}, (m,n)=(61144,1729), has nonzero pair-side arithmetic degree 96 log(7)log(13)log(19), and all three defect primes are odd. If the derived cube's f tensor f projection of this coefficient is nonzero, it determines the single scalar c_E; no separate dyadic singleton arithmetic-degree formula is then needed to normalize the rank-two pairing. The nonvanishing of that projected coefficient is part of the missing Hecke-equivariant correspondence, not assumed here.
 
+A Hecke-nonzero variant of the same all-odd coefficient avoids the accidental vanishing at L=3. Keep S={7,13,19}, n=d=1729, but take the split prime L=47. Since 47 splits in K and r(47)=2,
+  M=11m-389n=47,  m=(47+389*1729)/11=61148,
+and the pair count is again exactly 2. Now
+  m=2^2*15287,
+  a_2(E)=-2,  a_{15287}(E)=92,
+so
+  a_m(E)=a_{2^2}(E)a_{15287}(E)
+        =(a_2^2-2)a_{15287}=2*92=184 != 0.
+The pair-lattice index and relative-trace determinant are
+  I_gamma=47m^2=175736661488,
+  |det Phi_gamma|=47(389*1729)^2/(121*61148^2)
+                =21261164473367/452428426384.
+Their valuations at 7,13,19 are again (2,2,2), so the local 1+1+1 contribution remains
+  96 log 7 log 13 log 19.
+Thus this variant has the same clean odd local arithmetic and a nonzero standard Hecke eigenvalue at the norm m. If the derived bimodule identifies the norm-m action with T_m on the f-line, this removes the elementary Hecke-eigenvalue obstruction to a nonzero f-projection; the identification itself remains part of the derived correspondence.
+
 Also closed algebraically: R_S is an Eichler order of squarefree level 389 and is hereditary. The rank-eight spin bimodule M_S is a finite torsion-free left R_S-module, hence projective. Therefore tensoring a right R_S-complex with M_S introduces no higher Tor; once the pair-groupoid action exists, the derived Morita transfer is perfect and exact.
 
 For the target BSD formula over Q, the integral Mordell–Weil decomposition has index one and Sha(E/Q)[2^infinity]=0 is already certified. The twist's 2-primary Sha is an extra issue only if one wants the full BSD formula over K; the direct rank-two determinant target over Q does not require a separate twist-Sha comparison.
