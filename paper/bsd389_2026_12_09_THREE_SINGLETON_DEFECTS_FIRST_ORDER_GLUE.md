@@ -397,7 +397,24 @@ The rank-eight Ribet bimodule M_S (left Eichler order O_0 in M_2(Q), right order
 A precise target is a perfect complex C_{S,gamma}^{der} on the common multi-RZ quotient, equipped with the split Hecke action, and a canonical morphism
   e_{f tensor f} RGamma(X_0(389)^2, K_S)
        --> C_{S,gamma}^{der},
-where K_S is the derived correspondence kernel obtained from M_S and the Segre-decorated pair structure. The morphism must be integral, compatible with the determinant defect
+where K_S is the derived correspondence kernel obtained from M_S and the Segre-decorated pair structure. The finite derived object can be written more concretely. Let P_{m,n,S} be the finite set of isogeny-decorated CM pairs above, and let C_{q_i,gamma} be the perfect local RZ intersection complex retaining the two O_K-actions and gamma. Define
+  C_{S,m,n}^{RZ} =
+    direct_sum_{gamma in P_{m,n,S}}
+      (C_{q1,gamma} tensor^L C_{q2,gamma} tensor^L C_{q3,gamma})
+on the common multi-RZ quotient. Its Euler characteristic in the 1+1+1 graded piece is
+  6 * sum_{gamma in P_{m,n,S}} product_{q in S} ell_q,
+with ell_q=2m_q log q in the inert primitive sector. The Segre decoration is retained in the direct-sum index, so this is not the unrefined Fourier coefficient that sums over all tuples with Gram matrix T_gamma.
+
+The rank-eight bimodule M_S carries the centralizer action of R_S. The derived integral transfer is therefore naturally sought as
+  K_{S,m,n}^{der} = M_S tensor^L_{R_S} C_{S,m,n}^{RZ},
+an O_0-linear complex on the split side. The f tensor f projector acts on the split Hecke action of this complex; no representation of f on B_S^× is assumed. The local normal form of M_S must verify its projectivity as an R_S-module and the compatibility of the Hecke correspondences away from S; at q_i the RZ leg supplies the local derived correction.
+
+The final determinant comparison is the specific proposed isomorphism
+  det(e_{f tensor f} K_{S,m,n}^{der}) tensor det(G_infinity^{(2)})
+       ~= det RGamma_f(K,T_p E),
+where G_infinity^{(2)} is the Green/Deligne complex whose real regulator is the exact g_2 contribution and the one-place third-jet correction. The modular projector contributes denominator 40^2=1600. This formulation identifies the desired chain map, its source, its target, and the integral defect it must absorb; it is not yet a proof of the isomorphism.
+
+The morphism must be integral, compatible with the determinant defect
   |det Phi_gamma|=(389d)^2 I_gamma/(121m^4),
 and functorial in the three RZ legs. The existing rank-eight bimodule gives the algebraic lattice kernel; the derived extension and its comparison with the Kummer/Selmer complex are not yet proved.
 
