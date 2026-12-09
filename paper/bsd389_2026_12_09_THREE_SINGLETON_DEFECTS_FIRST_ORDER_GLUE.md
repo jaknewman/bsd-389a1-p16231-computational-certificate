@@ -251,6 +251,24 @@ The pair tuple is now global without a further embedding choice. In the explicit
   x_gamma=(bar(gamma) iota(b) gamma iota(a))_{b,a in {1,omega}} in W_S^4.
 Its Gram matrix is exactly T_gamma. The stabilizer of the distinguished last line is SO(B_S), whose spin cover is SL_1(B_S) x SL_1(B_S); the two ordered K-actions in the Segre decoration are maximal norm-one tori in the two factors. Thus the same rational decorated tuple is seen by all three local RZ legs, not merely by three unrelated local isometries. Monroe's Theorem 18.4 gives the exact number of such quaternionic pair structures for fixed (m,n,S).
 
+### The pair groupoid is a torus-decorated CM set inside the common inner form
+
+Under W_S=(B_S,Nrd) orthogonal-sum <1>, the stabilizer of the distinguished scalar line is SO(B_S). Its spin cover is
+  Spin(B_S) = SL_1(B_S) x SL_1(B_S).
+The two embeddings
+  iota: O_K -> R_S,     iota_gamma(a)=gamma^(-1)iota(a)gamma
+therefore define an ordered pair of maximal norm-one tori
+  T_K^1 x T_K^1 -> SL_1(B_S) x SL_1(B_S).
+Since K is imaginary quadratic, this torus is anisotropic at infinity. Its level-structured Shimura set is finite.
+
+The isogeny-decorated pair attached to gamma is exactly a point of this torus-decorated moduli problem: the two torus actions are the two ordered Segre rulings, and gamma is the intertwining isogeny. Conversely, an ordered pair of optimal K-embeddings in B_S is conjugate by Skolem–Noether; the level and norm conditions recover gamma up to O_K^×={±1}. Thus the pair set is not an arbitrary labeling: it is the finite moduli set of ordered CM-torus embeddings with the prescribed integral isogeny.
+
+For fixed (m,n,S), its cardinality is the exact Monroe count
+  #P_{m,n,S}=delta(n) r(11m-389n) r(n/d).
+For S={7,13,19}, this is 2. The two pair structures have the same underlying rank-four Gram matrix T_gamma but are distinct ordered Segre decorations. This explains why the unrefined orthogonal Fourier coefficient, which remembers only T_gamma, is insufficient by itself: the arithmetic cycle needed here is the torus/Segre-refined cycle on this finite CM set.
+
+At each q_i, the same rational pair tuple x_gamma is viewed in the framing space W_S,q_i. The refined local deformation problem retains both O_K-actions and the intertwining isogeny; its local intersection multiplicity is the Gross quasi-canonical length. Taking the external derived product over q1,q2,q3 and then the diagonal I_S(Q)-quotient gives the finite 1+1+1 arithmetic object. The remaining geometric verification is that this refined deformation functor is represented by the corresponding closed derived substack of the Rapoport–Zink space and that its forgetful map to the unrefined special cycle has exactly the above pair multiplicity.
+
 ## 7. What this does and does not close
 
 Closed here:
