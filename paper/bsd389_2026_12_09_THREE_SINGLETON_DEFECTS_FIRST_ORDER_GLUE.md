@@ -405,8 +405,8 @@ on the common multi-RZ quotient. Its arithmetic degree in the 1+1+1 graded piece
   6 * sum_{gamma in P_{m,n,S}} product_{q in S} ell_q,
 with ell_q=2m_q log q in the inert primitive sector; the underlying local complex has integral length m_q, and ell_q includes the arithmetic log-normalization. The Segre decoration is retained in the direct-sum index, so this is not the unrefined Fourier coefficient that sums over all tuples with Gram matrix T_gamma.
 
-The rank-eight bimodule M_S carries the centralizer action of R_S. The derived integral transfer is therefore naturally sought as
-  K_{S,m,n}^{der} = M_S tensor^L_{R_S} C_{S,m,n}^{RZ},
+The rank-eight bimodule M_S is a left R_S-module through its centralizer action; the derived RZ complex must carry the corresponding right R_S-action by composition of isogeny decorations. The derived integral transfer is therefore naturally sought as
+  K_{S,m,n}^{der} = C_{S,m,n}^{RZ} tensor^L_{R_S} M_S,
 an O_0-linear complex on the split side. The f tensor f projector acts on the split Hecke action of this complex; no representation of f on B_S^× is assumed. The local normal form of M_S must verify its projectivity as an R_S-module and the compatibility of the Hecke correspondences away from S; at q_i the RZ leg supplies the local derived correction.
 
 The final determinant comparison is the specific proposed isomorphism
@@ -423,7 +423,7 @@ and functorial in the three RZ legs. The existing rank-eight bimodule gives the 
 The target is now a single, explicit derived determinant comparison. Let
   C_{S,m,n}^{RZ}
 be the common multi-RZ complex of §11, with its ordered Segre decorations and R_S-action, and let M_S be the rank-eight Ribet bimodule. Construct the chain-level Hecke-equivariant integral correspondence
-  K_{S,m,n}^{der}=M_S tensor^L_{R_S} C_{S,m,n}^{RZ}
+  K_{S,m,n}^{der}=C_{S,m,n}^{RZ} tensor^L_{R_S} M_S
 on the split modular source, and prove that its f tensor f isotypic determinant, after adjoining the archimedean Green/Deligne complex G_infinity^(2), satisfies
   det(e_{f tensor f} K_{S,m,n}^{der} tensor G_infinity^(2))
        ~= det RGamma_f(K,T_p E).
