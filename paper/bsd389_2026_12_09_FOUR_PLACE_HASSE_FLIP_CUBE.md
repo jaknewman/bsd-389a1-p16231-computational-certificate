@@ -82,6 +82,18 @@ For every vertex J, let C_J be the corresponding (coherent or incoherent) RZ/ari
 The proposed global object is the homotopy totalization of this four-cube:
   C_cube = Tot( J |-> C_J,  J -> J union {v} |-> F_{J,v} ).
 
+The chain-level candidate is explicit. Write C_J for the perfect complex at vertex J, and F_{J,v}:C_J -> C_{J union {v}}[1] for the edge correspondence (the shift records one unit of arithmetic jet). Then set
+  Tot(C_cube) = direct_sum_{J subset R} C_J[-|J|],
+with total differential
+  d = d_int + sum_{v notin J} (-1)^{#{u in J:u<v}} F_{J,v}.
+The necessary coherence relation on every square face is
+  F_{J union {v},w} o F_{J,v} ~= F_{J union {w},v} o F_{J,w},
+with the specified homotopy; the analogous higher coherence is required on each 3- and 4-face. These are precisely the composition laws that the local isogeny groupoid and the rank-eight bimodule must provide.
+
+The determinant functor then gives
+  det Tot(C_cube) = tensor_{J subset R} det(C_J)^{(-1)^{|J|}}.
+The third arithmetic jet is the total-weight-three part of the filtered totalization: local filtration degrees 3, 2+1, and 1+1+1 give the three Leibniz strata. The infinity edge has its own two-step Green filtration whose second graded piece is g_2; it is not treated as an ordinary finite RZ edge.
+
 The cubical differential is the alternating sum of the four edge maps. Its third graded determinant is expected to contain exactly the 3, 2+1 and 1+1+1 strata, with no arbitrary choice of coherent neighbour. The f tensor f projector remains on the split J=S source; the common inner group I_S controls the three finite uniformizations.
 
 The desired final map is then
