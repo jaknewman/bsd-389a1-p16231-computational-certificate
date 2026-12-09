@@ -94,7 +94,7 @@ Its leading principal minors are positive, and
   det(T_gamma)=2^12*3^2*7^2*13^2*19^2*389^2*7643^4
               = D^2 I_gamma^2,
   I_gamma=3m^2=11215766208.
-The rank of T_gamma modulo each of 7,13,19 is exactly 3. Since the genus is 4 and the ambient SO space has signature (3,2), this is the n-1 case in Bruinier–Yang's zero-dimensionality criterion. Thus the positive-definite top-degree special cycle is finite at each of the three odd defect primes.
+Over each of F_7,F_13,F_19 the rank of T_gamma is exactly 2 (not 3): every 3-by-3 minor vanishes modulo q, while the leading 2-by-2 minor is a unit. Equivalently, the local Smith valuations are (0,0,1,1), since v_q(det T_gamma)=2. Since the genus is 4 and the ambient SO space has signature (3,2), this is the n-2 case in Bruinier–Yang's zero-dimensionality criterion. Thus the positive-definite top-degree special cycle is finite at each of the three odd defect primes.
 
 The per-pair triple term is exactly
   6(2 log 7)(2 log 13)(2 log 19)
