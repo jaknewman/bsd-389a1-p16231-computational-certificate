@@ -19,7 +19,8 @@ assert E.ainvs() == (0, -11, 1, -242, -333)
 
 Q_D = E(QQ(-11)/4, QQ(117)/8)
 assert not Q_D.is_zero()
-assert 2*Q_D != E(0)
+assert E.torsion_subgroup().order() == 1
+assert E.rank(proof=True) == 1
 
 R = PolynomialRing(QQ, 'x')
 x = R.gen()
