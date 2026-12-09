@@ -560,6 +560,10 @@ If this integral morphism is proved, then 1600 Xi_E is an integer. The rigorous 
   0.9999230069151 < Xi_E < 1.0000761857286
 forces 1600 Xi_E=1600 and hence Xi_E=1.
 
+The finite/archimedean organization of this target is now made explicit by the four-place Hasse-flip cube
+  paper/bsd389_2026_12_09_FOUR_PLACE_HASSE_FLIP_CUBE.md.
+It supplies the 16-vertex coherence diagram, the totalization formula, and the precise location of the finite RZ edges and the real Green edge. The rank-eight spin bimodule is the integral kernel at the coherent vertices; the hereditary-order argument removes projectivity/Tor as a separate obstruction. The remaining theorem is the derived extension of these edge correspondences and its Selmer determinant quasi-isomorphism.
+
 **Status:** the common global inner form, the global pair tuple, the finite CM-pair moduli, the exact relative-trace determinant, the primitive odd 1+1+1 local arithmetic, the index-one Mordell–Weil descent, and Sha(E/Q)[2^infinity]=0 are established. The derived Ribet-bimodule extension to the rank-two Selmer determinant, including the archimedean Green comparison and primitivity at every p, is not yet proved. This is the single remaining global theorem for BSD of 389a1/Q.
 
 
