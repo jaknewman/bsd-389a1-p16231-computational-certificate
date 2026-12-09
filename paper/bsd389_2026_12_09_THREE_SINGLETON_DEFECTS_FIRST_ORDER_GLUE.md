@@ -220,7 +220,9 @@ after choosing compatible compact opens, and the three local derived intersectio
   ],
 where I_S(Q_qi) acts on M_qi through its Rapoport–Zink quasi-isogeny action. Its three local derived special-cycle complexes have a canonical external product and a determinant line. This is the common finite adelic carrier for the 1+1+1 stratum; it is not an ordinary Shimura variety over Spec Z, but a multi-local uniformization stack.
 
-The pair tuple x_gamma is global in W_S: the local embeddings of its positive rank-four norm space exist at every place, so Hasse–Minkowski supplies a rational embedding into W_S. The Segre decoration from §2.1 then selects the ordered pair structure inside the common I_S-orbit. Monroe's Theorem 18.4 gives its exact orbit multiplicity.
+The pair tuple is now global without a further embedding choice. In the explicit model W_S=(B_S,Nrd) orthogonal-sum <1>, include B_S as the first summand and put
+  x_gamma=(bar(gamma) iota(b) gamma iota(a))_{b,a in {1,omega}} in W_S^4.
+Its Gram matrix is exactly T_gamma. The stabilizer of the distinguished last line is SO(B_S), whose spin cover is SL_1(B_S) x SL_1(B_S); the two ordered K-actions in the Segre decoration are maximal norm-one tori in the two factors. Thus the same rational decorated tuple is seen by all three local RZ legs, not merely by three unrelated local isometries. Monroe's Theorem 18.4 gives the exact number of such quaternionic pair structures for fixed (m,n,S).
 
 ## 7. What this does and does not close
 
