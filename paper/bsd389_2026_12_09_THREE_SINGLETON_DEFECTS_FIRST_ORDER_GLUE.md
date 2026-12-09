@@ -192,6 +192,24 @@ Its adjoint quadratic space is exactly W_i. Since W_i~=W_S for all i, the three 
   I_S^ad = SO(W_S)
 (up to the usual inner conjugacy; the GSpin central lift is fixed by the common similitude character).
 
+In fact the common positive-definite neighbor has an explicit global model:
+  W_S ~= (B_S, Nrd) orthogonal-sum <1>.
+To verify the finite local isometry, write B=(a,b), with
+  Nrd_B = <1,-a,-b,ab>,
+  (-Nrd)|_{B^0} = <a,b,-ab>.
+Then
+  W_S,p = <1,-a,-b,ab,1>,
+  V'_p = <a,b,-ab,1,-1>.
+Both have square determinant a^2 b^2 and the same Hasse invariant
+  (a,b)_p (-1,-1)_p.
+Thus they are isometric over every finite Q_p. At infinity B_S is definite, so Nrd_B and <1> are positive definite, exactly the required real neighbor. This proves the claimed common space without an unspecified Hasse-Minkowski choice.
+
+With the standard Clifford convention, the even Clifford algebra of W_S has Brauer class [B_S], hence
+  C^+(W_S) ~= M_2(B_S).
+Therefore Spin(W_S) is the compact-at-infinity quaternionic inner form of Sp_4 attached to B_S. The distinguished line <1> has stabilizer SO(B_S); its spin cover is
+  Spin(B_S) ~= SL_1(B_S) x SL_1(B_S).
+The two ordered K-actions in the Segre decoration are maximal norm-one tori in these two factors. Thus the pair object is a torus-decorated point of the common SO_5 inner form, not merely a numerical tuple.
+
 This is the crucial gluing fact: the three singleton-defect Rapoport–Zink uniformizations do not have three unrelated global indexing groups. They are three local legs, at q1,q2,q3, of one and the same definite global inner form I_S. The prime-to-q_i adelic factors in the three uniformizations are the corresponding prime-to-q_i parts of I_S.
 
 Consequently there is a canonical common adelic quotient set
