@@ -144,7 +144,11 @@ For an inert q in S with q≠11, put v=v_q(n) (odd) and a=v_q(11m-389n) (even, s
 have valuations a and v, of opposite parity; hence v_q(m)=min(a,v), and
   v_q(det Phi_gamma)=1+|a-v|.
 
-If a=0, this is v+1=2m_q, exactly the first Gross moment. In general it records the relative-position parameter as well as the Gross depth; it is not just the first moment. This is the algebraic reason the two-parameter branch filtration of Monroe §13–14 is needed: the determinant line remembers the relative position, while the Gross filtration supplies the full weighted layer profile. The ramified place 11 is governed separately by the corrected two-branch factor of §19.1.
+If a=0, this is v+1=2m_q, exactly the first Gross moment. More generally, in Monroe's §14.2 normal form write a=2r with r≤m_q−1, v=2m_q−1, c=r and k=m_q−1−r. Then
+  v_q(det Phi_gamma)=2(m_q−r)=2(k+1).
+This is twice the intersection of the K-canonical lift with the level-zero branch. Monroe's exact Gross-length decomposition is
+  m_q=(k+1)+c,
+where the remaining c layers are the higher quasi-canonical levels. Thus the relative-trace determinant identifies the level-zero relative-position contribution, while the full filtered local module must retain the additional c layers and their weights. This is precisely the extra information carried by the centered two-parameter profile of §§13–14; a bare determinant or total index cannot replace that profile. The ramified place 11 is governed separately by the corrected two-branch factor of §19.1.
 
 This constructs the **finite lattice determinant line** canonically. It does not yet construct the map from that line to the Selmer determinant: the latter also requires the archimedean Green 2-jet and the integral f⊗f correspondence.
 
