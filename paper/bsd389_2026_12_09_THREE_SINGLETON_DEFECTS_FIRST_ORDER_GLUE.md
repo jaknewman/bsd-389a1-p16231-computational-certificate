@@ -418,7 +418,27 @@ The morphism must be integral, compatible with the determinant defect
   |det Phi_gamma|=(389d)^2 I_gamma/(121m^4),
 and functorial in the three RZ legs. The existing rank-eight bimodule gives the algebraic lattice kernel; the derived extension and its comparison with the Kummer/Selmer complex are not yet proved.
 
-## 12. The one remaining global theorem
+## 12. The 2-primary audit required by the base-change descent
+
+The restriction-of-scalars lattice ambiguity is already closed for this curve:
+  [E(K):E(Q)+phi(E^{-11}(Q))]=1.
+The standard regulator and period normalizations are also exact:
+  Reg_K^BSD(E)=8 Reg_Q(E) Reg_Q(E^{-11}),
+  Omega_{E/K}^BSD=(1/2) Omega_E^BSD Omega_{E^{-11}}^BSD.
+Thus no unknown Mordell–Weil index or regulator power of 2 remains.
+
+There is an exact 2-descent certificate for E/Q:
+  dim_F2 Sel_2(E/Q)=2=rank E(Q),
+  Sha(E/Q)[2^infinity]=0.
+The committed Sage certificate is verification/bsd389_sha_two_primary_exact.py; it uses the proven Simon 2-descent bounds (2,2), together with E(Q)[2]=0. This closes the invariant-factor 2-primary term.
+
+The corresponding twist term is not yet certified in the current branch. The twist is 47069h1, with rank one and generator Q_D, but the current exact 2-Selmer certificate covers only 389a1, not E^{-11}. Since E^{-11}(Q)[2]=0, a proven Simon 2-descent upper bound
+  dim_F2 Sel_2(E^{-11}/Q) <= 1
+would force equality with the rank and hence Sha(E^{-11}/Q)[2^infinity]=0. No such output is currently recorded, so we do not assert it.
+
+This is not an unrelated extra project: Monroe v15 §18.4–18.5 explicitly warns that the rank-three base-change leading-term comparison remains determined only up to a power of 2 unless the 2-primary Sha comparison is supplied. The MW index-one and height/period calculations remove the lattice and normalization ambiguities, but they do not prove the missing twist 2-Selmer bound. The final determinant morphism must either incorporate this 2-primary Selmer comparison or avoid the rank-one twist descent entirely.
+
+## 13. The one remaining global theorem
 
 The target is now a single, explicit derived determinant comparison. Let
   C_{S,m,n}^{RZ}
@@ -433,7 +453,8 @@ The comparison must have three properties:
 2. On the rank-two invariant factor it induces exactly
      lambda_NT,U composed with delta_U : (Gamma^2 U) tensor (Gamma^2 U) -> (det U)^2,
    with scalar Reg_Q(E); on the anti-invariant rank-one factor it gives the established height hhat_{E^{-11}}(Q_D), with total BSD normalization det(H_K^BSD)=8 Reg_Q(E) hhat_{E^{-11}}(Q_D).
-3. It respects the integral lattice, including the finite defect
+3. It incorporates the exact 2-primary comparison for the rank-one twist (or gives a direct integral descent that bypasses it).
+4. It respects the integral lattice, including the finite defect
      |det Phi_gamma|=(389d)^2 I_gamma/(121m^4)
    and the modular projector denominator 40^2=1600.
 
