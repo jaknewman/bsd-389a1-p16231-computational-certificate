@@ -343,6 +343,32 @@ As an exact check on the first three-prime coefficient (m,n,d)=(5447,154,154), o
   |det Phi_gamma| = 389^2 * 154^2/(11 * 5447^2).
 Its valuations at 2, 7, 11 are respectively 2, 2, 1, exactly the local first-jet multiplicities of the two inert factors and the corrected ramified-11 branch for this pair.
 
+### All-odd primitive test coefficient (no dyadic or ramified-11 defect)
+
+A cleaner scalar-test coefficient is
+  S={7,13,19},  d=n=1729,  M=11m-389n=3,
+  m=(3+389*1729)/11=61144.
+All three primes are inert in K, and each occurs to exponent one. Hence r_q=0 and m_q=1 for q in S. Since 3 splits in K,
+  r(3)=2,  r(1)=1,  delta(n)=1,
+so Monroe's exact pair count is
+  #P_{m,n,S}=r(3)r(1)=2.
+
+For this coefficient,
+  I_gamma=m^2 n M/d=3m^2,
+and
+  |det Phi_gamma|=3*389^2*d^2/(121*m^2)
+                =1357095604683/452369237056.
+Its q-adic valuations are
+  (v_7,v_13,v_19)(det Phi_gamma)=(2,2,2),
+exactly the three local first-jet multiplicities ell_q/log q=2.
+
+The primitive Gram matrix reduces to (3/11)^2 C modulo each q, with C the rank-two matrix in the previous criterion. Thus the local top-degree cycle is finite at all three odd defect places. Li's local derived-intersection formula and Bruinier–Yang's singleton-defect arithmetic degree formula apply at q=7,13,19. The local integral lengths are 1, so each arithmetic first jet is ell_q=2 log q.
+
+Consequently the pair-side 1+1+1 coefficient is exactly
+  2 pairs * 6*(2 log 7)*(2 log 13)*(2 log 19)
+   =96 log 7 log 13 log 19.
+This coefficient uses no q=2 derivative and no ramified-11 branch. It is the clean primitive test for the Hecke/determinant scalar, once the derived bimodule comparison is established.
+
 This constructs the **finite lattice determinant line** canonically. It does not yet construct the map from that line to the Selmer determinant: the latter also requires the archimedean Green 2-jet and the integral f⊗f correspondence.
 
 ## 9. The exact integrality criterion for the final comparison
