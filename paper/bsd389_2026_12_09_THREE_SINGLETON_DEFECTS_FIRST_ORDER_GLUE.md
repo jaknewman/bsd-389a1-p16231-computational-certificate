@@ -156,7 +156,7 @@ In the §14.2 sector r_q≤m_q−1, Monroe's parameters are
   c_q=r_q,   k_q=m_q−1−r_q,
 so that
   m_q=(k_q+1)+c_q,
-and the exact determinant valuation is 2(k_q+1). The centered profile of §13.2 is a function of these same branch levels and their walls. Thus the global pair invariants (m,n), through M=11m−389n and Phi_gamma, determine both the level-zero relative-position contribution and the higher quasi-canonical depth. In the complementary local type, the corresponding Gross–Keating invariants are the appropriate §13.3(a) data; no new prime-by-prime parameter is introduced.
+and the exact determinant valuation is 2(k_q+1). The centered profile of §13.2 is a function of these same branch levels and their walls. Thus the global pair invariants (m,n), through M=11m−389n and Phi_gamma, determine both the level-zero relative-position contribution and the higher quasi-canonical depth. In the complementary local type, the corresponding Gross–Keating invariants are read from the relevant §13.3 case; no new prime-by-prime parameter is introduced.
 
 As an exact check on the first three-prime coefficient (m,n,d)=(5447,154,154), one has M=11, I_gamma=11m^2 and
   |det Phi_gamma| = 389^2 * 154^2/(11 * 5447^2).
