@@ -44,6 +44,21 @@ In particular, T_gamma depends only on A and DB, not on the phases of alpha or b
   11A=11m-389n,   11DB=389n,
 the Gram matrix is determined by (m,n,d), and d is determined by the three-prime vanishing set S(n). Thus every gamma counted by Theorem 18.4 for fixed (m,n,S) gives the same ordered Gram matrix.
 
+Equivalently, if X=(z_00,z_01,z_10,z_11) is viewed as a 2-by-2 matrix in K tensor K, and
+  q_0 = N_K tensor N_K,   Delta(X)=z_00 z_11-z_01 z_10,
+then the quadratic form itself has the exact decomposition
+  Nrd(mu_gamma(X))
+    = m^2 q_0(X) + (m(778n-11m)/2) Delta(X).
+Here the polarization of q_0 has Gram matrix (1/2)(G_K tensor G_K), with
+  G_K = [[2,1],[1,6]]
+in the basis (1,omega). The polarization of Delta has matrix
+  J_Delta = [[0,0,0,1],[0,0,-1,0],[0,-1,0,0],[1,0,0,0]].
+Thus the pair lattice is a one-parameter deformation of the tensor-product norm by the Segre determinant. The coefficient is integral in the present order lattice; the displayed half-integral expression is interpreted together with the integral tensor lattice and its polarization.
+
+The norm-one torus
+  T_K^1 x T_K^1 = (Res^1_{K/Q} G_m)^2
+acts on K tensor K by (u,v)(b tensor a)=ub tensor va. It preserves both q_0 and Delta, hence the decorated quadratic structure. The two Segre rulings are exactly the two ordered K-actions. This identifies the reductive symmetry carried by the pair decoration; it is the structure that an enhanced local special-cycle moduli problem must retain.
+
 Its determinant is
   det(T_gamma)=D^2 I_gamma^2,
 where
@@ -226,11 +241,13 @@ This is a conditional implication, not a proof of the morphism. It identifies ex
 
 ## 9. The full-rank adjoint tensor avoids the rank-one obstruction
 
-The pair-dependent map Phi_gamma supplies a natural rank-three tensor, not a prime-indexed vector. Define on B_S^0
+The pair-dependent map Phi_gamma supplies a natural rank-three tensor, not a prime-indexed vector. It maps B_S^0 to sl(K), so define
   Q_gamma(x,y) = -Tr_K(Phi_gamma(x) Phi_gamma(y)).
-It is symmetric and nondegenerate. Its Gram determinant is the determinant of the invariant adjoint trace form multiplied by (det Phi_gamma)^2. In the divided-power basis of Gamma^2 U, the same invariant form is exactly delta_U:
+It is symmetric and nondegenerate, with Gram determinant equal to the determinant of the invariant adjoint trace form multiplied by (det Phi_gamma)^2.
+
+Separately, on the modular rank-two lattice U=E(Q)_free, the divided-power identification is
   Gamma^2 U ~= sl(U) tensor det(U),
-  -tr(XY) <--> delta_U.
+under which -tr(XY) corresponds exactly to delta_U. One must not identify K with U by an arbitrary basis: the missing f tensor f correspondence is precisely the required Hecke-equivariant integral bridge from sl(K) to sl(U) tensor det(U).
 
 Let omega_gamma^(3) denote the complete third-jet weight of the pair: the pure one-place third derivatives, the archimedean second-jet/one-finite-first-jet terms, and the three-place 1+1+1 terms. Each of these coefficients is now explicit from the local Gross profiles, the corrected 11-branch, and the closed polylogarithmic g_2.
 
