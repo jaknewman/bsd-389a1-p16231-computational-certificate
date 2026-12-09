@@ -482,6 +482,14 @@ An external product over
   Spf Z_{q_1} x Spf Z_{q_2} x Spf Z_{q_3}
 is a legitimate object on a product of local bases, but it does not by itself descend to an arithmetic model over Spec Z and does not map to the Selmer determinant. This is the precise distinction between the local product of Whittaker derivatives and a global arithmetic intersection.
 
+There is, however, a canonical determinant-level packaging which avoids this vanishing. Suppose each local derived intersection C_{q_i,gamma} is perfect with finite cohomology, as required for its local Euler characteristic. Regard its finite-cohomology truncation as an object of D^b(FinAb), hence as a perfect complex over Z. Form the **direct sum**
+  C_{fin,gamma} := direct_sum_{q in S} C_{q,gamma},
+not the derived tensor product. Its determinant satisfies the Knudsen–Mumford identity
+  det_Z(C_{fin,gamma}) ~= tensor_{q in S} det_Z(C_{q,gamma}).
+The canonical rational trivializations are multiplicative, so the absolute torsion covolume is
+  covol(det C_{fin,gamma}) = product_{q in S} covol(det C_{q,gamma}).
+Thus the product of the three local arithmetic degrees can be encoded in one global finite determinant line, while the underlying complexes are combined by direct sum. This is an exact categorical identity once the finite-cohomology perfect models and their canonical trivializations are fixed.
+
 The correct gluing must therefore occur at determinant/adelic level, not by tensoring the three torsion complexes over Z. One needs:
 1. the three local determinant lines with their canonical local sections (the local arithmetic degrees);
 2. a global adelic determinant functor which combines these local lines with the archimedean Deligne/Green line;
