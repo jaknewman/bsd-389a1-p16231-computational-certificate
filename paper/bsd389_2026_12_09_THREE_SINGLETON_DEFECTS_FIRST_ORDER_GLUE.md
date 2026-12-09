@@ -541,6 +541,8 @@ Reference: Xuanyou Li, arXiv:2610.31173, Theorems 1.1.1–1.1.2 and lines 131–
 
 ## 20. The one remaining global theorem
 
+This is equivalently the **second derived arithmetic theta lift** on the root-number +1 newform line: the ordinary Mordell–Weil theta lift vanishes because L'(E,1)=0, so the desired class is the next nonzero derived term, with real regulator L''(E,1)/2. The four-place Hasse-flip cube is the proposed chain-level realization of that second derived lift.
+
 The target is the **primitive integral rank-two derived zeta element over Q**, not a separate full BSD formula for the twist. Let N_S^{der} be the full Segre-decorated RZ groupoid complex, with its commuting (O_0,S)-actions and composition correspondences; its fixed (m,n,S) graded piece is N_{S,m,n}^{RZ} of §12. Let M_S be the rank-eight Ribet spin bimodule.
 
 Construct the chain-level Hecke-equivariant integral (O_0,S)-bimodule structure on N_S^{der}, and a canonical derived contraction by the integral dual generator Q_D^vee of the rank-one factor in
