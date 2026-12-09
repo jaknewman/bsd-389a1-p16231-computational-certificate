@@ -196,7 +196,7 @@ If r_q=0, then m and A are q-adic units and R is divisible by q. Thus
        [1,6,6,3],
        [1,6,6,3],
        [-5,3,3,18]].
-Every 3-by-3 minor of C is identically zero, while its leading 2-by-2 minor is 11. Hence rank_Fq(T_gamma)=2 for every odd inert q≠11. This is exactly the n-2 case (n=4) of Bruinier–Yang's zero-dimensionality criterion. Therefore the ordinary positive-definite top-degree special cycle is finite for every odd defect prime in the primitive sector r_q=0.
+Every 3-by-3 minor of C is identically zero, while its leading 2-by-2 minor is 11. Hence rank_Fq(T_gamma)=2 for every odd inert q≠11. Bruinier–Yang/Soylu's criterion allows ranks n-1, n-2, or n-3 (with the stated technical hypothesis); here n=4 and rank 2 is exactly n-2. Therefore the ordinary positive-definite top-degree special cycle is finite for every odd defect prime in the primitive sector r_q=0.
 
 If r_q>0, the original Gram matrix is divisible by q^(4r_q), so its reduction has rank 0. Dividing the tuple by q^(2r_q) produces a primitive tuple with Gram q^(-4r_q)T_gamma and rank 2 modulo q, but this is a different Fourier coefficient; it does not by itself prove finiteness or the arithmetic degree formula for the original nonprimitive coefficient. Those higher quasi-canonical layers must be retained by the refined Segre-decorated local cycle or by a separate nonprimitive local intersection formula. We do not count this as closed.
 
