@@ -364,6 +364,8 @@ exactly the three local first-jet multiplicities ell_q/log q=2.
 
 The primitive Gram matrix reduces to (3/11)^2 C modulo each q, with C the rank-two matrix in the previous criterion. Thus the local top-degree cycle is finite at all three odd defect places. Li's local derived-intersection formula and Bruinier–Yang's singleton-defect arithmetic degree formula apply at q=7,13,19. The underlying Gross deformation length is m_q=1; with Monroe's arithmetic normalization the corresponding first jet is ell_q=2 log q.
 
+Because m_q=1 at all three defect primes, each local Gross deformation length is exactly one. The corresponding finite local derived intersection has length one and is therefore reduced. For this particular coefficient, the Segre/isogeny decoration introduces no further local thickening: the global refined 1+1+1 cycle is the finite reduced CM-pair stack with the two classes counted above, and each class contributes one local point at each q_i. This closes the representability/finite-length issue for this primitive test coefficient; it does not close the higher quasi-canonical sectors with m_q>1.
+
 Consequently the pair-side 1+1+1 coefficient is exactly
   2 pairs * 6*(2 log 7)*(2 log 13)*(2 log 19)
    =96 log 7 log 13 log 19.
