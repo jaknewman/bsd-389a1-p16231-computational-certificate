@@ -439,11 +439,11 @@ The rank-eight Ribet bimodule M_S (left Eichler order O_0 in M_2(Q), right order
 A precise target is a perfect complex C_{S,gamma}^{der} on the common multi-RZ quotient, equipped with the split Hecke action, and a canonical morphism
   e_{f tensor f} RGamma(X_0(389)^2, K_S)
        --> C_{S,gamma}^{der},
-where K_S is the derived correspondence kernel obtained from M_S and the Segre-decorated pair structure. The finite derived object can be written more concretely. Let P_{m,n,S} be the finite set of isogeny-decorated CM pairs above, and let C_{q_i,gamma} be the perfect local RZ intersection complex retaining the two O_K-actions and gamma. Define
-  C_{S,m,n}^{RZ} =
+where K_S is the derived correspondence kernel obtained from M_S and the Segre-decorated pair structure. For a fixed coefficient, let P_{m,n,S} be the finite set of isogeny-decorated CM pairs and let C_{q_i,gamma} be the perfect local RZ intersection complex retaining both O_K-actions and gamma. Its finite (m,n,S)-graded piece is
+  N_{S,m,n}^{RZ} =
     direct_sum_{gamma in P_{m,n,S}}
-      (C_{q1,gamma} boxtimes^L C_{q2,gamma} boxtimes^L C_{q3,gamma})
-on the common multi-RZ quotient. Its arithmetic degree in the 1+1+1 graded piece is
+      (C_{q1,gamma} boxtimes^L C_{q2,gamma} boxtimes^L C_{q3,gamma}).
+The full direct sum over all admissible (m,n,S), with composition correspondences between the gamma-decorations, is the candidate derived (O_0,S)-bimodule N_S^{der}. The fixed coefficient N_{S,m,n}^{RZ} is only a graded piece; it is not asserted to be stable under the full R_S action. Its arithmetic degree in the 1+1+1 graded piece is
   6 * sum_{gamma in P_{m,n,S}} product_{q in S} ell_q,
 with ell_q=2m_q log q in the inert primitive sector; the underlying local complex has integral length m_q, and ell_q includes the arithmetic log-normalization. The Segre decoration is retained in the direct-sum index, so this is not the unrefined Fourier coefficient that sums over all tuples with Gram matrix T_gamma.
 
@@ -486,10 +486,8 @@ This is not an unrelated extra project: Monroe v15 §18.4–18.5 explicitly warn
 
 The target is now a single, explicit derived determinant comparison. Let
   C_{S,m,n}^{RZ}
-be the common multi-RZ complex of §11, with its ordered Segre decorations and R_S-action, and let M_S be the rank-eight Ribet bimodule. Construct the chain-level Hecke-equivariant integral correspondence
-  K_{S,m,n}^{der}=C_{S,m,n}^{RZ} tensor^L_{R_S} M_S
-on the split modular source, and prove that its f tensor f isotypic determinant, after adjoining the archimedean Green/Deligne complex G_infinity^(2), satisfies
-  det(e_{f tensor f} K_{S,m,n}^{der} tensor G_infinity^(2))
+be the common multi-RZ complex of §11, with its ordered Segre decorations and R_S-action, and let M_S be the rank-eight Ribet bimodule. Construct the chain-level Hecke-equivariant integral (O_0,S)-bimodule complex N_S^{der} from the full Segre-decorated RZ groupoid, and prove that its f tensor f isotypic determinant, after adjoining the archimedean Green/Deligne complex G_infinity^(2), satisfies
+  det(e_{f tensor f} N_S^{der} tensor G_infinity^(2))
        ~= det RGamma_f(K,T_p E).
 
 The comparison must have three properties:
