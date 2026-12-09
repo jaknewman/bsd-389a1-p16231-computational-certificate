@@ -175,6 +175,35 @@ with the reference local sections fixed once and for all. Substituting the previ
 
 This is not a claim that the three degrees are already a single arithmetic intersection on one Shimura variety. It is a precise factorization of the analytic coefficient into three first-order arithmetic pieces.
 
+### The three basic inner forms are one and the same global group
+
+For each i, let V_i be the coherent global five-dimensional quadratic space of signature (3,2) with finite localizations B_i,p^0 orthogonal-sum H, and let mathbb V_i be the incoherent datum with these finite localizations and positive-definite real component. Since Diff(T_gamma,mathbb V_i)={q_i}, the neighboring global quadratic space
+  W_i := V_i^(q_i)
+is obtained by flipping the Hasse invariant at q_i and taking the positive-definite real component.
+
+At q_i, W_i,q_i is the opposite-Hasse framing space B_S,q_i^0 orthogonal-sum H. At q_j for j≠i, B_i is already division at q_j, so V_i,qj=B_S,qj^0 orthogonal-sum H. At p outside S all the quaternion algebras are split. At infinity W_i is positive definite. Hence, for every place v,
+  W_i,v ~= W_j,v   for all i,j.
+By Hasse–Minkowski, the three rational quadratic spaces W_i are isometric. Denote their common isometry class by W_S; it is positive definite of dimension five.
+
+Now apply the basic Rapoport–Zink uniformization. For the Shimura variety attached to V_i at q_i, Li's uniformization identifies the basic inner form I_i by
+  I_i(Q_qi) ~= J_{b_i},   I_i(A_f^{q_i}) ~= SO(V_i)(A_f^{q_i}),
+  I_i^ad(R) compact.
+Its adjoint quadratic space is exactly W_i. Since W_i~=W_S for all i, the three basic inner forms are all the same compact global group
+  I_S^ad = SO(W_S)
+(up to the usual inner conjugacy; the GSpin central lift is fixed by the common similitude character).
+
+This is the crucial gluing fact: the three singleton-defect Rapoport–Zink uniformizations do not have three unrelated global indexing groups. They are three local legs, at q1,q2,q3, of one and the same definite global inner form I_S. The prime-to-q_i adelic factors in the three uniformizations are the corresponding prime-to-q_i parts of I_S.
+
+Consequently there is a canonical common adelic quotient set
+  I_S(Q)\I_S(A_f)/K_S
+after choosing compatible compact opens, and the three local derived intersection complexes can be placed over this same class set. More precisely, the natural multi-place object is the diagonal quotient
+  R_S^(3) = I_S(Q)\[
+       M_{q1} x M_{q2} x M_{q3} x I_S(A_f^S)/K^S
+  ],
+where I_S(Q_qi) acts on M_qi through its Rapoport–Zink quasi-isogeny action. Its three local derived special-cycle complexes have a canonical external product and a determinant line. This is the common finite adelic carrier for the 1+1+1 stratum; it is not an ordinary Shimura variety over Spec Z, but a multi-local uniformization stack.
+
+The pair tuple x_gamma is global in W_S: the local embeddings of its positive rank-four norm space exist at every place, so Hasse–Minkowski supplies a rational embedding into W_S. The Segre decoration from §2.1 then selects the ordered pair structure inside the common I_S-orbit. Monroe's Theorem 18.4 gives its exact orbit multiplicity.
+
 ## 7. What this does and does not close
 
 Closed here:
