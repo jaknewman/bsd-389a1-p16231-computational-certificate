@@ -418,9 +418,7 @@ The common quadratic space has
   C^+(W_S) ~= M_2(B_S).
 Its unique simple left module over Q has dimension 8. The rank-eight Ribet bimodule M_S is precisely an integral lattice in this simple module: the left Eichler order O_0 and right maximal order S generate O_0 tensor S^op, whose rational algebra is M_2(B_S^op) ~= M_2(B_S); the commutant is the quaternion order R_S.
 
-Thus M_S is not merely an auxiliary lattice. It is the integral spin module for the common GSpin_5 inner form, with R_S acting through the commutant, O_0 acting on the split side, and S acting on the second quaternionic factor. This gives the correct algebraic direction for the derived transfer:
-  C_{S,m,n}^{RZ} tensor^L_{R_S} M_S.
-The RZ complex must be a right R_S-module by composition of the isogeny decorations; M_S is a left R_S-module via its centralizer action. The output inherits commuting left O_0 and right S actions. At every p outside S and 389, both O_{0,p} and S_p are split matrix orders, so these are precisely the two split GL_2 Hecke actions on which e_f tensor e_f is defined. At p in S, S_p is division and the corresponding factor is supplied by the derived RZ leg, not by ordinary local Jacquet–Langlands.
+Thus M_S is not merely an auxiliary lattice. It is the integral spin module for the common GSpin_5 inner form, with R_S acting through the commutant, O_0 acting on the split side, and S acting on the second quaternionic factor. This gives the correct algebraic framework for the derived transfer. The fixed (m,n,S) RZ piece is a graded summand and is not by itself an R_S-module. The full Segre-decorated pair groupoid, with composition correspondences across all isogeny degrees, must first be realized as a derived (O_0,S)-bimodule N_S^{der}. The two commuting O_0 and S actions give the two split GL_2 Hecke actions at every p outside S and 389, on which e_f tensor e_f is defined. At p in S, S_p is division and the corresponding factor is supplied by the derived RZ leg, not by ordinary local Jacquet–Langlands.
 
 Geometrically, the split source is the Shimura variety for SO(2,2), namely the product X_0(389) x X_0(389), embedded as the stabilizer of a positive line in the split SO(3,2) Shimura variety. Its two GL_2 factors are exactly the two Hecke factors carried by O_0 and S at primes outside S. The rank-eight bimodule provides the integral lattice kernel for specializing this split SO(2,2) data to the inner SO(B_S) stabilizer of the line in W_S; its derived extension across the three RZ legs is the part still to be proved. Molina's specialization theorem identifies the bimodule attached to a superspecial abelian surface with O_0-action, and its centralizer R_S records the optimal embedding/isogeny decoration. Thus the source of the derived transfer is concretely the product of modular curves, not an abstract Hecke module.
 
@@ -484,9 +482,7 @@ This is not an unrelated extra project: Monroe v15 §18.4–18.5 explicitly warn
 
 ## 14. The one remaining global theorem
 
-The target is now a single, explicit derived determinant comparison. Let
-  C_{S,m,n}^{RZ}
-be the common multi-RZ complex of §11, with its ordered Segre decorations and R_S-action, and let M_S be the rank-eight Ribet bimodule. Construct the chain-level Hecke-equivariant integral (O_0,S)-bimodule complex N_S^{der} from the full Segre-decorated RZ groupoid, and prove that its f tensor f isotypic determinant, after adjoining the archimedean Green/Deligne complex G_infinity^(2), satisfies
+The target is now a single, explicit derived determinant comparison. Let N_S^{der} be the full Segre-decorated RZ groupoid complex, with its commuting (O_0,S)-actions and composition correspondences; its fixed (m,n,S) graded piece is N_{S,m,n}^{RZ} of §6. Let M_S be the rank-eight Ribet spin bimodule. Construct the chain-level Hecke-equivariant integral (O_0,S)-bimodule structure on N_S^{der}, and prove that its f tensor f isotypic determinant, after adjoining the archimedean Green/Deligne complex G_infinity^(2), satisfies
   det(e_{f tensor f} N_S^{der} tensor G_infinity^(2))
        ~= det RGamma_f(K,T_p E).
 
