@@ -150,6 +150,14 @@ This is twice the intersection of the K-canonical lift with the level-zero branc
   m_q=(k+1)+c,
 where the remaining c layers are the higher quasi-canonical levels. Thus the relative-trace determinant identifies the level-zero relative-position contribution, while the full filtered local module must retain the additional c layers and their weights. This is precisely the extra information carried by the centered two-parameter profile of §§13–14; a bare determinant or total index cannot replace that profile. The ramified place 11 is governed separately by the corrected two-branch factor of §19.1.
 
+The same valuations recover the full local branch parameters, not only the determinant. At an inert q in S, set
+  m_q=(v_q(n)+1)/2,   r_q=v_q(11m-389n)/2.
+In the §14.2 sector r_q≤m_q−1, Monroe's parameters are
+  c_q=r_q,   k_q=m_q−1−r_q,
+so that
+  m_q=(k_q+1)+c_q,
+and the exact determinant valuation is 2(k_q+1). The centered profile of §13.2 is a function of these same branch levels and their walls. Thus the global pair invariants (m,n), through M=11m−389n and Phi_gamma, determine both the level-zero relative-position contribution and the higher quasi-canonical depth. In the complementary local type, the corresponding Gross–Keating invariants are the appropriate §13.3(a) data; no new prime-by-prime parameter is introduced.
+
 As an exact check on the first three-prime coefficient (m,n,d)=(5447,154,154), one has M=11, I_gamma=11m^2 and
   |det Phi_gamma| = 389^2 * 154^2/(11 * 5447^2).
 Its valuations at 2, 7, 11 are respectively 2, 2, 1, exactly the local first-jet multiplicities of the two inert factors and the corrected ramified-11 branch for this pair.
