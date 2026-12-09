@@ -8,7 +8,7 @@ This note refines the remaining global comparison problem. The three-prime (`1+1
 
 ## 1. The four coherent quaternionic completions
 
-Let S={q1,q2,q3} be a triple of distinct odd primes inert in K=Q(sqrt(-11)). Let B_S be the definite quaternion algebra ramified exactly at S and infinity. For i=1,2,3, let B_i be the indefinite quaternion algebra ramified exactly at S\{qi}; it is split at infinity. There is also the split algebra B_0=M_2(Q).
+Let S={q1,q2,q3} be a triple of distinct finite ramification places occurring in Monroe's |S|=3 stratum: odd q≠11 are inert in K=Q(sqrt(-11)), the ramified place 11 is allowed under the corrected Section 19 condition, and 2 can also occur. Let B_S be the definite quaternion algebra ramified exactly at S and infinity. For i=1,2,3, let B_i be the indefinite quaternion algebra ramified exactly at S\{qi}; it is split at infinity. There is also the split algebra B_0=M_2(Q).
 
 The incoherent finite/infinite pattern which is division at all qi and split at infinity has Brauer sum 3/2=1/2 mod Z. To obtain a coherent quaternion algebra while retaining split infinity, one must flip an odd number of the three finite invariants. The four possibilities are B_1,B_2,B_3,B_0.
 
@@ -50,17 +50,25 @@ This is the key point: each coherent neighbour has exactly one finite defect, an
 
 ## 4. Known first-order arithmetic formula at each vertex
 
-At qi, the coherent local five-dimensional space V_i,qi is split and admits a self-dual Z_qi-lattice (qi is odd). Its special quasi-endomorphism space is the opposite-Hasse space V'_{i,qi}. The local arithmetic Siegel–Weil theorem of Xuanyou Li, arXiv:2610.31173, Theorem 1.1.1, applies to the nonsingular four-tuple in V'_{i,qi}: the derived intersection of its four special divisors equals the derivative of the normalized local density.
+At qi≠2, the coherent local five-dimensional space V_i,qi is split and admits a self-dual Z_qi-lattice. Its special quasi-endomorphism space is the opposite-Hasse space V'_{i,qi}. The local arithmetic Siegel–Weil theorem of Xuanyou Li, arXiv:2610.31173, Theorem 1.1.1, applies to the nonsingular four-tuple in V'_{i,qi}: the derived intersection of its four special divisors equals the derivative of the normalized local density.
 
-Globally, Bruinier–Yang, JEMS 23 (2021), prove the arithmetic degree formula for positive-definite T when the corresponding top-degree special cycle has arithmetic dimension zero. Here the ambient signature is (3,2), the coefficient rank is 4, and Diff is the singleton {qi}; this is precisely the top-degree positive-definite case.
-
-Thus for each i there is a known first-order arithmetic degree
+Globally, Bruinier–Yang, JEMS 23 (2021), prove the arithmetic degree formula for positive-definite T in the top-degree case with a singleton finite difference place q_i, subject to q_i≠2. Thus for q_i≠2 the arithmetic degree
   A_i(T_gamma) = deg_hat Z_{T_gamma}(V_i)
-which equals the corresponding first derivative of the incoherent genus-four Eisenstein Fourier coefficient, with the theorem's explicit measure/volume normalization.
+is the corresponding first derivative of the incoherent genus-four Eisenstein Fourier coefficient, with the theorem's explicit measure/volume normalization.
+
+The dyadic case is not left without local arithmetic information. Monroe §12.1–12.2 gives Gross's deformation filtration for every inert p, including p=2: if v_p(n)=2m-1, the CM branch has intersection length m, and
+  sigma_p'(0)=2m log p,
+  sigma_p'''(0)=2m(4m^2-3)(log p)^3.
+The layer weights are w_1(k)=2 and w_3(k)=2(12k^2-12k+1), for 1≤k≤m. At p=2, K_2/Q_2 is unramified, so this is the relevant Gross deformation problem. What is not yet supplied by this local calculation is the corresponding global top-degree arithmetic-degree formula on V_i when Diff={2}; Bruinier–Yang's stated finite-place theorem excludes p=2.
+
+At the ramified prime 11, Monroe §12.3 and §19.1 give the ramified CM branch and the corrected local factor
+  sigma_11(s)=11^(v s)-chi(n')11^(-v s).
+It vanishes exactly when chi(n')=+1; the two definite-pair branches account for the two exponential terms.
 
 References:
-- Xuanyou Li, arXiv:2610.31173, Theorem 1.1.1 and the singleton-difference-set formula, https://arxiv.org/abs/2610.31173
+- Xuanyou Li, arXiv:2610.31173, Theorem 1.1.1, https://arxiv.org/abs/2610.31173
 - Bruinier–Yang, https://doi.org/10.4171/JEMS/1040
+- Monroe v15, §§12.1–12.3 and 19.1.
 
 ## 5. Exact analytic factorization of the 1+1+1 stratum
 
@@ -83,15 +91,17 @@ This is not a claim that the three degrees are already a single arithmetic inter
 ## 6. What this does and does not close
 
 Closed here:
-1. The three finite defects can be separated into three singleton-defect coherent neighbours.
-2. A single positive-definite rank-four coefficient T_gamma is represented in each local framing space and has difference set exactly {qi} for the corresponding incoherent datum.
-3. Each local first derivative has an established derived-intersection realization; each global first derivative has the Bruinier–Yang arithmetic degree realization.
-4. The 1+1+1 analytic coefficient is exactly the normalized product of these three first-order pieces.
+1. The three-place defect pattern is separated into three singleton-defect coherent neighbours.
+2. The same positive-definite rank-four coefficient T_gamma, built from the relative-trace lattice Lambda_gamma, is represented in each local framing space and has difference set exactly {qi} for the corresponding incoherent datum.
+3. At every odd qi, the local GSpin first-derivative formula applies; for qi≠2 the global Bruinier–Yang degree formula applies as well.
+4. The dyadic inert local factor is explicitly realized by Gross's lifting filtration, including its first and third moments; the ramified 11 factor is explicitly corrected and its CM branch is described.
+5. The 1+1+1 analytic coefficient is the normalized product of the three isolated local first jets.
 
 Not closed:
+- The global top-degree arithmetic-degree formula at the dyadic singleton place qi=2, or a rigorous reduction of that local contribution to the already known X_0(N)/unitary local formula.
 - The integral gluing morphism from the tensor product of the three arithmetic determinant lines (with the nu_i and c_i normalizations) to the global Selmer determinant line of E/K.
-- Compatibility of that morphism with the isogeny-decorated relative-trace maps Phi_gamma and their exact determinant defects.
-- The archimedean second-jet stratum (the g_2 term) and the one-finite-zero cubic correction (the lambda(gamma) term). Their analytic values are explicit, but their common integral arithmetic realization is not yet constructed.
+- Compatibility of that morphism with the isogeny-decorated relative-trace maps Phi_gamma and their exact determinant defects; the identification of T_gamma's full Fourier orbit with Monroe's decorated-pair multiplicity also has to be proved.
+- The archimedean second-jet stratum (the g_2 term) and the one-finite-zero cubic correction (the lambda(gamma) term). Their analytic values and local layer weights are explicit, but their common integral arithmetic realization is not yet constructed.
 - The final f⊗f projection must still be shown to equal lambda_NT,U composed with delta_U, with scalar Reg_Q(E), and the rank-one twist factor must give the already established height normalization.
 
 ## 7. The actual remaining object
