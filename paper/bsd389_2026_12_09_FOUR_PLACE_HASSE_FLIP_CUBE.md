@@ -132,6 +132,8 @@ Also closed algebraically: R_S is an Eichler order of squarefree level 389 and i
 
 For the target BSD formula over Q, the integral Mordell–Weil decomposition has index one and Sha(E/Q)[2^infinity]=0 is already certified. The twist's 2-primary Sha is an extra issue only if one wants the full BSD formula over K; the direct rank-two determinant target over Q does not require a separate twist-Sha comparison.
 
+Literature boundary: Du's 2026 arithmetic theta-product/doubling theorem at arbitrary level supplies an exact ordinary two-theta arithmetic product identity, including Green and common-component corrections. Its explicit scalar height formula, however, is stated on a Jacobi newform line attached to a weight-two newform of root number -1. The target newform 389a1 has root number +1 and analytic rank 2, so that scalar theorem does not provide the required rank-two L''(E,1) comparison. It is a model for the two-dimensional faces of this cube, not a proof of the third-jet determinant theorem.
+
 Still to construct:
 - The edge correspondences F_{J,v} as actual integral derived correspondences, with their composition laws and signs.
 - The derived cubical totalization and its perfectness/integral determinant line.
