@@ -53,11 +53,11 @@ Here the polarization of q_0 has Gram matrix (1/2)(G_K tensor G_K), with
   G_K = [[2,1],[1,6]]
 in the basis (1,omega). The polarization of Delta has matrix
   J_Delta = [[0,0,0,1],[0,0,-1,0],[0,-1,0,0],[1,0,0,0]].
-Thus the pair lattice is a one-parameter deformation of the tensor-product norm by the Segre determinant. The coefficient is integral in the present order lattice; the displayed half-integral expression is interpreted together with the integral tensor lattice and its polarization.
+Thus the pair lattice is a one-parameter deformation of the tensor-product norm by the Segre determinant. The coefficient can be half-integral; nevertheless the sum is integral on O_K tensor O_K because it is exactly the reduced norm transported by mu_gamma to the integral lattice Lambda_gamma.
 
 The norm-one torus
   T_K^1 x T_K^1 = (Res^1_{K/Q} G_m)^2
-acts on K tensor K by (u,v)(b tensor a)=ub tensor va. It preserves both q_0 and Delta, hence the decorated quadratic structure. The two Segre rulings are exactly the two ordered K-actions. This identifies the reductive symmetry carried by the pair decoration; it is the structure that an enhanced local special-cycle moduli problem must retain.
+acts rationally on K tensor K by (u,v)(b tensor a)=ub tensor va. It preserves both q_0 and Delta, hence the decorated quadratic structure (the integral lattice is preserved by its integral stabilizer). The two Segre rulings are exactly the two ordered K-actions. This identifies the reductive symmetry carried by the pair decoration; it is the structure that an enhanced local special-cycle moduli problem must retain.
 
 Its determinant is
   det(T_gamma)=D^2 I_gamma^2,
@@ -71,6 +71,37 @@ The ordered basis carries more than the Gram matrix: via
 it carries the canonical Segre quadric of decomposable tensors
   z_00 z_11 - z_01 z_10 = 0,
 with its two rulings recording the two ordered CM embeddings. The correct Fourier datum for the pair problem is therefore the **Segre-decorated quadratic lattice** (Lambda_gamma,T_gamma), not the undecorated rank-four Gram matrix alone. For fixed (m,n,S), the pair count in Theorem 18.4 is exactly the multiplicity of this decorated lattice on the quaternionic side. Identifying this decorated multiplicity with the corresponding derived special-cycle orbit is now a sharply defined local-global matching problem.
+
+### Exact odd-prime test case S={7,13,19}
+
+The Kronecker symbols are
+  chi_{-11}(7)=chi_{-11}(13)=chi_{-11}(19)=-1,
+  chi_{-11}(3)=+1.
+Take
+  d=n=7*13*19=1729,  L=3,
+  m=(L+389d)/11=61144,
+  M=11m-389n=3.
+Then S(n)={7,13,19}, 11 does not divide n, and Theorem 18.4 gives exactly
+  delta(n) r(M) r(n/d) = 1*2*1 = 2
+definite pairs modulo sign. Here N(a')=3 and N(b')=1.
+
+For these data A=3/11, B=1/11, D=672581. The common Gram matrix of the two pair lattices is
+  [[7477177472, 3738588736, 3738588736, 22431348984],
+   [3738588736, 22431532416, -18692760248, 11215766208],
+   [3738588736, -18692760248, 22431532416, 11215766208],
+   [22431348984, 11215766208, 11215766208, 67294597248]].
+Its leading principal minors are positive, and
+  det(T_gamma)=2^12*3^2*7^2*13^2*19^2*389^2*7643^4
+              = D^2 I_gamma^2,
+  I_gamma=3m^2=11215766208.
+The rank of T_gamma modulo each of 7,13,19 is exactly 3. Since the genus is 4 and the ambient SO space has signature (3,2), this is the n-1 case in Bruinier–Yang's zero-dimensionality criterion. Thus the positive-definite top-degree special cycle is finite at each of the three odd defect primes.
+
+The per-pair triple term is exactly
+  6(2 log 7)(2 log 13)(2 log 19)
+    =48 log 7 log 13 log 19.
+The two pairs give
+  96 log 7 log 13 log 19.
+This is a concrete coefficient for which all three singleton arithmetic Siegel–Weil formulas are available at odd residue characteristic; the prime 2 is a non-defect place in each of the three formulas.
 
 ## 3. A common positive-definite rank-four coefficient
 
@@ -88,7 +119,7 @@ At each qi the local special quasi-endomorphism space attached to the split cohe
   V'_{i,qi} ~= B_S,qi^0 orthogonal-sum H.
 Thus the same rank-four tuple T_gamma is represented in V'_{i,qi}. Its lattice, not merely its rational span, retains the pair-dependent index I_gamma.
 
-## 3. The singleton difference-set calculation
+## 4. The singleton difference-set calculation
 
 Let mathbb V_i be the standard incoherent quadratic datum whose finite localizations are V_i,p and whose real localization is positive definite of dimension 5. This is incoherent because it differs from the coherent global V_i at infinity.
 
@@ -104,7 +135,7 @@ Consequently
 
 This is the key point: each coherent neighbour has exactly one finite defect, and the same positive-definite rank-four coefficient T_gamma is used for all three neighbours.
 
-## 4. Known first-order arithmetic formula at each vertex
+## 5. Known first-order arithmetic formula at each vertex
 
 At qi≠2, the coherent local five-dimensional space V_i,qi is split and admits a self-dual Z_qi-lattice. Its special quasi-endomorphism space is the opposite-Hasse space V'_{i,qi}. The local arithmetic Siegel–Weil theorem of Xuanyou Li, arXiv:2610.31173, Theorem 1.1.1, applies to the nonsingular four-tuple in V'_{i,qi}: the derived intersection of its four special divisors equals the derivative of the normalized local density.
 
@@ -126,7 +157,7 @@ References:
 - Bruinier–Yang, https://doi.org/10.4171/JEMS/1040
 - Monroe v15, §§12.1–12.3 and 19.1.
 
-## 5. Exact analytic factorization of the 1+1+1 stratum
+## 6. Exact analytic factorization of the 1+1+1 stratum
 
 Write d_i=W'_{T_gamma,qi}(0) for the unique vanishing local Whittaker derivative in the i-th coherent-neighbour datum, and
   nu_i = product_{v != qi} W^{(i)}_{T_gamma,v}(0)
@@ -144,7 +175,7 @@ with the reference local sections fixed once and for all. Substituting the previ
 
 This is not a claim that the three degrees are already a single arithmetic intersection on one Shimura variety. It is a precise factorization of the analytic coefficient into three first-order arithmetic pieces.
 
-## 6. What this does and does not close
+## 7. What this does and does not close
 
 Closed here:
 1. The three-place defect pattern is separated into three singleton-defect coherent neighbours.
@@ -160,7 +191,7 @@ Not closed:
 - The archimedean second-jet stratum (the g_2 term) and the one-finite-zero cubic correction (the lambda(gamma) term). Their analytic values and local layer weights are explicit, but their common integral arithmetic realization is not yet constructed.
 - The final f⊗f projection must still be shown to equal lambda_NT,U composed with delta_U, with scalar Reg_Q(E), and the rank-one twist factor must give the already established height normalization.
 
-## 7. A single integral object glues the finite lattice defects
+## 8. A single integral object glues the finite lattice defects
 
 The local relative-trace defects are not unrelated indices. They are the primary components of one global finite module:
   C_gamma = R_S/Lambda_gamma,
@@ -220,7 +251,7 @@ Its valuations at 2, 7, 11 are respectively 2, 2, 1, exactly the local first-jet
 
 This constructs the **finite lattice determinant line** canonically. It does not yet construct the map from that line to the Selmer determinant: the latter also requires the archimedean Green 2-jet and the integral f⊗f correspondence.
 
-## 8. The exact integrality criterion for the final comparison
+## 9. The exact integrality criterion for the final comparison
 
 The remaining morphism must land in the BSD determinant line with its integral lattice, not merely in its rationalization. Under the established restriction-of-scalars normalization,
   det(H_K^BSD) = 8 Reg_Q(E) * hhat_{E^{-11}}(Q_D).
@@ -239,7 +270,7 @@ The only possible integer is 1600. Thus the exact integral morphism would force 
 
 This is a conditional implication, not a proof of the morphism. It identifies exactly what the final construction must deliver and why the factor 1600 is decisive.
 
-## 9. The full-rank adjoint tensor avoids the rank-one obstruction
+## 10. The full-rank adjoint tensor avoids the rank-one obstruction
 
 The pair-dependent map Phi_gamma supplies a natural rank-three tensor, not a prime-indexed vector. It maps B_S^0 to sl(K), so define
   Q_gamma(x,y) = -Tr_K(Phi_gamma(x) Phi_gamma(y)).
@@ -259,7 +290,7 @@ If that derived correspondence makes Q_ar integral and Hecke-equivariant on Gamm
   Q_ar = c_E delta_U
 for one scalar c_E. The required arithmetic comparison is exactly c_E=Reg_Q(E). This reduces the matrix comparison to one scalar, but the canonical derived cycle/regularization proving that Q_ar is an integral arithmetic class is still not constructed.
 
-## 10. The actual remaining object
+## 11. The actual remaining object
 
 The correct target is now more precise than a generic “third-order arithmetic Siegel–Weil theorem”:
 
