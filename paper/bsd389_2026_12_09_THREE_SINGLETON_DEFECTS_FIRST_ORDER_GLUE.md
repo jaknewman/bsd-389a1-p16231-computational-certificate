@@ -164,7 +164,26 @@ Its valuations at 2, 7, 11 are respectively 2, 2, 1, exactly the local first-jet
 
 This constructs the **finite lattice determinant line** canonically. It does not yet construct the map from that line to the Selmer determinant: the latter also requires the archimedean Green 2-jet and the integral f⊗f correspondence.
 
-## 8. The actual remaining object
+## 8. The exact integrality criterion for the final comparison
+
+The remaining morphism must land in the BSD determinant line with its integral lattice, not merely in its rationalization. Under the established restriction-of-scalars normalization,
+  det(H_K^BSD) = 8 Reg_Q(E) * hhat_{E^{-11}}(Q_D).
+On the rank-two invariant factor, the required projection is
+  lambda_NT,U composed with delta_U : (Gamma^2 U) tensor (Gamma^2 U) --> (det U)^2,
+with scalar Reg_Q(E); the anti-invariant rank-one factor contributes 2 hhat_{E^{-11}}(Q_D).
+
+The modular-symbol projector has exact denominator 40 on the f-line, hence denominator 40^2=1600 on f tensor f. Therefore the proposed integral determinant-line morphism, if constructed with the finite lattice line above and the archimedean Green 2-jet, implies
+  1600 Xi_E is an integer.
+
+The already rigorous interval is
+  0.9999230069151 < Xi_E < 1.0000761857286,
+so
+  1599.87681106416 < 1600 Xi_E < 1600.12189716576.
+The only possible integer is 1600. Thus the exact integral morphism would force Xi_E=1, and the rank-three BSD equality would follow with the stated height normalization.
+
+This is a conditional implication, not a proof of the morphism. It identifies exactly what the final construction must deliver and why the factor 1600 is decisive.
+
+## 9. The actual remaining object
 
 The correct target is now more precise than a generic “third-order arithmetic Siegel–Weil theorem”:
 
