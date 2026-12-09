@@ -552,3 +552,28 @@ forces 1600 Xi_E=1600 and hence Xi_E=1.
 
 **Status:** the common global inner form, the global pair tuple, the finite CM-pair moduli, the exact relative-trace determinant, the primitive odd 1+1+1 local arithmetic, the index-one Mordell–Weil descent, and Sha(E/Q)[2^infinity]=0 are established. The derived Ribet-bimodule extension to the rank-two Selmer determinant, including the archimedean Green comparison and primitivity at every p, is not yet proved. This is the single remaining global theorem for BSD of 389a1/Q.
 
+
+## 21. The comparison is now a precise family of local determinant morphisms
+
+For each coefficient prime p and each auxiliary place q_i, denote by
+  D_{q_i,p}^{RZ}
+the determinant line of the p-adic realization of the Segre-decorated local RZ intersection complex. For p≠q_i this is the étale realization; for p=q_i it must be constructed through the crystalline/prismatic realization on the integral RZ model. Let
+  L_{q_i,p}^{BK}
+  := det C_f(Q_{q_i},T_pE) tensor det RGamma(Q_{q_i},T_pE)^{-1}
+be the local determinant factor in the Selmer triangle of §17.
+
+The missing local comparison is a family of integral morphisms
+  rho_{q_i,p}: D_{q_i,p}^{RZ} --> L_{q_i,p}^{BK},
+for every i and every p, satisfying:
+- compatibility with the two commuting Hecke actions from O_0 and S;
+- compatibility with the pair-composition correspondences and the rational frame cocycle of §10;
+- preservation of the integral lattice defect I_gamma and the Gross filtration;
+- compatibility under change of coefficient prime p, including the crystalline/étale comparison when p=q_i;
+- primitivity on the f tensor f isotypic determinant after contraction by Q_D^vee.
+
+Tensoring the three determinant-line maps rho_{q_i,p}, adjoining the archimedean Green/Deligne map, and applying the Selmer determinant triangle gives the required global comparison map. This is the exact chain of constructions; no tensor product of distinct-prime torsion complexes is involved.
+
+The odd-prime local arithmetic Siegel–Weil input is available from Li's Theorem 1.1.1 for p≠2, while the almost-self-dual weighted-cycle formula of He–Zhang–Zhu is available for p>3. Neither theorem constructs rho_{q_i,p}: they identify local intersection numbers with local density derivatives, not the p-adic étale/crystalline realization of the Ribet-bimodule CM correspondence with the Bloch–Kato local-condition determinant. The higher-order number-field comparison is likewise not supplied by the function-field shtuka theorem: Feng–Yun–Zhang's r-leg construction is over function fields, and their paper explicitly says that no analogue of the r>1 shtuka spaces is presently known over number fields.
+
+Thus the single remaining theorem is no longer an unspecified global gluing assertion. It is the construction of this compatible family rho_{q_i,p}, together with its archimedean realization and proof of primitivity. If it is established, the Selmer determinant triangle performs the global assembly canonically.
+
