@@ -37,8 +37,8 @@ The vertices most directly used in the rank-two comparison are:
 | {infinity,q2,q3} | definite algebra ramified at q1,infinity | definite |
 
 For each coherent vertex put
-  W_J = B_J^0 orthogonal-sum H,
-where H is a hyperbolic plane. If infinity is not in J, W_J has signature (3,2); if infinity is in J, W_J is positive definite of signature (5,0).
+  W_J = (B_J, Nrd) orthogonal-sum <1>.
+If infinity is not in J, B_J is split over R, its norm form has signature (2,2), and W_J has signature (3,2). If infinity is in J, B_J is definite over R, its norm form is positive definite, and W_J has signature (5,0). At the finite RZ places q_i, the local space W_{S,q_i} is isometric to the special quasi-endomorphism space B_{S,q_i}^0 orthogonal-sum H; this is the local isometry verified in §3.
 
 The split vertex J=S is the SO(2,2) source X_0(389) x X_0(389), embedded as the stabilizer of a positive line in the split SO(3,2) Shimura variety. The three singleton vertices J={qi} are the coherent neighbours with one finite defect removed. The vertex J={infinity} is the compact inner group I_S=GSpin(W_S) that simultaneously uniformizes all three local RZ legs.
 
