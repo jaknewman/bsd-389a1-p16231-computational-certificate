@@ -444,7 +444,7 @@ is the corresponding right R_S-complex, while the inverse functor on locally fre
 
 The remaining map is therefore not an ordinary automorphic lift. It is the integral derived comparison from this Segre-decorated (O_0,S)-bimodule to the f tensor f modular motive and then to the Kummer/Selmer determinant. The explicit local RZ complexes, the spin bimodule, and the graded pair multiplicities specify its source; the Selmer determinant and the archimedean Green/Deligne factor specify its target. The construction and quasi-isomorphism are still unproved.
 
-## 13. The 2-primary audit required by the base-change descent
+## 13. The 2-primary audit and the direct rank-two target
 
 The restriction-of-scalars lattice ambiguity is already closed for this curve:
   [E(K):E(Q)+phi(E^{-11}(Q))]=1.
@@ -453,30 +453,31 @@ The standard regulator and period normalizations are also exact:
   Omega_{E/K}^BSD=(1/2) Omega_E^BSD Omega_{E^{-11}}^BSD.
 Thus no unknown Mordell–Weil index or regulator power of 2 remains.
 
-There is an exact 2-descent certificate for E/Q:
+There is an exact 2-descent certificate for the target curve E/Q:
   dim_F2 Sel_2(E/Q)=2=rank E(Q),
   Sha(E/Q)[2^infinity]=0.
-The committed Sage certificate is verification/bsd389_sha_two_primary_exact.py; it uses the proven Simon 2-descent bounds (2,2), together with E(Q)[2]=0. This closes the invariant-factor 2-primary term.
+The committed user-run Sage certificate records two independent 2-Selmer computations (PARI and mwrank), both dimension 2, matching the proven rank 2. Hence the entire 2-primary subgroup of Sha(E/Q) is zero.
 
-The corresponding twist term is not yet certified. In the project's integral model
+The rank-one twist term is not yet certified at 2. In the project's integral model
   E^{-11}: y_D^2+y_D=x_D^3-11x_D^2-242x_D-333,
-the generator is Q_D=(-11/4,117/8); after x_LMFDB=x_D-4 this is the generator (-27/4,117/8) on 47069h1. The current exact 2-Selmer certificate covers only 389a1, not E^{-11}. Since E^{-11}(Q)[2]=0, a proven Simon 2-descent output (rank lower bound, Sel_2 upper bound)=(1,1) would force Sha(E^{-11}/Q)[2^infinity]=0. I have now added the exact Sage gate at verification/bsd389_twist_minus11_sha2_simon.py, but it has not been run in this environment; no PASS is asserted.
+the generator is Q_D=(-11/4,117/8); after x_LMFDB=x_D-4 this is the generator (-27/4,117/8) on 47069h1. I have added the matching Sage gate at verification/bsd389_twist_minus11_sha2_simon.py, but it has not been run; no PASS is asserted.
 
-This is not an unrelated extra project: Monroe v15 §18.4–18.5 explicitly warns that the rank-three base-change leading-term comparison remains determined only up to a power of 2 unless the 2-primary Sha comparison is supplied. The MW index-one and height/period calculations remove the lattice and normalization ambiguities, but they do not prove the missing twist 2-Selmer bound. The final determinant morphism must either incorporate this 2-primary Selmer comparison or avoid the rank-one twist descent entirely.
+This distinction matters for the route, not for the target. Monroe v15 §18.4–18.5 warns that the *full rank-three BSD quotient over K* is only compared up to a power of 2 unless the twist's 2-primary Sha is handled. But our target is the rank-two BSD formula for E/Q. The direct determinant-line descent to E/Q can bypass a separate BSD comparison for the twist: it must contract the free rank-one factor by Q_D^vee at the derived level and land directly in the E/Q Selmer determinant. The known Sha(E/Q)[2^infinity]=0 then supplies the target's 2-primary input. The twist gate is needed only if one additionally wants to assert the full BSD formula over K.
 
 ## 14. The one remaining global theorem
 
-The target is now a single, explicit derived determinant comparison. Let N_S^{der} be the full Segre-decorated RZ groupoid complex, with its commuting (O_0,S)-actions and composition correspondences; its fixed (m,n,S) graded piece is N_{S,m,n}^{RZ} of §6. Let M_S be the rank-eight Ribet spin bimodule. Construct the chain-level Hecke-equivariant integral (O_0,S)-bimodule structure on N_S^{der}, and prove that its f tensor f isotypic determinant, after adjoining the archimedean Green/Deligne complex G_infinity^(2), satisfies
-  det(e_{f tensor f} N_S^{der} tensor G_infinity^(2))
-       ~= det RGamma_f(K,T_p E).
+The target is the **primitive integral rank-two derived zeta element over Q**, not a separate full BSD formula for the twist. Let N_S^{der} be the full Segre-decorated RZ groupoid complex, with its commuting (O_0,S)-actions and composition correspondences; its fixed (m,n,S) graded piece is N_{S,m,n}^{RZ} of §12. Let M_S be the rank-eight Ribet spin bimodule.
 
-The comparison must have three properties:
-1. It is independent of the chosen coherent neighbour q_i, because all three local RZ legs are uniformized by the same I_S=GSpin(W_S).
-2. On the rank-two invariant factor it induces exactly
-     lambda_NT,U composed with delta_U : (Gamma^2 U) tensor (Gamma^2 U) -> (det U)^2,
-   with scalar Reg_Q(E); on the anti-invariant rank-one factor it gives the established height hhat_{E^{-11}}(Q_D), with total BSD normalization det(H_K^BSD)=8 Reg_Q(E) hhat_{E^{-11}}(Q_D).
-3. It incorporates the exact 2-primary comparison for the rank-one twist (or gives a direct integral descent that bypasses it).
-4. It respects the integral lattice, including the finite defect
+Construct the chain-level Hecke-equivariant integral (O_0,S)-bimodule structure on N_S^{der}, and a canonical derived contraction by the integral dual generator Q_D^vee of the rank-one factor in
+  E(K)_free = E(Q)_free direct-sum Z Q_D.
+The resulting class must be
+  z_E^(2) in det_{Z_p} C_f(E/Q,T_pE)
+for every p, compatibly under change of p, and must satisfy:
+
+1. **Primitivity:** z_E^(2) is primitive in the integral Bloch–Kato determinant lattice at every p. This is the arithmetic statement which controls the finite Selmer quotient and Sha(E/Q)[p^infinity].
+2. **Hecke/adjoint identification:** after e_f tensor e_f, the induced pairing on Gamma^2 U is exactly lambda_NT,U composed with delta_U, with scalar Reg_Q(E).
+3. **Archimedean realization:** the real regulator of z_E^(2) is L''(E,1)/(2 Omega_E^BSD), with the exact Tamagawa and torsion normalizations. The rank-one factor L'(E^{-11},1) is used only through the established Gross–Zagier formula to normalize the contraction by Q_D^vee; no separate twist-Sha comparison is part of this rank-two target.
+4. **Integrality:** the correspondence absorbs the exact finite defect
      |det Phi_gamma|=(389d)^2 I_gamma/(121m^4)
    and the modular projector denominator 40^2=1600.
 
@@ -484,4 +485,5 @@ If this integral morphism is proved, then 1600 Xi_E is an integer. The rigorous 
   0.9999230069151 < Xi_E < 1.0000761857286
 forces 1600 Xi_E=1600 and hence Xi_E=1.
 
-**Status:** the common global inner form, the global pair tuple, the finite CM-pair moduli, the exact relative-trace determinant, and the primitive odd 1+1+1 local arithmetic are constructed. The derived Ribet-bimodule extension to the Selmer determinant, including the archimedean Green comparison, is not yet proved. BSD is therefore not closed.
+**Status:** the common global inner form, the global pair tuple, the finite CM-pair moduli, the exact relative-trace determinant, the primitive odd 1+1+1 local arithmetic, the index-one Mordell–Weil descent, and Sha(E/Q)[2^infinity]=0 are established. The derived Ribet-bimodule extension to the rank-two Selmer determinant, including the archimedean Green comparison and primitivity at every p, is not yet proved. This is the single remaining global theorem for BSD of 389a1/Q.
+
