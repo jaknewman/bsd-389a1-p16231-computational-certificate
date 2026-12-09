@@ -501,7 +501,27 @@ This is compatible with the existing exact finite quotient C_gamma=R_S/Lambda_ga
 
 **Consequence for §12:** N_{S,m,n}^{RZ} is at present only a product-base external object together with a numerical weight. Its asserted global derived (O_0,S)-bimodule structure is not established until a determinant-level descent is constructed. No global arithmetic degree is claimed from the external product alone.
 
-## 16. The one remaining global theorem
+## 17. The Selmer determinant has a canonical global gluing triangle
+
+The target determinant is not an ad hoc tensor product. Fix a prime p and a finite set Sigma containing p, 389, and the three auxiliary primes. Let T=T_pE and choose the Bloch–Kato local-condition complexes C_f(Q_v,T). In the standard Selmer-complex convention put
+  C_f(Q,T) = Cone( RGamma(G_{Q,Sigma},T)
+                    direct_sum_v C_f(Q_v,T)
+                    --> direct_sum_v RGamma(Q_v,T) )[-1].
+The defining distinguished triangle gives the canonical determinant identity
+  det C_f(Q,T) ~= det RGamma(G_{Q,Sigma},T)
+       tensor (tensor_v det C_f(Q_v,T))
+       tensor (tensor_v det RGamma(Q_v,T))^{-1}.
+This is the exact global determinant gluing law; it is functorial in morphisms of local-condition complexes and compatible with the Poitou–Tate duality structure.
+
+It identifies the precise slots into which the local RZ constructions must map. For each q_i, the derived cycle/relative-trace construction must produce a morphism to the corresponding local-condition determinant ratio
+  det C_f(Q_{q_i},T) tensor det RGamma(Q_{q_i},T)^{-1},
+after p-adic étale realization and the f tensor f projector. The archimedean Green/Deligne realization must supply the real comparison factor. The global Galois complex supplies the remaining common factor.
+
+The three local degree functionals then combine by tensor product of determinant **lines**, while the Selmer complex itself is assembled by the mapping-cone triangle above. No derived tensor product of distinct-prime torsion complexes is used. This cleanly separates the two categorical operations and removes the ambiguity in the previous formulation.
+
+What remains unproved is the comparison morphism from the Segre-decorated RZ/Morita object to these local Bloch–Kato determinant ratios, with compatibility under the two Hecke actions and the real Green realization. If that map exists with the calculated local sections, the Selmer triangle supplies the global target and there is no further abstract “gluing of determinant lines” to invent.
+
+## 18. The one remaining global theorem
 
 The target is the **primitive integral rank-two derived zeta element over Q**, not a separate full BSD formula for the twist. Let N_S^{der} be the full Segre-decorated RZ groupoid complex, with its commuting (O_0,S)-actions and composition correspondences; its fixed (m,n,S) graded piece is N_{S,m,n}^{RZ} of §12. Let M_S be the rank-eight Ribet spin bimodule.
 
