@@ -366,7 +366,22 @@ If that derived correspondence makes Q_ar integral and Hecke-equivariant on Gamm
   Q_ar = c_E delta_U
 for one scalar c_E. The required arithmetic comparison is exactly c_E=Reg_Q(E). This reduces the matrix comparison to one scalar, but the canonical derived cycle/regularization proving that Q_ar is an integral arithmetic class is still not constructed.
 
-## 11. The actual remaining object
+## 11. Why the f x f bridge must be derived, not ordinary Yoshida/Jacquet–Langlands
+
+The common group I_S is an inner form of GSp_4, but it does **not** follow that the ordinary Yoshida lift of (pi_f,pi_{f^{-11}}) lives on I_S. At every odd inert q in S, both pi_{f,q} and pi_{f^{-11},q} are unramified principal series: the quadratic character chi_{-11} is unramified at q and merely changes the unramified Satake parameter. For the local GSp_4 L-packet attached to a pair of GL_2 parameters, the case in which at least one GL_2 parameter is not essentially square-integrable has a singleton packet on the split GSp_4 side; the non-split inner member occurs in the discrete/discrete case. This is precisely the local obstruction here.
+
+Thus the following shortcut is ruled out: transfer f and f^{-11} separately to B_S^×, or invoke the ordinary Yoshida packet on the compact inner form. It would contradict local Jacquet–Langlands and the local packet classification.
+
+The correct bridge must retain the derived local Rapoport–Zink complexes before taking their Euler characteristics. The common group I_S supplies their diagonal global quotient, while the split modular Hecke projector remains on the source. The rank-eight Ribet bimodule M_S (left Eichler order O_0 in M_2(Q), right order S in B_S, centralizer R_S) is the natural integral kernel candidate: R_S acts on M_S, and the pair element gamma acts through this centralizer. The required construction is a chain-level, Hecke-equivariant correspondence built from this bimodule and the three local derived intersection complexes; it is not an automorphic transfer of representations.
+
+A precise target is a perfect complex C_{S,gamma}^{der} on the common multi-RZ quotient, equipped with the split Hecke action, and a canonical morphism
+  e_{f tensor f} RGamma(X_0(389)^2, K_S)
+       --> C_{S,gamma}^{der},
+where K_S is the derived correspondence kernel obtained from M_S and the Segre-decorated pair structure. The morphism must be integral, compatible with the determinant defect
+  |det Phi_gamma|=(389d)^2 I_gamma/(121m^4),
+and functorial in the three RZ legs. The existing rank-eight bimodule gives the algebraic lattice kernel; the derived extension and its comparison with the Kummer/ Selmer complex are not yet proved.
+
+## 12. The actual remaining object
 
 The correct target is now more precise than a generic “third-order arithmetic Siegel–Weil theorem”:
 
