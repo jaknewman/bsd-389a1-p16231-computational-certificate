@@ -418,16 +418,27 @@ The morphism must be integral, compatible with the determinant defect
   |det Phi_gamma|=(389d)^2 I_gamma/(121m^4),
 and functorial in the three RZ legs. The existing rank-eight bimodule gives the algebraic lattice kernel; the derived extension and its comparison with the Kummer/Selmer complex are not yet proved.
 
-## 12. The actual remaining object
+## 12. The one remaining global theorem
 
-The correct target is now more precise than a generic “third-order arithmetic Siegel–Weil theorem”:
+The target is now a single, explicit derived determinant comparison. Let
+  C_{S,m,n}^{RZ}
+be the common multi-RZ complex of §11, with its ordered Segre decorations and R_S-action, and let M_S be the rank-eight Ribet bimodule. Construct the chain-level Hecke-equivariant integral correspondence
+  K_{S,m,n}^{der}=M_S tensor^L_{R_S} C_{S,m,n}^{RZ}
+on the split modular source, and prove that its f tensor f isotypic determinant, after adjoining the archimedean Green/Deligne complex G_infinity^(2), satisfies
+  det(e_{f tensor f} K_{S,m,n}^{der} tensor G_infinity^(2))
+       ~= det RGamma_f(K,T_p E).
 
-Construct a canonical integral morphism
-  tensor_{i=1}^3 Det(RGamma_hat(Z_{T_gamma}(V_i)))  --->  Det(RGamma_f(K,T_p E))
-with the explicit inverse local normalizations nu_i and c_i, together with the archimedean Green second-jet correction. It must be independent of the chosen coherent vertex and compatible with the pair-dependent relative-trace maps. After the f⊗f projection, it must induce the integral adjoint pairing on Gamma^2 U and hence the Néron–Tate scalar Reg_Q(E).
+The comparison must have three properties:
+1. It is independent of the chosen coherent neighbour q_i, because all three local RZ legs are uniformized by the same I_S=GSpin(W_S).
+2. On the rank-two invariant factor it induces exactly
+     lambda_NT,U composed with delta_U : (Gamma^2 U) tensor (Gamma^2 U) -> (det U)^2,
+   with scalar Reg_Q(E); on the anti-invariant rank-one factor it gives the established height hhat_{E^{-11}}(Q_D), with total BSD normalization det(H_K^BSD)=8 Reg_Q(E) hhat_{E^{-11}}(Q_D).
+3. It respects the integral lattice, including the finite defect
+     |det Phi_gamma|=(389d)^2 I_gamma/(121m^4)
+   and the modular projector denominator 40^2=1600.
 
-The determinant defects of the existing relative-trace maps are already explicit:
-  |det Phi_gamma| = (389 d)^2 I_gamma/(121 m^4).
-They are the available transition scalars, but the determinant-line cocycle and the global morphism have not yet been proved.
+If this integral morphism is proved, then 1600 Xi_E is an integer. The rigorous interval
+  0.9999230069151 < Xi_E < 1.0000761857286
+forces 1600 Xi_E=1600 and hence Xi_E=1.
 
-**Status:** substantial reduction of the three-prime stratum to established first-order arithmetic formulas; BSD is not closed.
+**Status:** the common global inner form, the global pair tuple, the finite CM-pair moduli, the exact relative-trace determinant, and the primitive odd 1+1+1 local arithmetic are constructed. The derived Ribet-bimodule extension to the Selmer determinant, including the archimedean Green comparison, is not yet proved. BSD is therefore not closed.
