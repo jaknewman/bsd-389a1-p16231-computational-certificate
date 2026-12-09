@@ -261,7 +261,7 @@ therefore define an ordered pair of maximal norm-one tori
   T_K^1 x T_K^1 -> SL_1(B_S) x SL_1(B_S).
 Since K is imaginary quadratic, this torus is anisotropic at infinity. Its level-structured Shimura set is finite.
 
-The isogeny-decorated pair attached to gamma is exactly a point of this torus-decorated moduli problem: the two torus actions are the two ordered Segre rulings, and gamma is the intertwining isogeny. Conversely, an ordered pair of optimal K-embeddings in B_S is conjugate by Skolem–Noether; the level and norm conditions recover gamma up to O_K^×={±1}. Thus the pair set is not an arbitrary labeling: it is the finite moduli set of ordered CM-torus embeddings with the prescribed integral isogeny.
+The isogeny-decorated pair attached to gamma is exactly a point of this torus-decorated moduli problem: the two torus actions are the two ordered Segre rulings, and gamma is the intertwining isogeny. Conversely, Skolem–Noether says that an ordered pair of optimal K-embeddings is intertwined by a K^×-torsor of conjugating elements. The integral isogeny/ideal decoration and its prescribed norm and index select the relevant element; the remaining automorphisms of the CM order are O_K^×={±1}. Thus the pair set is not an arbitrary labeling: it is the finite moduli set of ordered CM-torus embeddings together with the prescribed integral isogeny.
 
 For fixed (m,n,S), its cardinality is the exact Monroe count
   #P_{m,n,S}=delta(n) r(11m-389n) r(n/d).
