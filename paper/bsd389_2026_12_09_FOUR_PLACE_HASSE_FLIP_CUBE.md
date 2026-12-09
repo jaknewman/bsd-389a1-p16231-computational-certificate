@@ -110,6 +110,8 @@ Proved:
 5. The pair-dependent relative-trace determinant and the primitive all-odd 1+1+1 coefficient.
 6. The exact archimedean function g2(u) and the exact local Gross jet weights.
 
+There is a useful scalar-normalization shortcut. The Hecke-equivariant pairing on Sym^2 U is unique up to one scalar, since the E-isotypic Sym^2 representation is irreducible. The primitive coefficient S={7,13,19}, (m,n)=(61144,1729), has nonzero pair-side arithmetic degree 96 log(7)log(13)log(19), and all three defect primes are odd. If the derived cube's f tensor f projection of this coefficient is nonzero, it determines the single scalar c_E; no separate dyadic singleton arithmetic-degree formula is then needed to normalize the rank-two pairing. The nonvanishing of that projected coefficient is part of the missing Hecke-equivariant correspondence, not assumed here.
+
 Also closed algebraically: R_S is an Eichler order of squarefree level 389 and is hereditary. The rank-eight spin bimodule M_S is a finite torsion-free left R_S-module, hence projective. Therefore tensoring a right R_S-complex with M_S introduces no higher Tor; once the pair-groupoid action exists, the derived Morita transfer is perfect and exact.
 
 For the target BSD formula over Q, the integral Mordell–Weil decomposition has index one and Sha(E/Q)[2^infinity]=0 is already certified. The twist's 2-primary Sha is an extra issue only if one wants the full BSD formula over K; the direct rank-two determinant target over Q does not require a separate twist-Sha comparison.
