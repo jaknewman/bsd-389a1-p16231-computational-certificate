@@ -183,7 +183,25 @@ The only possible integer is 1600. Thus the exact integral morphism would force 
 
 This is a conditional implication, not a proof of the morphism. It identifies exactly what the final construction must deliver and why the factor 1600 is decisive.
 
-## 9. The actual remaining object
+## 9. The full-rank adjoint tensor avoids the rank-one obstruction
+
+The pair-dependent map Phi_gamma supplies a natural rank-three tensor, not a prime-indexed vector. Define on B_S^0
+  Q_gamma(x,y) = -Tr_K(Phi_gamma(x) Phi_gamma(y)).
+It is symmetric and nondegenerate. Its Gram determinant is the determinant of the invariant adjoint trace form multiplied by (det Phi_gamma)^2. In the divided-power basis of Gamma^2 U, the same invariant form is exactly delta_U:
+  Gamma^2 U ~= sl(U) tensor det(U),
+  -tr(XY) <--> delta_U.
+
+Let omega_gamma^(3) denote the complete third-jet weight of the pair: the pure one-place third derivatives, the archimedean second-jet/one-finite-first-jet terms, and the three-place 1+1+1 terms. Each of these coefficients is now explicit from the local Gross profiles, the corrected 11-branch, and the closed polylogarithmic g_2.
+
+The natural arithmetic candidate is therefore the Hecke-projected full-rank tensor
+  Q_ar = sum_{decorated CM pairs gamma} omega_gamma^(3) Q_gamma,
+with the sum interpreted by the canonical arithmetic regularization, not by an arbitrary cutoff. This construction is pair-dependent and tensor-valued, so it avoids the proved impossibility of a universal fixed rank-one vector v_q for each prime.
+
+If the derived isogeny-groupoid construction makes Q_ar integral and Hecke-equivariant on Gamma^2 U, irreducibility of Sym^2 forces
+  Q_ar = c_E delta_U
+for one scalar c_E. The required arithmetic comparison is exactly c_E=Reg_Q(E). This reduces the matrix comparison to one scalar, but the canonical derived cycle/regularization proving that Q_ar is an integral arithmetic class is still not constructed.
+
+## 10. The actual remaining object
 
 The correct target is now more precise than a generic “third-order arithmetic Siegel–Weil theorem”:
 
