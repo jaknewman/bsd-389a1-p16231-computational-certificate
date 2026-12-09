@@ -460,9 +460,9 @@ There is an exact 2-descent certificate for E/Q:
   Sha(E/Q)[2^infinity]=0.
 The committed Sage certificate is verification/bsd389_sha_two_primary_exact.py; it uses the proven Simon 2-descent bounds (2,2), together with E(Q)[2]=0. This closes the invariant-factor 2-primary term.
 
-The corresponding twist term is not yet certified in the current branch. The twist is 47069h1, with rank one and generator Q_D, but the current exact 2-Selmer certificate covers only 389a1, not E^{-11}. Since E^{-11}(Q)[2]=0, a proven Simon 2-descent upper bound
-  dim_F2 Sel_2(E^{-11}/Q) <= 1
-would force equality with the rank and hence Sha(E^{-11}/Q)[2^infinity]=0. No such output is currently recorded, so we do not assert it.
+The corresponding twist term is not yet certified. In the project's integral model
+  E^{-11}: y_D^2+y_D=x_D^3-11x_D^2-242x_D-333,
+the generator is Q_D=(-11/4,117/8); after x_LMFDB=x_D-4 this is the generator (-27/4,117/8) on 47069h1. The current exact 2-Selmer certificate covers only 389a1, not E^{-11}. Since E^{-11}(Q)[2]=0, a proven Simon 2-descent output (rank lower bound, Sel_2 upper bound)=(1,1) would force Sha(E^{-11}/Q)[2^infinity]=0. I have now added the exact Sage gate at verification/bsd389_twist_minus11_sha2_simon.py, but it has not been run in this environment; no PASS is asserted.
 
 This is not an unrelated extra project: Monroe v15 §18.4–18.5 explicitly warns that the rank-three base-change leading-term comparison remains determined only up to a power of 2 unless the 2-primary Sha comparison is supplied. The MW index-one and height/period calculations remove the lattice and normalization ambiguities, but they do not prove the missing twist 2-Selmer bound. The final determinant morphism must either incorporate this 2-primary Selmer comparison or avoid the rank-one twist descent entirely.
 
