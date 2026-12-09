@@ -150,6 +150,10 @@ This is twice the intersection of the K-canonical lift with the level-zero branc
   m_q=(k+1)+c,
 where the remaining c layers are the higher quasi-canonical levels. Thus the relative-trace determinant identifies the level-zero relative-position contribution, while the full filtered local module must retain the additional c layers and their weights. This is precisely the extra information carried by the centered two-parameter profile of §§13–14; a bare determinant or total index cannot replace that profile. The ramified place 11 is governed separately by the corrected two-branch factor of §19.1.
 
+As an exact check on the first three-prime coefficient (m,n,d)=(5447,154,154), one has M=11, I_gamma=11m^2 and
+  |det Phi_gamma| = 389^2 * 154^2/(11 * 5447^2).
+Its valuations at 2, 7, 11 are respectively 2, 2, 1, exactly the local first-jet multiplicities of the two inert factors and the corrected ramified-11 branch for this pair.
+
 This constructs the **finite lattice determinant line** canonically. It does not yet construct the map from that line to the Selmer determinant: the latter also requires the archimedean Green 2-jet and the integral f⊗f correspondence.
 
 ## 8. The actual remaining object
