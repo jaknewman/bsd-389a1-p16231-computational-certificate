@@ -5,9 +5,10 @@
 #   y^2 + y = x^3 - 11*x^2 - 242*x - 333.
 # It is Q-isomorphic to LMFDB 47069h1 via x_LMFDB=x-4, y_LMFDB=y.
 #
-# A proven Simon 2-descent output (rank lower bound, Sel_2 upper bound)=(1,1)
-# forces dim_F2 Sel_2=rank=1, hence Sha(E^{-11}/Q)[2]=0 and, for finite Sha,
-# the entire 2-primary subgroup is zero.
+# Sage's two_selmer_bound() uses a certified 2-descent to bound
+# dim_F2 Sha(E^{-11}/Q)[2]. A returned bound 0 forces Sha[2]=0 and, since
+# rank-one Gross-Zagier–Kolyvagin gives finiteness, the whole 2-primary part
+# is zero.
 #
 # This file is a gate specification only. No PASS is asserted until it is run.
 
@@ -32,13 +33,10 @@ assert not f2.roots(ring=QQ), "Unexpected rational 2-torsion"
 print("TWIST_MINUS11_CURVE_PASS", E.ainvs(), flush=True)
 print("TWIST_MINUS11_QD_PASS", Q_D, flush=True)
 
-low, upper, points = E.simon_two_descent(verbose=0)
-low, upper = int(low), int(upper)
-print("TWIST_MINUS11_SIMON_BOUNDS", low, upper, flush=True)
-print("TWIST_MINUS11_DESCENT_POINTS", list(map(str, points)), flush=True)
-
-if (low, upper) == (1, 1):
+b = int(E.sha().two_selmer_bound())
+print("TWIST_MINUS11_SHA2_TORSION_DIMENSION_UPPER_BOUND", b, flush=True)
+if b == 0:
     print("TWIST_MINUS11_SHA_2_PRIMARY_ZERO_PASS", flush=True)
 else:
-    print("TWIST_MINUS11_SHA_2_PRIMARY_NOT_CLOSED", flush=True)
+    print("TWIST_MINUS11_SHA_2_PRIMARY_NOT_CLOSED", b, flush=True)
     print("A higher 2-descent / Cassels pairing is required.", flush=True)
