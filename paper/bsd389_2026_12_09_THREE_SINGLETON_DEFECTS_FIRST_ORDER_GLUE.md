@@ -418,9 +418,9 @@ The common quadratic space has
   C^+(W_S) ~= M_2(B_S).
 Its unique simple left module over Q has dimension 8. The rank-eight Ribet bimodule M_S is precisely an integral lattice in this simple module: the left Eichler order O_0 and right maximal order S generate O_0 tensor S^op, whose rational algebra is M_2(B_S^op) ~= M_2(B_S); the commutant is the quaternion order R_S.
 
-Thus M_S is not merely an auxiliary lattice. It is the integral spin module for the common GSpin_5 inner form, with R_S acting through the commutant and O_0 acting on the split side. This gives the correct algebraic direction for the derived transfer:
+Thus M_S is not merely an auxiliary lattice. It is the integral spin module for the common GSpin_5 inner form, with R_S acting through the commutant, O_0 acting on the split side, and S acting on the second quaternionic factor. This gives the correct algebraic direction for the derived transfer:
   C_{S,m,n}^{RZ} tensor^L_{R_S} M_S.
-The RZ complex must be a right R_S-module by composition of the isogeny decorations; M_S is a left R_S-module via its centralizer action. The output inherits the split O_0-action.
+The RZ complex must be a right R_S-module by composition of the isogeny decorations; M_S is a left R_S-module via its centralizer action. The output inherits commuting left O_0 and right S actions. At every p outside S and 389, both O_{0,p} and S_p are split matrix orders, so these are precisely the two split GL_2 Hecke actions on which e_f tensor e_f is defined. At p in S, S_p is division and the corresponding factor is supplied by the derived RZ leg, not by ordinary local Jacquet–Langlands.
 
 Molina's Theorem 4.6 gives the exact integral tensor functor on the level of locally free bimodules: if Lambda=End_S^{O_0}(M_S), then locally free rank-one right Lambda-modules I correspond to bimodules I tensor_Lambda M_S. This is the established Morita-type mechanism needed here, not an invented transfer. What remains is its derived extension from locally free modules to the three-leg RZ intersection complex and the proof that the resulting f-isotypic determinant is the Selmer determinant.
 
