@@ -128,6 +128,24 @@ Their valuations at 7,13,19 are again (2,2,2), so the local 1+1+1 contribution r
   96 log 7 log 13 log 19.
 Thus this variant has the same clean odd local arithmetic and a nonzero standard Hecke eigenvalue at the norm m. If the derived bimodule identifies the norm-m action with T_m on the f-line, this removes the elementary Hecke-eigenvalue obstruction to a nonzero f-projection; the identification itself remains part of the derived correspondence.
 
+A stronger Hecke-nonzero test uses the split prime L=113. Keep S={7,13,19}, n=d=1729. Since
+  113 = Norm_K((21+sqrt(-11))/2),  r(113)=2,
+we obtain
+  M=113,  m=(113+389*1729)/11=61154,
+and again exactly two pair classes. The pair-lattice index and relative-trace determinant are
+  I_gamma=113*61154^2=422598723908,
+  |det Phi_gamma|=113(389*1729)^2/(121*61154^2)
+                =51117267776393/452517217636.
+Their valuations at 7,13,19 are (2,2,2), and the arithmetic 1+1+1 coefficient is still 96 log 7 log 13 log 19.
+
+Now m=2*30577, with
+  a_2(E)=-2,  a_30577(E)=96,
+so the standard Hecke eigenvalue is a_m=-192. The adjoint local Hecke traces are
+  a_2^2-2=2,  a_30577^2-30577=-21361,
+both nonzero. The normalized adjoint Satake coefficients are likewise nonzero:
+  a_2^2/2-1=1,  a_30577^2/30577-1=-21361/30577.
+Thus this coefficient avoids an accidental Hecke zero in both the standard and adjoint channels. If the derived bimodule identifies the pair's norm/index correspondence with these local Hecke actions, its f tensor f/adjoint projection is not killed by the unramified Hecke eigenvalues. The global correspondence and its period remain to be proved.
+
 Also closed algebraically: R_S is an Eichler order of squarefree level 389 and is hereditary. The rank-eight spin bimodule M_S is a finite torsion-free left R_S-module, hence projective. Therefore tensoring a right R_S-complex with M_S introduces no higher Tor; once the pair-groupoid action exists, the derived Morita transfer is perfect and exact.
 
 For the target BSD formula over Q, the integral Mordell–Weil decomposition has index one and Sha(E/Q)[2^infinity]=0 is already certified. The twist's 2-primary Sha is an extra issue only if one wants the full BSD formula over K; the direct rank-two determinant target over Q does not require a separate twist-Sha comparison.
