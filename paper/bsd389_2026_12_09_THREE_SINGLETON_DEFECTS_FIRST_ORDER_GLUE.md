@@ -175,33 +175,32 @@ with the reference local sections fixed once and for all. Substituting the previ
 
 This is not a claim that the three degrees are already a single arithmetic intersection on one Shimura variety. It is a precise factorization of the analytic coefficient into three first-order arithmetic pieces.
 
-### Uniform n-2 criterion at every odd inert defect prime
+### Exact finite-cycle criterion and the nonprimitive boundary
 
-The finiteness check in the example is not accidental. Let q be any odd inert prime in S, q≠11, and write
+For an odd inert q in S, write
   v_q(n)=2m_q-1,   v_q(M)=2r_q,   M=11m-389n,
-with 0≤r_q≤m_q−1. Since
-  11m=M+389n
-is a sum of terms with valuations 2r_q and 2m_q−1 of opposite parity, one has
-  v_q(m)=2r_q.
+with 0≤r_q≤m_q−1. Then
+  v_q(m)=2r_q
+because 11m=M+389n has summands of valuations 2r_q and 2m_q−1.
 
-For the four basis vectors x_{b,a}=bar(gamma)b gamma a with a,b in {1,omega}, the exact norm identity gives
-  v_q(Nrd(x_{b,a}))=4r_q,
-because N(1)=1 and N(omega)=3 are q-adic units (3 is split in K). Since B_S,q is division and R_S,q is maximal, the division-algebra valuation implies
-  q^(-2r_q) x_{b,a} is integral in R_S,q.
-Thus the primitive local tuple has Gram matrix q^(-4r_q)T_gamma.
-
-Put A=N(alpha), R=389dN(beta), and a_q=A/q^(2r_q) in Z_q^×. Modulo q, R/q^(2r_q)=0 and m/q^(2r_q)=a_q. Hence the primitive Gram matrix reduces to a_q^2 times
+The exact Gram matrix from §2.1 is
+  T_gamma = m * [
+    [2m, m, m, -(5A-6R)],
+    [m, 6m, 6A-5R, 3m],
+    [m, 6A-5R, 6m, 3m],
+    [-(5A-6R), 3m, 3m, 18m]
+  ],   A=N(alpha), R=389dN(beta).
+If r_q=0, then m and A are q-adic units and R is divisible by q. Thus
+  T_gamma mod q = A^2 C,
   C = [[2,1,1,-5],
        [1,6,6,3],
        [1,6,6,3],
        [-5,3,3,18]].
-Every 3-by-3 minor of C is identically zero, while its leading 2-by-2 minor is 11. Therefore
-  rank_Fq(q^(-4r_q)T_gamma)=2
-for every odd inert q≠11. This is exactly the n-2 case (n=4) of Bruinier–Yang's zero-dimensionality criterion. Consequently the top-degree special cycle is finite at every odd inert defect prime, not just in the sample S={7,13,19}.
+Every 3-by-3 minor of C is identically zero, while its leading 2-by-2 minor is 11. Hence rank_Fq(T_gamma)=2 for every odd inert q≠11. This is exactly the n-2 case (n=4) of Bruinier–Yang's zero-dimensionality criterion. Therefore the ordinary positive-definite top-degree special cycle is finite for every odd defect prime in the primitive sector r_q=0.
 
-Combining this with Li's local GSpin formula (valid at odd residue characteristic) and Bruinier–Yang's global degree formula closes the singleton arithmetic realization for every odd inert q in S. The ramified prime 11 is governed by Monroe's corrected two-branch factor. The only remaining singleton-place exception is q=2.
+If r_q>0, the original Gram matrix is divisible by q^(4r_q), so its reduction has rank 0. Dividing the tuple by q^(2r_q) produces a primitive tuple with Gram q^(-4r_q)T_gamma and rank 2 modulo q, but this is a different Fourier coefficient; it does not by itself prove finiteness or the arithmetic degree formula for the original nonprimitive coefficient. Those higher quasi-canonical layers must be retained by the refined Segre-decorated local cycle or by a separate nonprimitive local intersection formula. We do not count this as closed.
 
-For determining the global scalar c_E, one may choose S consisting entirely of odd inert primes, as in the explicit test case. Then 2 is a non-defect place in all three singleton formulas; no dyadic derivative formula is needed for that scalar test. This does not by itself prove the global Hecke-equivariant morphism, but it removes the dyadic formula as an obstruction to the odd-prime comparison.
+For the global scalar test, however, one can choose a single triple S of odd inert primes and a coefficient with r_q=0 at every q in S. The explicit S={7,13,19} example below does exactly this. Then all three singleton arithmetic formulas are available at odd residue characteristic; q=2 is a non-defect place in each formula, so no dyadic derivative theorem is needed for this scalar test. This removes the dyadic issue from the chosen coefficient, but not from a uniform construction over all Fourier coefficients.
 
 ### The three basic inner forms are one and the same global group
 
