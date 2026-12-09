@@ -175,6 +175,34 @@ with the reference local sections fixed once and for all. Substituting the previ
 
 This is not a claim that the three degrees are already a single arithmetic intersection on one Shimura variety. It is a precise factorization of the analytic coefficient into three first-order arithmetic pieces.
 
+### Uniform n-2 criterion at every odd inert defect prime
+
+The finiteness check in the example is not accidental. Let q be any odd inert prime in S, q≠11, and write
+  v_q(n)=2m_q-1,   v_q(M)=2r_q,   M=11m-389n,
+with 0≤r_q≤m_q−1. Since
+  11m=M+389n
+is a sum of terms with valuations 2r_q and 2m_q−1 of opposite parity, one has
+  v_q(m)=2r_q.
+
+For the four basis vectors x_{b,a}=bar(gamma)b gamma a with a,b in {1,omega}, the exact norm identity gives
+  v_q(Nrd(x_{b,a}))=4r_q,
+because N(1)=1 and N(omega)=3 are q-adic units (3 is split in K). Since B_S,q is division and R_S,q is maximal, the division-algebra valuation implies
+  q^(-2r_q) x_{b,a} is integral in R_S,q.
+Thus the primitive local tuple has Gram matrix q^(-4r_q)T_gamma.
+
+Put A=N(alpha), R=389dN(beta), and a_q=A/q^(2r_q) in Z_q^×. Modulo q, R/q^(2r_q)=0 and m/q^(2r_q)=a_q. Hence the primitive Gram matrix reduces to a_q^2 times
+  C = [[2,1,1,-5],
+       [1,6,6,3],
+       [1,6,6,3],
+       [-5,3,3,18]].
+Every 3-by-3 minor of C is identically zero, while its leading 2-by-2 minor is 11. Therefore
+  rank_Fq(q^(-4r_q)T_gamma)=2
+for every odd inert q≠11. This is exactly the n-2 case (n=4) of Bruinier–Yang's zero-dimensionality criterion. Consequently the top-degree special cycle is finite at every odd inert defect prime, not just in the sample S={7,13,19}.
+
+Combining this with Li's local GSpin formula (valid at odd residue characteristic) and Bruinier–Yang's global degree formula closes the singleton arithmetic realization for every odd inert q in S. The ramified prime 11 is governed by Monroe's corrected two-branch factor. The only remaining singleton-place exception is q=2.
+
+For determining the global scalar c_E, one may choose S consisting entirely of odd inert primes, as in the explicit test case. Then 2 is a non-defect place in all three singleton formulas; no dyadic derivative formula is needed for that scalar test. This does not by itself prove the global Hecke-equivariant morphism, but it removes the dyadic formula as an obstruction to the odd-prime comparison.
+
 ### The three basic inner forms are one and the same global group
 
 For each i, let V_i be the coherent global five-dimensional quadratic space of signature (3,2) with finite localizations B_i,p^0 orthogonal-sum H, and let mathbb V_i be the incoherent datum with these finite localizations and positive-definite real component. Since Diff(T_gamma,mathbb V_i)={q_i}, the neighboring global quadratic space
