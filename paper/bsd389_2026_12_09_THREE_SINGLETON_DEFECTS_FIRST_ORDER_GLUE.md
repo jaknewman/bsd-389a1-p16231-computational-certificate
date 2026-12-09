@@ -434,9 +434,11 @@ For a fixed coefficient (m,n,S), let P_{m,n,S} be the finite set of isogeny-deco
   N_{S,m,n}^{RZ} =
     direct_sum_{gamma in P_{m,n,S}}
       (C_{q1,gamma} boxtimes^L C_{q2,gamma} boxtimes^L C_{q3,gamma}).
-Its arithmetic degree in the 1+1+1 stratum is
+Its proposed 1+1+1 numerical weight is
   6 * sum_{gamma in P_{m,n,S}} product_{q in S} ell_q,
-where ell_q=2m_q log q in the inert sector. The Segre decoration is retained in the direct-sum index; this is not the unrefined Fourier coefficient which forgets the pair and sums over every tuple with Gram matrix T_gamma.
+where ell_q=2m_q log q in the inert sector. This is a product of local arithmetic degrees, not yet the arithmetic degree of a global derived intersection. The Segre decoration is retained in the direct-sum index; this is not the unrefined Fourier coefficient which forgets the pair and sums over every tuple with Gram matrix T_gamma.
+
+The notation boxtimes^L here can only mean an external product over the product of the three local formal bases. It must not be interpreted as a derived tensor product over Z or as a complex on one arithmetic base: the three factors are supported in distinct residue characteristics. Section 15 proves the resulting support obstruction and states the required determinant-level replacement.
 
 The full direct sum over all admissible (m,n,S), with composition correspondences between the isogeny decorations, is the candidate derived (O_0,S)-bimodule N_S^{der}. A fixed graded piece N_{S,m,n}^{RZ} is not asserted to be stable under R_S. The derived extension of Molina's bimodule equivalence must be applied to the full groupoid, not coefficient-by-coefficient:
   R Hom_{O_0,S}(M_S,N_S^{der})
@@ -464,7 +466,32 @@ the generator is Q_D=(-11/4,117/8); after x_LMFDB=x_D-4 this is the generator (-
 
 This distinction matters for the route, not for the target. Monroe v15 §18.4–18.5 warns that the *full rank-three BSD quotient over K* is only compared up to a power of 2 unless the twist's 2-primary Sha is handled. But our target is the rank-two BSD formula for E/Q. The direct determinant-line descent to E/Q can bypass a separate BSD comparison for the twist: it must contract the free rank-one factor by Q_D^vee at the derived level and land directly in the E/Q Selmer determinant. The known Sha(E/Q)[2^infinity]=0 then supplies the target's 2-primary input. The twist gate is needed only if one additionally wants to assert the full BSD formula over K.
 
-## 14. The one remaining global theorem
+## 15. Support obstruction: the three local RZ complexes do not tensor over Z
+
+For distinct rational primes p and q, let A be a finite p-primary abelian group and B a finite q-primary abelian group. Since their orders are coprime,
+  A tensor_Z B = 0,
+and, more strongly,
+  Tor_i^Z(A,B)=0 for every i≥0.
+Indeed, localization at p kills B and localization at q kills A; the derived tensor product has empty support. The same statement applies to bounded perfect complexes whose cohomology is supported at the corresponding distinct residue characteristics.
+
+Consequently, if C_{q_i,gamma} is the local Rapoport–Zink intersection complex with p-primary arithmetic cohomology, then
+  C_{q_1,gamma} tensor_Z^L C_{q_2,gamma} tensor_Z^L C_{q_3,gamma}
+is acyclic for pairwise distinct q_i. It cannot be the global arithmetic complex whose degree is the product of the three local degrees.
+
+An external product over
+  Spf Z_{q_1} x Spf Z_{q_2} x Spf Z_{q_3}
+is a legitimate object on a product of local bases, but it does not by itself descend to an arithmetic model over Spec Z and does not map to the Selmer determinant. This is the precise distinction between the local product of Whittaker derivatives and a global arithmetic intersection.
+
+The correct gluing must therefore occur at determinant/adelic level, not by tensoring the three torsion complexes over Z. One needs:
+1. the three local determinant lines with their canonical local sections (the local arithmetic degrees);
+2. a global adelic determinant functor which combines these local lines with the archimedean Deligne/Green line;
+3. a chain-level comparison from that adelic line to det C_f(E/Q,T_pE), compatible with the rank-eight Ribet bimodule and the f tensor f projector.
+
+This is compatible with the existing exact finite quotient C_gamma=R_S/Lambda_gamma: the finite quotient glues the *lattice indices*, but it does not identify the local RZ complexes with a global complex. The two constructions must meet through the still-missing derived adelic comparison.
+
+**Consequence for §12:** N_{S,m,n}^{RZ} is at present only a product-base external object together with a numerical weight. Its asserted global derived (O_0,S)-bimodule structure is not established until a determinant-level descent is constructed. No global arithmetic degree is claimed from the external product alone.
+
+## 16. The one remaining global theorem
 
 The target is the **primitive integral rank-two derived zeta element over Q**, not a separate full BSD formula for the twist. Let N_S^{der} be the full Segre-decorated RZ groupoid complex, with its commuting (O_0,S)-actions and composition correspondences; its fixed (m,n,S) graded piece is N_{S,m,n}^{RZ} of §12. Let M_S be the rank-eight Ribet spin bimodule.
 
