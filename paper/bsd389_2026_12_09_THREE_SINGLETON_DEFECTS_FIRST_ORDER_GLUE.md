@@ -362,7 +362,7 @@ Its q-adic valuations are
   (v_7,v_13,v_19)(det Phi_gamma)=(2,2,2),
 exactly the three local first-jet multiplicities ell_q/log q=2.
 
-The primitive Gram matrix reduces to (3/11)^2 C modulo each q, with C the rank-two matrix in the previous criterion. Thus the local top-degree cycle is finite at all three odd defect places. Li's local derived-intersection formula and Bruinier–Yang's singleton-defect arithmetic degree formula apply at q=7,13,19. The local integral lengths are 1, so each arithmetic first jet is ell_q=2 log q.
+The primitive Gram matrix reduces to (3/11)^2 C modulo each q, with C the rank-two matrix in the previous criterion. Thus the local top-degree cycle is finite at all three odd defect places. Li's local derived-intersection formula and Bruinier–Yang's singleton-defect arithmetic degree formula apply at q=7,13,19. The underlying Gross deformation length is m_q=1; with Monroe's arithmetic normalization the corresponding first jet is ell_q=2 log q.
 
 Consequently the pair-side 1+1+1 coefficient is exactly
   2 pairs * 6*(2 log 7)*(2 log 13)*(2 log 19)
