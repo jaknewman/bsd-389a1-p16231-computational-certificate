@@ -424,41 +424,25 @@ Geometrically, the split source is the Shimura variety for SO(2,2), namely the p
 
 Molina's Theorem 4.6 gives the exact integral tensor functor on the level of locally free bimodules: if Lambda=End_S^{O_0}(M_S), then locally free rank-one right Lambda-modules I correspond to bimodules I tensor_Lambda M_S. This is the established Morita-type mechanism needed here, not an invented transfer. What remains is its derived extension from locally free modules to the three-leg RZ intersection complex and the proof that the resulting f-isotypic determinant is the Selmer determinant.
 
-## 12. Why the f x f bridge is not supplied by ordinary Yoshida/Jacquet–Langlands transfer
+## 12. The derived split-to-inner correspondence
 
-At every odd inert q in S, both pi_{f,q} and pi_{f^{-11},q} are unramified principal series: q is prime to the conductor 389 and chi_{-11} is unramified at q. The standard global endoscopic lifting to an inner form GU_D(2) described by the literature starts from two GL_2 forms whose ramification sets partition the finite discriminant of D; at a place where D is ramified, at least one source factor is Steinberg/discrete series. That hypothesis fails at every q in S for the pair (f,f^{-11}).
+At every odd inert q in S, both pi_{f,q} and pi_{f^{-11},q} are unramified principal series: q is prime to conductor 389 and chi_{-11} is unramified at q. The standard global endoscopic lifting to an inner form GU_D(2) described in the literature assumes that the two source GL_2 forms partition the finite ramification of D; at a place where D is ramified, at least one source factor is Steinberg/discrete series. That hypothesis fails at every q in S. Therefore the ordinary Yoshida/Jacquet–Langlands construction is not the desired bridge. This rules out that shortcut, not every possible derived correspondence.
 
-The local Gan–Tantono classification of the non-split inner form of GSp_4 describes its endoscopic packets in the discrete endoscopic case, where the standard four-dimensional parameter is a sum of two distinct irreducible two-dimensional Weil–Deligne representations. Our two local GL_2 parameters at q are reducible unramified principal-series parameters, so that discrete endoscopic construction cannot simply be invoked here. In particular, transferring f and f^{-11} separately to B_S^× is impossible by ordinary Jacquet–Langlands.
+The split source is the SO(2,2) Shimura variety X_0(389) x X_0(389), and its two commuting Hecke actions are carried by O_0 and S at primes outside S and 389. The rank-eight spin bimodule M_S is the integral kernel which relates this split source to the common inner SO(B_S) stabilizer. The three local RZ legs must supply the missing derived correction at q_i, where S_qi is division and ordinary local Jacquet–Langlands cannot transfer the unramified principal series.
 
-This is a scope obstruction to the classical automorphic shortcut, not a proof that every possible derived correspondence vanishes. The common group I_S still gives the diagonal global quotient of the three local Rapoport–Zink legs. The split modular Hecke projector must remain on the source, and the missing bridge must retain the local derived RZ complexes before taking Euler characteristics.
-
-The rank-eight Ribet bimodule M_S (left Eichler order O_0 in M_2(Q), right order S in B_S, centralizer R_S) is the natural integral kernel candidate: R_S acts on M_S, and the pair element gamma acts through this centralizer. The required construction is a chain-level, Hecke-equivariant correspondence built from this bimodule and the three local derived intersection complexes; it is not an ordinary automorphic transfer of representations.
-
-A precise target is a perfect complex C_{S,gamma}^{der} on the common multi-RZ quotient, equipped with the split Hecke action, and a canonical morphism
-  e_{f tensor f} RGamma(X_0(389)^2, K_S)
-       --> C_{S,gamma}^{der},
-where K_S is the derived correspondence kernel obtained from M_S and the Segre-decorated pair structure. For a fixed coefficient, let P_{m,n,S} be the finite set of isogeny-decorated CM pairs and let C_{q_i,gamma} be the perfect local RZ intersection complex retaining both O_K-actions and gamma. Its finite (m,n,S)-graded piece is
+For a fixed coefficient (m,n,S), let P_{m,n,S} be the finite set of isogeny-decorated CM pairs and let C_{q_i,gamma} be the perfect local RZ intersection complex retaining both O_K-actions and the intertwining isogeny gamma. The fixed graded piece is
   N_{S,m,n}^{RZ} =
     direct_sum_{gamma in P_{m,n,S}}
       (C_{q1,gamma} boxtimes^L C_{q2,gamma} boxtimes^L C_{q3,gamma}).
-The full direct sum over all admissible (m,n,S), with composition correspondences between the gamma-decorations, is the candidate derived (O_0,S)-bimodule N_S^{der}. The fixed coefficient N_{S,m,n}^{RZ} is only a graded piece; it is not asserted to be stable under the full R_S action. Its arithmetic degree in the 1+1+1 graded piece is
+Its arithmetic degree in the 1+1+1 stratum is
   6 * sum_{gamma in P_{m,n,S}} product_{q in S} ell_q,
-with ell_q=2m_q log q in the inert primitive sector; the underlying local complex has integral length m_q, and ell_q includes the arithmetic log-normalization. The Segre decoration is retained in the direct-sum index, so this is not the unrefined Fourier coefficient that sums over all tuples with Gram matrix T_gamma.
+where ell_q=2m_q log q in the inert sector. The Segre decoration is retained in the direct-sum index; this is not the unrefined Fourier coefficient which forgets the pair and sums over every tuple with Gram matrix T_gamma.
 
-The rank-eight bimodule M_S is a left R_S-module through its centralizer action; the derived RZ complex must carry the corresponding right R_S-action by composition of isogeny decorations. The derived integral transfer is therefore naturally sought as
-  K_{S,m,n}^{der} = C_{S,m,n}^{RZ} tensor^L_{R_S} M_S,
-an O_0-linear complex on the split side. The f tensor f projector acts on the split Hecke action of this complex; no representation of f on B_S^× is assumed. The local normal form of M_S must verify its projectivity as an R_S-module and the compatibility of the Hecke correspondences away from S; at q_i the RZ leg supplies the local derived correction.
+The full direct sum over all admissible (m,n,S), with composition correspondences between the isogeny decorations, is the candidate derived (O_0,S)-bimodule N_S^{der}. A fixed graded piece N_{S,m,n}^{RZ} is not asserted to be stable under R_S. The derived extension of Molina's bimodule equivalence must be applied to the full groupoid, not coefficient-by-coefficient:
+  R Hom_{O_0,S}(M_S,N_S^{der})
+is the corresponding right R_S-complex, while the inverse functor on locally free modules is I tensor_{R_S} M_S. The derived version must prove perfectness, retain the Gross filtration, and commute with the two split Hecke actions.
 
-The final determinant comparison is the specific proposed isomorphism
-  det(e_{f tensor f} K_{S,m,n}^{der}) tensor det(G_infinity^{(2)})
-       ~= det RGamma_f(K,T_p E),
-where G_infinity^{(2)} is the Green/Deligne complex whose real regulator is the exact g_2 contribution and the one-place third-jet correction. The modular projector contributes denominator 40^2=1600. This formulation identifies the desired chain map, its source, its target, and the integral defect it must absorb; it is not yet a proof of the isomorphism.
-
-The morphism must be integral, compatible with the determinant defect
-  |det Phi_gamma|=(389d)^2 I_gamma/(121m^4),
-and functorial in the three RZ legs. The existing rank-eight bimodule gives the algebraic lattice kernel; the derived extension and its comparison with the Kummer/Selmer complex are not yet proved.
-
-**Model sign audit.** For the displayed minimal model [0,1,1,-2,0], the minimal discriminant is +389, not -389: c_4=112, c_6=-856 and (c_4^3-c_6^2)/1728=389. This agrees with LMFDB's 389a1 record. The auxiliary quaternion parameter j^2=-389d is a separate choice used to obtain the definite algebra B_S; it must not be identified with the sign of the elliptic discriminant.
+The remaining map is therefore not an ordinary automorphic lift. It is the integral derived comparison from this Segre-decorated (O_0,S)-bimodule to the f tensor f modular motive and then to the Kummer/Selmer determinant. The explicit local RZ complexes, the spin bimodule, and the graded pair multiplicities specify its source; the Selmer determinant and the archimedean Green/Deligne factor specify its target. The construction and quasi-isomorphism are still unproved.
 
 ## 13. The 2-primary audit required by the base-change descent
 
