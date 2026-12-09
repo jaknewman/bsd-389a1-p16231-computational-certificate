@@ -104,7 +104,29 @@ Not closed:
 - The archimedean second-jet stratum (the g_2 term) and the one-finite-zero cubic correction (the lambda(gamma) term). Their analytic values and local layer weights are explicit, but their common integral arithmetic realization is not yet constructed.
 - The final f⊗f projection must still be shown to equal lambda_NT,U composed with delta_U, with scalar Reg_Q(E), and the rank-one twist factor must give the already established height normalization.
 
-## 7. The actual remaining object
+## 7. A single integral object glues the finite lattice defects
+
+The local relative-trace defects are not unrelated indices. They are the primary components of one global finite module:
+  C_gamma = R_S/Lambda_gamma,
+coming from the exact sequence
+  0 --> Lambda_gamma --> R_S --> C_gamma --> 0.
+
+Since Lambda_gamma has full rank four, C_gamma is finite and
+  |C_gamma| = I_gamma = product_p |C_{gamma,p}|,
+where C_{gamma,p} is its p-primary component. The determinant functor gives the canonical rational-line identity
+  det(R_S) = det(Lambda_gamma) tensor det(C_gamma).
+Thus all finite local lattice defects glue integrally before any f-projection; one does not need to choose unrelated local generators at the different q_i.
+
+The already established relative-trace formula becomes
+  |det Phi_gamma| = ((389 d)^2/(121 m^4)) |C_gamma|.
+It is an exact determinant identity, not a conjectural height formula. The local Gross filtration at an inert q refines C_{gamma,q} by its quasi-canonical layers; its first and third weighted moments are
+  sum_{k=1}^{m_q} w_1(k)=2m_q,
+  sum_{k=1}^{m_q} w_3(k)=2m_q(4m_q^2-3).
+The remaining local identification is to prove that the branch filtration used in the derived intersection is the same filtered localization of C_gamma (not merely that their total indices agree). Monroe's two-parameter sector profile supplies the finer branch data needed for this comparison.
+
+This constructs the **finite lattice determinant line** canonically. It does not yet construct the map from that line to the Selmer determinant: the latter also requires the archimedean Green 2-jet and the integral f⊗f correspondence.
+
+## 8. The actual remaining object
 
 The correct target is now more precise than a generic “third-order arithmetic Siegel–Weil theorem”:
 
