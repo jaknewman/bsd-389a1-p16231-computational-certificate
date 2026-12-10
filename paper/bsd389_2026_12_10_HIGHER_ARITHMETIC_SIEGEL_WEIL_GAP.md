@@ -35,10 +35,12 @@ Reference: https://bqzhu14.github.io/assets/pdf/product.pdf
   Schwartz-defined Hecke correspondences, with the local RZ intersection
   expressed by a first derivative of a local representation density.
 
-The proper-intersection hypothesis is not satisfied by the first three-prime
-indices in Monroe's Section 18.3. Explicit binary-form certificates are:
+The moduli identification of Monroe's \(|S|=3\) quaternionic pair data with
+three Hecke degrees \((m_1,m_2,m_3)\) is itself still open. As a diagnostic,
+if the natural candidate is \((m_1,m_2,m_3)=(q_1,q_2,q_3)\), then the
+proper-intersection hypothesis fails for the first examples:
 
-- \((m_1,m_2,m_3)=(2,7,11)\):
+- \((2,7,11)\):
   \(Q(x,y)=x^2+xy+2y^2\) represents
   \(2=Q(0,1),\ 7=Q(1,-2),\ 11=Q(1,2)\).
 - \((2,7,13)\):
@@ -48,9 +50,10 @@ indices in Monroe's Section 18.3. Explicit binary-form certificates are:
   the same form represents
   \(2=Q(1,0),\ 7=Q(0,1),\ 17=Q(2,-1)\).
 
-Consequently Theorem 9.10.1 cannot be applied to those triples to manufacture
-the required third-order term. Its single-place local identity remains a
-valid input, but it is not the desired three-place comparison.
+These certificates are therefore a warning against applying Theorem 9.10.1
+without first proving the moduli identification and its hypotheses. In any
+case, the theorem is a first-derivative formula and does not by itself produce
+the required three-place third derivative.
 
 ### 2. Chen–Zhu, *Arithmetic Siegel–Weil formula on the product of modular curves*
 
