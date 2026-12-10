@@ -283,13 +283,20 @@ Therefore no rank-one local matrix or unimodular-frame assertion is made here.
 
 ## 5. The single remaining comparison: Poincaré determinant reciprocity
 
-Let \(\pi:X_0(389)\to E\) be the optimal modular parametrization and
-\(\mathcal P_E\) the rigidified Poincaré biextension on
-\(E\times E^\vee\simeq E\times E\). Its canonical adelic metric has
-global logarithmic norm equal, in BSD normalization, to the Néron–Tate
-pairing of the two pushed-forward degree-zero divisors. Hence the target
-global height object is not a conjectural cycle class: it is the
-Poincaré biextension line.
+The target height line is canonical: let \(\mathcal P_E\) be the rigidified
+Poincaré biextension on \(E\times E^\vee\simeq E\times E\), with its
+canonical adelic metric. Its global logarithmic norm is the
+Néron–Tate pairing. The remaining issue is not to invent this target, but to
+construct its source-side transfer.
+
+Let \(\mathcal T\) denote the required Hecke-equivariant derived transfer
+from the CM/Ribet groupoid on \(X_0(D_0,389)\), through the coherent
+quaternionic three-cube, to the \(f\otimes f\)-isotypic correspondences on
+\(X_0(389)\times X_0(389)\). This transfer is **not yet constructed**.
+If it exists, it sends a Heegner divisor \(D\) to a degree-zero divisor
+\(D_f\) on \(X_0(389)\), and the optimal modular parametrization
+\(\pi:X_0(389)\to E\) gives the point
+\(P_D=\pi_*D_f\in E^\vee\).
 
 For a Heegner pair \((D,D')\), let \(C_{q,\gamma}\) denote the perfect
 derived intersection complex of the corresponding three special divisors
@@ -301,18 +308,19 @@ Hecke-equivariant isomorphism of adelic determinant lines
 \left(\bigotimes_{q\in S}\det C_{q,\gamma}\right)
 \otimes\det C_{\infty,\gamma}
 \ \xrightarrow{\ \sim\ }\ 
-\mathcal P_E(\pi_*D,\pi_*D'),
+\mathcal P_E(P_D,P_{D'}),
 \]
-compatible with the (f\otimes f) projector and the determinant
-polarization on \(E(K)_{\mathrm{free}}\). Its étale realization must
-identify the same line with the Bloch–Kato Selmer determinant.
+compatible with the \(f\otimes f\) projector and, after polarization
+over a rank-three basis, with the determinant pairing on
+\(E(K)_{\mathrm{free}}\). Its étale realization must identify the same
+line with the Bloch–Kato Selmer determinant.
 
-This is the one missing global reciprocity morphism. It must prove, in a
-single statement, that the profile-valued finite local data and the
-archimedean \(g_2\) metric are the local realizations of the same
-Poincaré biextension determinant. The local He–Zhu theorem supplies the
-finite derived profiles; the explicit Green formula supplies the real
-coefficient; neither supplies this global isomorphism.
+This is the one missing global reciprocity morphism. It must construct
+\(\mathcal T\) and prove in one statement that the profile-valued finite
+local data and the archimedean \(g_2\) metric are the local realizations
+of the same Poincaré biextension determinant. The local He–Zhu theorem
+supplies the finite derived profiles; the explicit Green formula supplies
+the real coefficient; neither supplies this global isomorphism.
 
 The project has therefore closed the three-prime moduli interpretation,
 the explicit relative-trace lattice, and the finite local derived-density
