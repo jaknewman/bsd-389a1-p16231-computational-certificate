@@ -6,10 +6,10 @@ Date: 2026-12-10
 
 This note addresses the exact open question in §17.5 of the rank-two Heegner paper:
 construct an L-function-independent arithmetic pairing on Heegner data whose
-three-prime terms are the [0m
-\(6\prod_{q\in S}\ell_q\) terms of Proposition 17.2 and whose value on the
-\(f\)-component is the determinant of the Néron–Tate pairing on the rank-three
-group \(E(K)\), with \(E=389a1\) and \(K=\mathbb Q(\sqrt{-11})\).
+three-prime terms are the \(6\prod_{q\in S}\ell_q\) terms of Proposition 17.2
+and whose value on the \(f\)-component is the determinant of the Néron–Tate
+pairing on the rank-three group \(E(K)\), with \(E=389a1\) and
+\(K=\mathbb Q(\sqrt{-11})\).
 
 The result below closes the **moduli interpretation of the three-prime
 quaternionic elements** and gives an exact determinant-line algebra explaining
@@ -32,9 +32,9 @@ Since \(q_0\nmid D_0\cdot389\), the rank-eight Ribet–Molina bimodule theorem
 applies to an admissible \((\mathcal O_0,\mathcal S_{q_0})\)-bimodule
 \(M_{q_0}\). Its centralizer algebra has reduced discriminant
 \[
-\operatorname{disc}\bigl(
+\operatorname{disc}\!\left(
 \operatorname{End}^{\mathcal S_{q_0}}_{\mathcal O_0}(M_{q_0})
-\bigr)=D_0q_0=\prod_{q\in S}q.
+\right)=D_0q_0=\prod_{q\in S}q.
 \]
 The centralizer order is an oriented Eichler order of level 389. Thus, after
 choosing the orientation, it is the prescribed order \(R_S\) in the definite
@@ -43,44 +43,54 @@ algebra \(B_S\) ramified exactly at \(S\cup\{\infty\}\).
 This is not just an abstract order identification. The bimodule is the
 superspecial moduli object:
 \[
-\widetilde A_{q_0}=\widetilde E_{q_0}^{,2},\qquad
+\widetilde A_{q_0}=\widetilde E_{q_0}^{\,2},\qquad
 \operatorname{End}(\widetilde A_{q_0},\mathcal O_0)=R_S,
 \]
 where \(\widetilde E_{q_0}\) is supersingular with endomorphism order
-\(\mathcal S_{q_0}\). This is precisely the centralizer description in
-Molina's Theorem 3.7.
+\(\mathcal S_{q_0}\). This is the centralizer description in Molina's
+Theorem 3.7.
 
 Now take \(\gamma\in R_S\) with reduced norm \(m\) and index \(n\).
-The right ideal and its right order are
+The left ideal and its right order are
 \[
 I_\gamma=R_S\gamma,\qquad
 R_\gamma=\gamma^{-1}R_S\gamma.
 \]
-Transport the bimodule by this ideal:
+For the tensor construction, use the inverse right ideal
 \[
-M_\gamma=I_\gamma\otimes_{R_S}M_{q_0}.
+J_\gamma=I_\gamma^{-1}=\gamma^{-1}R_S,
 \]
-The inclusion of the ideal induces an isogeny between the corresponding
-superspecial \(\mathcal O_0\)-QM abelian surfaces. If
-\(\iota:\mathcal O_K\hookrightarrow R_S\) is an optimal embedding, then
+which is a locally free rank-one right \(R_S\)-module and whose left order is
+\(R_\gamma\). Molina's Theorem 4.6 identifies the corresponding new bimodule
+as
+\[
+M_\gamma=J_\gamma\otimes_{R_S}M_{q_0},
+\qquad
+\operatorname{End}^{\mathcal S_{q_0}}_{\mathcal O_0}(M_\gamma)=R_\gamma.
+\]
+The rank-one ideal correspondence supplies the isogeny arrow between the
+corresponding superspecial \(\mathcal O_0\)-QM abelian surfaces.
+
+If \(\iota:\mathcal O_K\hookrightarrow R_S\) is an optimal embedding, then
 \[
 \iota_\gamma(a)=\gamma^{-1}\iota(a)\gamma
 \]
-is an optimal embedding into \(R_\gamma\). The two oriented embeddings
-therefore give two CM points on the Shimura curve
-\(X_0(D_0,389)\), and \(I_\gamma\) supplies the isogeny arrow between their
-superspecial specializations.
+is an optimal embedding into \(R_\gamma\). By the CM-point/optimal-embedding
+correspondence and its superspecial specialization, the two oriented embeddings
+give two CM points on the Shimura curve \(X_0(D_0,389)\), joined at the
+superspecial fiber by the isogeny encoded by \(I_\gamma\).
 
 Hence a three-prime element \(\gamma\in R_S\) is an
 **isogeny-decorated pair of CM points**, not merely a vector in a quaternion
 lattice. This construction is valid for each choice \(q_0\in S\). The
 abstract oriented pair \((R_S,\iota,\iota_\gamma,I_\gamma)\) is independent
-of that auxiliary choice; the comparison between the derived local deformation
-complexes arising from different choices of \(q_0\) is not asserted here.
+of that auxiliary choice; a canonical comparison between the derived local
+deformation complexes obtained from different choices of \(q_0\) is not
+claimed.
 
 References:
 - S. Molina, *Ribet bimodules and the specialization of Heegner points*,
-  §§2–4, especially Theorem 3.7 and Theorem 4.3:
+  §§2–4, especially Theorems 3.7, 4.3 and 4.6:
   https://upcommons.upc.edu/bitstreams/cbd09118-d1a8-4b5a-84b0-31d4d86e506e/download
 - Monroe, *Explicit Kolyvagin classes and the anticyclotomic Selmer module...*,
   §17.2 and Theorem 18.4 (the exact norm/index count and the three-prime
@@ -108,7 +118,8 @@ It is independent of a basis and, on a basis wedge, has value
 \(\operatorname{Reg}(E/K)\). This is the intrinsic L-function-independent
 determinant pairing that the arithmetic construction must realize.
 
-Fix degree-zero divisor representatives of a basis of \(U\). Write
+Choose admissible degree-zero divisor representatives of a basis of \(U\)
+(using the moving lemma so the local Néron symbols are defined). Write
 \(H_v\) for the corresponding 3-by-3 matrix of local Néron symbols at a
 place \(v\), normalized so that
 \[
@@ -135,7 +146,7 @@ the mixed-determinant terms in the expansion of a global determinant.
 
 ### Exact match of the three-prime coefficient, conditional only on primitivity
 
-Suppose the first local jet at an inert prime \(q\) is represented by a
+Suppose the first local jet at a finite place \(q\in S\) is represented by a
 rank-one symmetric matrix
 \[
 H_q^{[1]}=\ell_q\,a_q a_q^{\mathsf T},
