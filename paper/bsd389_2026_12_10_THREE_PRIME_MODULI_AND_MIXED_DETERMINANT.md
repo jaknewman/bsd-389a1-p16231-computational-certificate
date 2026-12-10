@@ -332,3 +332,88 @@ The project has therefore closed the three-prime moduli interpretation,
 the explicit relative-trace lattice, and the finite local derived-density
 calculation for the test triple. It has **not** proved the global
 Poincaré/Selmer determinant isomorphism, so BSD is not marked proved.
+
+
+## 6. Exact Brauer multiplicity and the integral determinant normalization
+
+There is a further exact algebraic constraint on the coherent cube. It
+explains why its determinant cannot be normalized by counting paths or by
+inserting a rational scalar.
+
+Let \(A\subsetneq B\subseteq S\), put \(I=B\setminus A\), and let
+\(k=|I|\). For each \(i\in S\), let \(H_i\) be the quaternion algebra
+ramified exactly at \(q_i\) and infinity. The edge changes the Brauer
+class by \([H_i]\), so
+\[
+B_C\otimes B_{C\cup\{i\}}^{\mathrm{op}}\simeq M_2(H_i).
+\]
+A simple edge bimodule therefore has rational dimension 8 and rank 2 on
+each quaternion side.
+
+For a saturated path
+\(\pi=(i_1,\ldots,i_k)\) from \(A\) to \(B\), its balanced tensor
+product has dimension
+\[
+\dim_{\mathbb Q} E_\pi
+=\frac{8^k}{4^{k-1}}
+=2^{k+2},
+\]
+because every intermediate quaternion algebra has rational dimension 4.
+
+Define \(D_I\) to be the quaternion algebra whose ramification set is
+\(I\) when \(k\) is even and \(I\cup\{\infty\}\) when \(k\) is
+odd. This is an even-cardinality set of places and
+\[
+[D_I]=\sum_{i\in I}[H_i].
+\]
+The endpoint algebra \(B_A\otimes B_B^{\mathrm{op}}\) has degree 4 and
+Brauer class \([D_I]\), hence is \(M_2(D_I)\). Its simple module
+\(P_{A,B}\) has rational dimension 8. Semisimplicity over \(\mathbb Q\)
+then gives
+\[
+E_\pi\simeq P_{A,B}^{\oplus 2^{k-1}}.
+\]
+This multiplicity is intrinsic as a module over the division algebra:
+\[
+V_\pi=
+\operatorname{Hom}_{B_A\otimes B_B^{\mathrm{op}}}
+(P_{A,B},E_\pi)
+\]
+is a right \(D_I^{\mathrm{op}}\)-module of rank \(2^{k-1}\), since
+\(\operatorname{End}(P_{A,B})\simeq D_I^{\mathrm{op}}\). Thus the
+square and full-cube multiplicities are respectively quaternionic ranks
+2 and 4, not canonically chosen rational vector spaces of dimensions 2
+and 4.
+
+For the full path \(\varnothing\to S\), one has
+\[
+D_S=B_{\varnothing},\qquad
+\operatorname{disc}(D_S)=7\cdot13\cdot19=1729,
+\]
+and \(V_\pi\) has rank 4 over \(D_S^{\mathrm{op}}\). In particular,
+the nontrivial Brauer class cannot be discarded by choosing a
+\(\mathbb Q\)-basis of a putative scalar multiplicity space.
+
+The integral version must retain the actual path bimodule lattice and an
+integral endpoint Morita progenerator. With such data its multiplicity
+object is the derived Morita complex
+\[
+V_{\pi,\mathbb Z}
+=R\operatorname{Hom}_{\mathcal A_{A,B}}
+(P_{A,B,\mathbb Z},E_{\pi,\mathbb Z}),
+\qquad
+\mathcal A_{A,B}=\mathcal O_A\otimes
+\mathcal O_B^{\mathrm{op}}.
+\]
+Its integral determinant class must be carried in the relevant
+\(\mathcal O_{D_I}\)-module category (and then through the appropriate
+reduced-norm determinant); it is not determined by the rational rank
+\(2^{k-1}\). Face and three-cell coherence maps must act on these
+multiplicity complexes, not merely on the simple endpoint bimodules.
+
+This calculation closes the **rational Morita-multiplicity calculation**
+for every interval of the cube. It does not construct the integral
+Morita progenerators, their coherent face maps, or the global
+Poincare/Selmer determinant isomorphism. It therefore sharpens the
+normalization required by the one remaining reciprocity morphism but does
+not prove BSD.
