@@ -48,19 +48,43 @@ where the local type is \((1,1)\). Since the chosen type is \((2,0)\),
 exactly 389. Choose the orientation so that it is the prescribed order
 \(R_S\) in the definite algebra ramified at \(S\cup\{\infty\}\).
 
-Thus the same global Shimura curve
+Molina's specialization theorem for a prime dividing the discriminant
+(Theorem 1.1(1)(iii)) identifies the CM points on
+\(X_0(D_0,389)\) with two oriented branches of the corresponding definite
+CM set. The local type \((2,0)\) selects one branch; the other is the
+\((0,2)\) branch. Thus an optimal embedding
+\(\iota:\mathcal O_K\hookrightarrow R_S\), with its orientation, is
+genuine CM-specialization data, not a formal embedding chosen only in a
+quaternion algebra.
+
+For \(\gamma\in R_S\), set
 \[
-X_0(D_0,389)=X_0(50141,389)
+I_\gamma=R_S\gamma,\qquad
+R_\gamma=\gamma^{-1}R_S\gamma,\qquad
+J_\gamma=I_\gamma^{-1}=\gamma^{-1}R_S.
 \]
-has all three primes \(7,13,19\) in its discriminant. Its local uniformization
-at each of these primes is by the Drinfeld upper half-plane; on the product
-of two copies, the local Rapoport–Zink space is the product of two Drinfeld
-spaces. The auxiliary prime 29 realizes the centralizer order but is not one
-of the three places in the desired coefficient.
+The right ideal \(J_\gamma\) is locally free of rank one. Molina's
+Theorem 4.6 transports the Ribet bimodule by
+\[
+M_\gamma=J_\gamma\otimes_{R_S}M_{29},
+\qquad
+\operatorname{End}^{\mathcal S_{29}}_{\mathcal O_0}(M_\gamma)=R_\gamma.
+\]
+The embeddings \(\iota\) and
+\(\iota_\gamma(a)=\gamma^{-1}\iota(a)\gamma\) therefore correspond to
+two CM points on the same Shimura curve, and \(I_\gamma\) records the
+isogeny between their superspecial specializations at 29.
+
+All three primes \(7,13,19\) divide \(D_0\). Consequently the local
+uniformization of this **same** Shimura curve at each of the three primes is
+by the Drinfeld upper half-plane; on the product of two copies, the local
+Rapoport–Zink space is the product of two Drinfeld spaces. The auxiliary
+prime 29 realizes the centralizer order but is not one of the three places
+in the desired coefficient.
 
 References:
 - S. Molina, *Ribet bimodules and the specialization of Heegner points*,
-  Theorems 3.7, 4.3, 4.6 and 6.1:
+  Theorems 1.1(1)(iii), 3.7 and 4.6:
   https://upcommons.upc.edu/bitstreams/cbd09118-d1a8-4b5a-84b0-31d4d86e506e/download
 - He–Zhu, *Kudla–Rapoport conjecture for the product of Drinfeld spaces*,
   arXiv:2612.03101, Theorems 1.2.1 and 9.3.1:
@@ -160,7 +184,9 @@ of Drinfeld spaces is
 V_q\simeq M_2(\mathbb Q_q),\qquad
 V_q^0\simeq\mathfrak{sl}_2(\mathbb Q_q).
 \]
-The relative-trace lattice above lies in \(V_q^0\subset V_q\) and is
+After the framing identification
+\(\operatorname{End}_{\mathbb Q}(K)\otimes\mathbb Q_q\simeq V_q\),
+the relative-trace lattice above lies in \(V_q^0\subset V_q\) and is
 nondegenerate. He–Zhu's Theorem 1.2.1(ii) proves for every nondegenerate
 rank-three lattice \(L\subset V_q\) that
 \[
