@@ -394,9 +394,11 @@ and \(V_\pi\) has rank 4 over \(D_S^{\mathrm{op}}\). In particular,
 the nontrivial Brauer class cannot be discarded by choosing a
 \(\mathbb Q\)-basis of a putative scalar multiplicity space.
 
-The integral version must retain the actual path bimodule lattice and an
-integral endpoint Morita progenerator. With such data its multiplicity
-object is the derived Morita complex
+The integral version must retain the actual path bimodule lattice and
+**construct** a compatible integral endpoint Morita progenerator; its
+existence and compatibility are not assumed here. If such a progenerator
+\(P_{A,B,\mathbb Z}\) and an order \(\mathcal O_{D_I}\) are supplied,
+the multiplicity object is the derived Morita complex
 \[
 V_{\pi,\mathbb Z}
 =R\operatorname{Hom}_{\mathcal A_{A,B}}
@@ -405,9 +407,10 @@ V_{\pi,\mathbb Z}
 \mathcal A_{A,B}=\mathcal O_A\otimes
 \mathcal O_B^{\mathrm{op}}.
 \]
-Its integral determinant class must be carried in the relevant
-\(\mathcal O_{D_I}\)-module category (and then through the appropriate
-reduced-norm determinant); it is not determined by the rational rank
+Its integral class must be retained in the relevant
+\(\mathcal O_{D_I}\)-module category and then passed through the
+appropriate noncommutative determinant/K-theoretic construction (with
+reduced norm where defined); it is not determined by the rational rank
 \(2^{k-1}\). Face and three-cell coherence maps must act on these
 multiplicity complexes, not merely on the simple endpoint bimodules.
 
