@@ -80,9 +80,9 @@ is a primitive generator of det_Z13(U_13).
 
 The generalized Kato class supplies the rational line L_13; the primitive integral generator v_13 is obtained by intersecting that line with the integral Kummer lattice. This step does not require guessing a basis or a p-adic scalar. The remaining unit ambiguity is exactly the choice of generator of a free rank-one Z_13-module.
 
-Equivalently, after representing the Kato class by a morphism in the derived category,
-  Z_13[-1] -> C_f(Q,T_13 E),
-and representing u_13 by its Kummer morphism, the exterior product of the two degree-one classes gives the displayed determinant generator on the free H^1_f factor.
+Equivalently, multiply the generalized Kato class by a scalar in Q_13^× so that it becomes the primitive generator v_13 of L_13^int. This normalized integral class represents a morphism in the derived category,
+  Z_13[-1] -> C_f(Q,T_13 E).
+The Kummer class of u_13 gives a second morphism Z_13[-1] -> C_f(Q,T_13 E). Their exterior product gives the displayed determinant generator on the free H^1_f factor. The scalar used to normalize the Kato class is determined only up to Z_13^×; no canonical unit is claimed.
 
 ## 4. What this proves and what it does not
 
