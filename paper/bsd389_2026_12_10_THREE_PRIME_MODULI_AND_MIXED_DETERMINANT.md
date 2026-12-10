@@ -394,6 +394,17 @@ and \(V_\pi\) has rank 4 over \(D_S^{\mathrm{op}}\). In particular,
 the nontrivial Brauer class cannot be discarded by choosing a
 \(\mathbb Q\)-basis of a putative scalar multiplicity space.
 
+For two different saturated paths around a square, the two multiplicity
+modules are rationally isomorphic rank-two right \(D_I^{\mathrm{op}}\)-modules.
+The set of such isomorphisms is a torsor under their automorphism group
+\(\operatorname{Aut}_{D_I^{\mathrm{op}}}(V)\). For the full three-edge
+interval the corresponding group is
+\(\operatorname{Aut}_{D_S^{\mathrm{op}}}(V)\) at rank four. Thus rational
+face identifications exist, but no preferred one follows from dimension
+counting or from the Brauer class alone. Their integral lattices, reduced
+norms, Hecke action, and compatibility around the three-cell are precisely
+the data that a global determinant transfer must fix.
+
 The integral version must retain the actual path bimodule lattice and
 **construct** a compatible integral endpoint Morita progenerator; its
 existence and compatibility are not assumed here. If such a progenerator
