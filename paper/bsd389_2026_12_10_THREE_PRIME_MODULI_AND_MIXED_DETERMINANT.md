@@ -51,8 +51,8 @@ exactly 389. Choose the orientation so that it is the prescribed order
 Molina's specialization theorem for a prime dividing the discriminant
 (Theorem 1.1(1)(iii)) identifies the CM points on
 \(X_0(D_0,389)\) with two oriented branches of the corresponding definite
-CM set. The local type \((2,0)\) selects one branch; the other is the
-\((0,2)\) branch. Thus an optimal embedding
+CM set. The local type \((2,0)\) selects one branch; the opposite
+\((0,2)\) type gives the other. Thus an optimal embedding
 \(\iota:\mathcal O_K\hookrightarrow R_S\), with its orientation, is
 genuine CM-specialization data, not a formal embedding chosen only in a
 quaternion algebra.
@@ -233,6 +233,15 @@ formula gives
 Thus the full local profile varies with the pair and with the local
 conductor exponent, exactly as required for a profile-valued construction.
 
+The profile in He–Zhu is structurally the right local object to compare
+with Monroe's centered two-parameter Gross–Keating profile: both are
+functions obtained by intersecting a variable special divisor with a fixed
+rank-two base configuration. The precise identification of Monroe's two
+axes with the base lattice \(L^b\), and of the centered Gross–Keating
+divisor with the variable special cycle \(\mathcal Z(x)\), is not asserted
+here. He–Zhu's theorem proves the density identity once that moduli
+identification is made; it does not itself construct that identification.
+
 ## 4. Determinant line: exact algebra, and the obstruction it does not remove
 
 Let \(U=E(K)_{\mathrm{free}}\), of rank three. The canonical
@@ -272,29 +281,40 @@ matrices of determinant one is recorded in
 \texttt{bsd389\_2026\_12\_07\_SCALAR\_GROSS\_LENGTHS\_MIXED\_DETERMINANT\_OBSTRUCTION.md}.
 Therefore no rank-one local matrix or unimodular-frame assertion is made here.
 
-## 5. The single remaining comparison
+## 5. The single remaining comparison: Poincaré determinant reciprocity
 
-The finite moduli and local derived profiles are now explicit for the test
-triple, and the archimedean coefficient \(g_2\) has an exact trilogarithmic
-formula. What is still missing is one non-circular global morphism:
+Let \(\pi:X_0(389)\to E\) be the optimal modular parametrization and
+\(\mathcal P_E\) the rigidified Poincaré biextension on
+\(E\times E^\vee\simeq E\times E\). Its canonical adelic metric has
+global logarithmic norm equal, in BSD normalization, to the Néron–Tate
+pairing of the two pushed-forward degree-zero divisors. Hence the target
+global height object is not a conjectural cycle class: it is the
+Poincaré biextension line.
+
+For a Heegner pair \((D,D')\), let \(C_{q,\gamma}\) denote the perfect
+derived intersection complex of the corresponding three special divisors
+on the local product of Drinfeld spaces at \(q\), and let
+\(C_{\infty,\gamma}\) be the Deligne/Green complex with the exact
+\(g_2\) coefficient. The required single comparison is an integral,
+Hecke-equivariant isomorphism of adelic determinant lines
 \[
-\text{global CM/Ribet groupoid}
-\longrightarrow
-\det_{\mathbb Z_p} C_f(E/K,T_pE)
+\left(\bigotimes_{q\in S}\det C_{q,\gamma}\right)
+\otimes\det C_{\infty,\gamma}
+\ \xrightarrow{\ \sim\ }\ 
+\mathcal P_E(\pi_*D,\pi_*D'),
 \]
-whose localizations are the He–Zhu profile-valued derived intersections,
-whose real realization is the \(g_2\) Green/Deligne class, and whose
-\(f\otimes f\)-projection is the Néron–Tate determinant pairing above.
+compatible with the (f\otimes f) projector and the determinant
+polarization on \(E(K)_{\mathrm{free}}\). Its étale realization must
+identify the same line with the Bloch–Kato Selmer determinant.
 
-Equivalently, one must prove that the profile-valued local data become a
-quadratic/bilinear height tensor after global adelic gluing and that its
-polarization is exactly the Néron–Tate form, with the integral
-relative-trace saturation and archimedean normalization fixed.
+This is the one missing global reciprocity morphism. It must prove, in a
+single statement, that the profile-valued finite local data and the
+archimedean \(g_2\) metric are the local realizations of the same
+Poincaré biextension determinant. The local He–Zhu theorem supplies the
+finite derived profiles; the explicit Green formula supplies the real
+coefficient; neither supplies this global isomorphism.
 
-This is one comparison theorem, not a new list of local calculations. The
-He–Zhu theorem supplies the finite local profile; it does not supply the
-global CM-to-Selmer determinant morphism. The archimedean formula supplies
-the real scalar; it does not prove its compatibility with that morphism.
-
-Until this single global comparison is proved, the equality with the
-Néron–Tate regulator and BSD remain unproved.
+The project has therefore closed the three-prime moduli interpretation,
+the explicit relative-trace lattice, and the finite local derived-density
+calculation for the test triple. It has **not** proved the global
+Poincaré/Selmer determinant isomorphism, so BSD is not marked proved.
