@@ -293,10 +293,16 @@ Let \(\mathcal T\) denote the required Hecke-equivariant derived transfer
 from the CM/Ribet groupoid on \(X_0(D_0,389)\), through the coherent
 quaternionic three-cube, to the \(f\otimes f\)-isotypic correspondences on
 \(X_0(389)\times X_0(389)\). This transfer is **not yet constructed**.
-If it exists, it sends a Heegner divisor \(D\) to a degree-zero divisor
-\(D_f\) on \(X_0(389)\), and the optimal modular parametrization
-\(\pi:X_0(389)\to E\) gives the point
-\(P_D=\pi_*D_f\in E^\vee\).
+If it exists, it sends an ordered Heegner pair \((D,D')\) to degree-zero
+divisors \(D_f,D_f'\) on the two factors of
+\(X_0(389)\times X_0(389)\). The optimal modular parametrization
+\(\pi:X_0(389)\to E\) sends these to points of \(E^\vee\); using the
+principal polarization \(\lambda_E:E\simeq E^\vee\) on the first factor
+and the identity on the second gives
+\[
+P_D=\lambda_E^{-1}(\pi_*D_f)\in E,\qquad
+Q_{D'}=\pi_*D_f'\in E^\vee.
+\]
 
 For a Heegner pair \((D,D')\), let \(C_{q,\gamma}\) denote the perfect
 derived intersection complex of the corresponding three special divisors
@@ -308,7 +314,7 @@ Hecke-equivariant isomorphism of adelic determinant lines
 \left(\bigotimes_{q\in S}\det C_{q,\gamma}\right)
 \otimes\det C_{\infty,\gamma}
 \ \xrightarrow{\ \sim\ }\ 
-\mathcal P_E(P_D,P_{D'}),
+\mathcal P_E(P_D,Q_{D'}),
 \]
 compatible with the \(f\otimes f\) projector and, after polarization
 over a rank-three basis, with the determinant pairing on
