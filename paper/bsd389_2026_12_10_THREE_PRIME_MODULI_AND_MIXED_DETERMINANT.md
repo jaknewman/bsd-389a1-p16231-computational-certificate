@@ -1,229 +1,274 @@
-# BSD 389a1 — the three-prime moduli object and the determinant-line expansion
+# BSD 389a1 — three-prime CM moduli, local Drinfeld profiles, and the determinant comparison
 
 Date: 2026-12-10
 
 ## Scope
 
-This note addresses the exact open question in §17.5 of the rank-two Heegner paper:
-construct an L-function-independent arithmetic pairing on Heegner data whose
-three-prime terms are the \(6\prod_{q\in S}\ell_q\) terms of Proposition 17.2
-and whose value on the \(f\)-component is the determinant of the Néron–Tate
-pairing on the rank-three group \(E(K)\), with \(E=389a1\) and
-\(K=\mathbb Q(\sqrt{-11})\).
+This note addresses Monroe §17.5 for \(E=389a1\) and
+\(K=\mathbb Q(\sqrt{-11})\): construct an L-function-independent arithmetic
+pairing on Heegner data whose local components are the finite Gross–Ribet
+profiles and the archimedean Green term, and whose \(f\)-projection is the
+rank-three Néron–Tate determinant.
 
-The result below closes the **moduli interpretation of the three-prime
-quaternionic elements** and gives an exact determinant-line algebra explaining
-the coefficient 6. It does not claim the global height comparison or BSD.
+The three-prime moduli object and its local derived profiles are now explicit
+for the test set \(S=\{7,13,19\}\). The global determinant comparison is not
+claimed proved.
 
-## 1. Moduli realization of the |S|=3 terms
+## 1. One global Shimura curve realizing all three finite places
 
-Let \(S=\{q_1,q_2,q_3\}\) be one of the odd-cardinality vanishing sets in
-Proposition 17.2, and let \(q_0\in S\). Put
+Set
 \[
-D_0=\prod_{q\in S\setminus\{q_0\}}q.
+S=\{7,13,19\},\qquad d=1729.
 \]
-The quaternion algebra \(B_0\) of discriminant \(D_0\) is **indefinite**:
-it is ramified at the two finite primes in \(S\setminus\{q_0\}\) and split
-at infinity. Let \(\mathcal O_0\) be an Eichler order of level 389 in
-\(B_0\). Let \(B_{q_0}\) be the definite quaternion algebra ramified exactly
-at \(q_0\) and infinity, and let \(\mathcal S_{q_0}\) be a maximal order.
+Choose the auxiliary prime \(r=29\). It is inert in \(K\), since
+\[
+\left(\frac{-11}{29}\right)
+=\left(\frac{18}{29}\right)
+=\left(\frac{2}{29}\right)=-1.
+\]
+The primes 7, 13, 19 are also inert in \(K\), while 389 splits. Put
+\[
+D_0=29\cdot7\cdot13\cdot19=50141.
+\]
+Let \(B_0\) be the indefinite quaternion algebra of discriminant \(D_0\),
+and let \(\mathcal O_0\) be an Eichler order of level 389. Let \(B_{29}\)
+be the definite quaternion algebra ramified exactly at 29 and infinity, with
+maximal order \(\mathcal S_{29}\).
 
-Since \(q_0\nmid D_0\cdot389\), the rank-eight Ribet–Molina bimodule theorem
-applies to an admissible \((\mathcal O_0,\mathcal S_{q_0})\)-bimodule
-\(M_{q_0}\). Its centralizer algebra has reduced discriminant
+The common finite ramification set of \(B_0\) and \(B_{29}\) is
+\(\Sigma=\{29\}\). Choose the admissible rank-eight Ribet–Molina
+\((\mathcal O_0,\mathcal S_{29})\)-bimodule of local type \((2,0)\) at 29.
+In Molina's Theorem 3.7 the centralizer order has discriminant
 \[
-\operatorname{disc}\!\left(
-\operatorname{End}^{\mathcal S_{q_0}}_{\mathcal O_0}(M_{q_0})
-\right)=D_0q_0=\prod_{q\in S}q.
+D_0\cdot29/29=7\cdot13\cdot19=1729.
 \]
-The centralizer order is an oriented Eichler order of level 389. Thus, after
-choosing the orientation, it is the prescribed order \(R_S\) in the definite
-algebra \(B_S\) ramified exactly at \(S\cup\{\infty\}\).
+The level correction \(N_0^M\) is the product of common ramified primes
+where the local type is \((1,1)\). Since the chosen type is \((2,0)\),
+\(N_0^M=1\); hence the centralizer is an oriented Eichler order of level
+exactly 389. Choose the orientation so that it is the prescribed order
+\(R_S\) in the definite algebra ramified at \(S\cup\{\infty\}\).
 
-This is not just an abstract order identification. The bimodule is the
-superspecial moduli object:
+Thus the same global Shimura curve
 \[
-\widetilde A_{q_0}=\widetilde E_{q_0}^{\,2},\qquad
-\operatorname{End}(\widetilde A_{q_0},\mathcal O_0)=R_S,
+X_0(D_0,389)=X_0(50141,389)
 \]
-where \(\widetilde E_{q_0}\) is supersingular with endomorphism order
-\(\mathcal S_{q_0}\). This is the centralizer description in Molina's
-Theorem 3.7.
-
-Now take \(\gamma\in R_S\) with reduced norm \(m\) and index \(n\).
-The left ideal and its right order are
-\[
-I_\gamma=R_S\gamma,\qquad
-R_\gamma=\gamma^{-1}R_S\gamma.
-\]
-For the tensor construction, use the inverse right ideal
-\[
-J_\gamma=I_\gamma^{-1}=\gamma^{-1}R_S,
-\]
-which is a locally free rank-one right \(R_S\)-module and whose left order is
-\(R_\gamma\). Molina's Theorem 4.6 identifies the corresponding new bimodule
-as
-\[
-M_\gamma=J_\gamma\otimes_{R_S}M_{q_0},
-\qquad
-\operatorname{End}^{\mathcal S_{q_0}}_{\mathcal O_0}(M_\gamma)=R_\gamma.
-\]
-The rank-one ideal correspondence supplies the isogeny arrow between the
-corresponding superspecial \(\mathcal O_0\)-QM abelian surfaces.
-
-If \(\iota:\mathcal O_K\hookrightarrow R_S\) is an optimal embedding, then
-\[
-\iota_\gamma(a)=\gamma^{-1}\iota(a)\gamma
-\]
-is an optimal embedding into \(R_\gamma\). By the CM-point/optimal-embedding
-correspondence and its superspecial specialization, the two oriented embeddings
-give two CM points on the Shimura curve \(X_0(D_0,389)\), joined at the
-superspecial fiber by the isogeny encoded by \(I_\gamma\).
-
-Hence a three-prime element \(\gamma\in R_S\) is an
-**isogeny-decorated pair of CM points**, not merely a vector in a quaternion
-lattice. This construction is valid for each choice \(q_0\in S\). The
-abstract oriented pair \((R_S,\iota,\iota_\gamma,I_\gamma)\) is independent
-of that auxiliary choice; a canonical comparison between the derived local
-deformation complexes obtained from different choices of \(q_0\) is not
-claimed.
+has all three primes \(7,13,19\) in its discriminant. Its local uniformization
+at each of these primes is by the Drinfeld upper half-plane; on the product
+of two copies, the local Rapoport–Zink space is the product of two Drinfeld
+spaces. The auxiliary prime 29 realizes the centralizer order but is not one
+of the three places in the desired coefficient.
 
 References:
 - S. Molina, *Ribet bimodules and the specialization of Heegner points*,
-  §§2–4, especially Theorems 3.7, 4.3 and 4.6:
+  Theorems 3.7, 4.3, 4.6 and 6.1:
   https://upcommons.upc.edu/bitstreams/cbd09118-d1a8-4b5a-84b0-31d4d86e506e/download
-- Monroe, *Explicit Kolyvagin classes and the anticyclotomic Selmer module...*,
-  §17.2 and Theorem 18.4 (the exact norm/index count and the three-prime
-  coefficient).
+- He–Zhu, *Kudla–Rapoport conjecture for the product of Drinfeld spaces*,
+  arXiv:2612.03101, Theorems 1.2.1 and 9.3.1:
+  https://arxiv.org/abs/2612.03101
 
-## 2. The determinant-line pairing and its mixed-place expansion
+## 2. Explicit three-prime pair and relative-trace lattice
 
-Let
+Write
 \[
-U=E(K)_{\mathrm{free}},\qquad \operatorname{rank}U=3,
+\omega=(1+\sqrt{-11})/2,\qquad
+N_{K/\mathbb Q}(a+b\omega)=a^2+ab+3b^2.
 \]
-and let \(H_{\mathrm{NT}}\) be the Néron–Tate bilinear form. There is a
-canonical pairing on the determinant line:
+Let \(j^2=-389d\) and \(ja=\bar a j\). The different of \(K\) is
+\(\mathfrak d=(\sqrt{-11})\). Since
+\[
+5^2\equiv -389d\equiv3\pmod {11},
+\]
+the oriented Eichler order may be written locally/globally in the form
+\[
+R_S=\{\alpha+\beta j:\
+\alpha,\beta\in\mathfrak d^{-1},\alpha\equiv5\beta\pmod{\mathcal O_K}\}.
+\]
+A basis of its trace-zero lattice is
+\[
+x_1=\sqrt{-11},\quad
+x_2=\frac{5+j}{\sqrt{-11}},\quad
+x_3=\omega\frac{5+j}{\sqrt{-11}}-5\omega.
+\]
+
+Take
+\[
+a'=10+\omega,\qquad b'=1,\qquad
+\gamma=-\frac{a'+b'j}{\sqrt{-11}}.
+\]
+The congruence at the different is satisfied because
+\(a'\equiv5b'\pmod{\sqrt{-11}}\). Its reduced norm and index are
+\[
+m=\operatorname{nrd}(\gamma)
+=\frac{N(a')+389dN(b')}{11}
+=61154,
+\qquad
+n=dN(b')=1729.
+\]
+Thus this is the exact \((S,n,m)=(\{7,13,19\},1729,61154)\) test pair.
+
+For \(x\in B_S^0\), define
+\[
+\beta_{\gamma,x}(a,b)
+=\operatorname{trd}\bigl(a\,x\,\gamma^{-1}b\gamma\bigr),
+\qquad a,b\in K,
+\]
+and let \(G_K\) be the trace Gram matrix in the basis \((1,\omega)\):
+\[
+G_K=\begin{pmatrix}2&1\\1&-5\end{pmatrix}.
+\]
+The pair-dependent relative-trace map is
+\[
+\Phi_\gamma(x)=T_x-\tfrac12\operatorname{tr}(T_x)I,
+\qquad T_x=G_K^{-1}\,\bigl(\beta_{\gamma,x}(e_i,e_j)\bigr)_{i,j}.
+\]
+In the trace-zero matrix basis
+\(H=\left(\begin{smallmatrix}1&0\\0&-1\end{smallmatrix}\right)\),
+\(E=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)\),
+\(F=\left(\begin{smallmatrix}0&0\\1&0\end{smallmatrix}\right)\),
+the exact matrix of \(\Phi_\gamma\), with columns \((x_1,x_2,x_3)\), is
+\[
+M_\gamma=
+\begin{pmatrix}
+-1 & \frac{1284121}{1345388} & \frac{11067631}{1345388}\\
+\frac{305657}{61154} & -\frac{8254095}{672694} &
+-\frac{7151967}{672694}\\
+2 & -\frac{10}{11} & -\frac{60}{11}
+\end{pmatrix}.
+\]
+Its determinant is exactly
+\[
+\det M_\gamma
+=\frac{51117267776393}{452517217636}
+=\frac{113(389\cdot1729)^2}{121\cdot61154^2}.
+\]
+For each \(q\in\{7,13,19\}\), the local Smith exponents of \(M_\gamma\)
+are \((0,1,1)\). The Gram matrix of the image lattice for
+\(Q(X)=-\det X\) on \(\mathfrak{sl}_2(\mathbb Q_q)\) has elementary
+divisors \((0,2,2)\). All denominators in \(M_\gamma\) are units at these
+three primes, so the image is an integral rank-three lattice there.
+
+This is the explicit integral lattice to which the local Drinfeld
+intersection theorem can be applied. It also recovers the recorded
+relative-trace determinant defect \(v_q(\det\Phi_\gamma)=2\) at each
+\(q\in S\).
+
+## 3. The full local derived profile supplied by He–Zhu
+
+At each \(q\in S\), the local special-homomorphism space for the product
+of Drinfeld spaces is
+\[
+V_q\simeq M_2(\mathbb Q_q),\qquad
+V_q^0\simeq\mathfrak{sl}_2(\mathbb Q_q).
+\]
+The relative-trace lattice above lies in \(V_q^0\subset V_q\) and is
+nondegenerate. He–Zhu's Theorem 1.2.1(ii) proves for every nondegenerate
+rank-three lattice \(L\subset V_q\) that
+\[
+\operatorname{Int}^{\mathcal Z}_q(L)
+=\partial\operatorname{Den}_{2,2}^{-,-}(L).
+\]
+More strongly, their Theorem 9.3.1 proves the corresponding identity as a
+**function** on the orthogonal complement of any fixed rank-two base lattice:
+\[
+\operatorname{Int}^{\mathcal Z}_{L^b}(x)
+=\partial\operatorname{Den}_{L^b}(x).
+\]
+This is a genuine profile-valued local derived intersection theorem, not
+merely a scalar Gross lifting length. It supplies the finite local profile
+for the full relative-trace lattice at each of 7, 13 and 19.
+
+For the displayed test pair, the Gram elementary divisors are \((0,2,2)\).
+A unit vector splits off orthogonally, leaving a rank-two complement with
+fundamental invariants \((2,2)\). He–Zhu Lemma 2.3.1 and Lemma 2.4.1 then
+give the exact local scalar
+\[
+\partial\operatorname{Den}_{2,2}^{-,-}(L_q)
+=6-2q-\frac{4}{q-1}.
+\]
+For example, the values at \(q=7,13,19\) are respectively
+\(-26/3,-61/3,-290/9\). These rational stack-normalized intersection
+numbers are exact; they must not be silently identified with
+\(\ell_q/\log q=2\).
+
+A second exact pair with \(v_7(n)=3\) is obtained from
+\[
+n=84721=7^3\cdot13\cdot19,\quad
+a'=-2-3\omega,\quad b'=7,\quad
+m=2996046.
+\]
+For this pair the local Smith exponents of \(\Phi_\gamma\) at 7 are
+\((0,2,2)\), and the Gram invariants are \((0,4,4)\). The same He–Zhu
+formula gives
+\[
+\partial\operatorname{Den}_{2,2}^{-,-}(L_7)
+=10-2\cdot7^2-\frac{4\cdot7}{6}
+=-\frac{278}{3}.
+\]
+Thus the full local profile varies with the pair and with the local
+conductor exponent, exactly as required for a profile-valued construction.
+
+## 4. Determinant line: exact algebra, and the obstruction it does not remove
+
+Let \(U=E(K)_{\mathrm{free}}\), of rank three. The canonical
+L-function-independent determinant pairing is
 \[
 \mathcal D_{\mathrm{NT}}:
 \det U\otimes\det U\longrightarrow\mathbb R,
 \]
 \[
 (u_1\wedge u_2\wedge u_3,\,
- v_1\wedge v_2\wedge v_3)
+v_1\wedge v_2\wedge v_3)
 \longmapsto
 \det\bigl(\langle u_i,v_j\rangle_{\mathrm{NT}}\bigr).
 \]
-It is independent of a basis and, on a basis wedge, has value
-\(\operatorname{Reg}(E/K)\). This is the intrinsic L-function-independent
-determinant pairing that the arithmetic construction must realize.
+Its value on a basis wedge is \(\operatorname{Reg}(E/K)\).
 
-Choose admissible degree-zero divisor representatives of a basis of \(U\)
-(using the moving lemma so the local Néron symbols are defined). Write
-\(H_v\) for the corresponding 3-by-3 matrix of local Néron symbols at a
-place \(v\), normalized so that
-\[
-H_{\mathrm{NT}}=\sum_v H_v.
-\]
-For three 3-by-3 matrices define the mixed determinant
+For any local matrices \(H_v\) whose sum is the global height matrix, define
 \[
 D(A,B,C)=[xyz]\det(xA+yB+zC).
 \]
-It is symmetric and trilinear, and \(D(A,A,A)=6\det A\). Elementary
-polarization gives the exact identity
+Then
 \[
 \begin{aligned}
-\det\Bigl(\sum_v H_v\Bigr)
+\det\Bigl(\sum_vH_v\Bigr)
 ={}&\sum_v\det(H_v)
 +\frac12\sum_{v\ne w}D(H_v,H_v,H_w)\\
 &+\sum_{v<w<u}D(H_v,H_w,H_u).
 \end{aligned}
 \]
-Thus the determinant has precisely the three place-multiplicity strata:
-\(3\), \(2+1\), and \(1+1+1\). Products of local contributions at
-**different** primes are not mysterious extra intersection numbers: they are
-the mixed-determinant terms in the expansion of a global determinant.
+This algebraically explains the place-multiplicity strata \(3\), \(2+1\),
+and \(1+1+1\). It does **not** construct the matrices \(H_v\) from the
+Gross–Ribet profiles.
 
-### Exact match of the three-prime coefficient, conditional only on primitivity
+In particular, the scalar lengths \(\ell_q\) do not determine a mixed
+determinant. The exact counterexample with positive-definite integral
+matrices of determinant one is recorded in
+\texttt{bsd389\_2026\_12\_07\_SCALAR\_GROSS\_LENGTHS\_MIXED\_DETERMINANT\_OBSTRUCTION.md}.
+Therefore no rank-one local matrix or unimodular-frame assertion is made here.
 
-Suppose the first local jet at a finite place \(q\in S\) is represented by a
-rank-one symmetric matrix
+## 5. The single remaining comparison
+
+The finite moduli and local derived profiles are now explicit for the test
+triple, and the archimedean coefficient \(g_2\) has an exact trilogarithmic
+formula. What is still missing is one non-circular global morphism:
 \[
-H_q^{[1]}=\ell_q\,a_q a_q^{\mathsf T},
+\text{global CM/Ribet groupoid}
+\longrightarrow
+\det_{\mathbb Z_p} C_f(E/K,T_pE)
 \]
-where \(a_q\in U^\vee\) is the local covector supplied by the
-isogeny-decorated CM pair. Then
-\[
-D(H_{q_1}^{[1]},H_{q_2}^{[1]},H_{q_3}^{[1]})
-=
-\ell_{q_1}\ell_{q_2}\ell_{q_3}
-\det(a_{q_1},a_{q_2},a_{q_3})^2.
-\]
-The third derivative of the corresponding cubic determinant is six times
-this quantity. Consequently the exact term in Proposition 17.2,
-\[
-6\prod_{q\in S}\ell_q,
-\]
-is exactly the \(1+1+1\) mixed-determinant contribution **if and only if**
-the three local covectors form a primitive unimodular frame:
-\[
-\det(a_{q_1},a_{q_2},a_{q_3})=\pm1.
-\]
-This explains the coefficient 6 and identifies the precise integral
-normalization condition. It is not enough to count the \(\gamma\)'s: the
-local covectors must be saturated before taking their determinant.
+whose localizations are the He–Zhu profile-valued derived intersections,
+whose real realization is the \(g_2\) Green/Deligne class, and whose
+\(f\otimes f\)-projection is the Néron–Tate determinant pairing above.
 
-The \(2+1\) and \(3\) strata are the repeated-place terms. Their required
-second and third local jets are the terms denoted by \(\kappa_q\),
-\(\lambda'(\gamma)\), and the archimedean third Green coefficient \(g_2\)
-in Propositions 17.1–17.2. The exact closed form for \(g_2\) fixes the
-archimedean scalar, but not the integral comparison of its determinant-line
-realization with the finite local modules.
+Equivalently, one must prove that the profile-valued local data become a
+quadratic/bilinear height tensor after global adelic gluing and that its
+polarization is exactly the Néron–Tate form, with the integral
+relative-trace saturation and archimedean normalization fixed.
 
-## 3. The saturation defect is now explicit
+This is one comparison theorem, not a new list of local calculations. The
+He–Zhu theorem supplies the finite local profile; it does not supply the
+global CM-to-Selmer determinant morphism. The archimedean formula supplies
+the real scalar; it does not prove its compatibility with that morphism.
 
-For the project's test triple
-\[
-S=\{7,13,19\},\qquad n=1729,\qquad m=61154,
-\]
-with split auxiliary prime 113, the recorded relative-trace determinant is
-\[
-|\det\Phi_\gamma|
-=\frac{113(389\cdot1729)^2}{121\cdot61154^2},
-\qquad
-(v_7,v_{13},v_{19})(\det\Phi_\gamma)=(2,2,2).
-\]
-Thus the raw relative-trace lattice is not a primitive determinant frame at
-the three inert primes. The correct object must be the **saturated**
-determinant lattice of the three local covectors. Its saturation index has to
-be tracked through the bimodule/CM correspondence; simply declaring the
-relative-trace determinant to be a unit would be false.
-
-This gives a concrete test for the integral comparison: after saturation, the
-determinant of the three local covectors must be a unit, and the induced
-determinant morphism must carry the third-order local product to
-\(6\prod\ell_q\) without an extra factor.
-
-## 4. What is closed and what is not
-
-Closed here:
-1. The \(|S|=3\) quaternionic elements have a genuine moduli realization
-   through a rank-eight Ribet–Molina bimodule and a pair of CM points joined
-   by an isogeny.
-2. The determinant pairing on \(\det U\) is canonical and L-function
-   independent.
-3. Its mixed-place determinant expansion has exactly the required
-   \(3\), \(2+1\), and \(1+1+1\) strata.
-4. The coefficient 6 in the three-prime formula is the determinant
-   polarization coefficient, with the primitive-frame condition made explicit.
-
-Not closed:
-- the construction of the local covectors and higher jets as a single
-  homotopy-coherent object, independent of the auxiliary \(q_0\);
-- the proof that their saturated determinant is exactly the integral
-  Néron–Tate determinant lattice, including the relative-trace defect;
-- the exact archimedean-to-finite compatibility of the \(g_2\) Green term.
-
-These three statements are one comparison theorem: the determinant-line
-realization of the multi-place CM/Ribet groupoid. Until that theorem is proved,
-the equality with the Néron–Tate regulator and BSD remain unproved.
+Until this single global comparison is proved, the equality with the
+Néron–Tate regulator and BSD remain unproved.
