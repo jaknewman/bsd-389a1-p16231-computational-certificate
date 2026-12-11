@@ -9,9 +9,9 @@ This note constructs an actual integral chain map from the saturated relative-tr
 S=\{7,13,19\},\qquad
 \gamma=-(10+\omega+j)/\sqrt{-11},
 \]
-to a global primary decomposition whose three \(S\)-adic legs are the two-copy Gross Koszul complexes. The statement is in the category of perfect complexes. The local maps are explicit after choosing bases of the rank-two Morita multiplicity modules and Koszul generators.
+to a global primary decomposition whose three \(S\)-adic legs are the **two-copy normalized Gross Koszul models**. The statement is in the category of perfect complexes. The local maps are explicit after choosing Koszul generators and bases.
 
-It does not identify this map with a morphism induced by a single global Shimura moduli object; Molina's geometric specialization is one-prime-at-a-time. No such global geometric provenance is assumed below.
+The two-copy model records the normalized local determinant factor \(2m_q\log q\) with \(m_q=1\). It should not be confused with a claim that the raw one-copy Gross intersection complex itself has cohomological length two. Nor does this note identify the map with a morphism induced by a single global Shimura moduli object; Molina's geometric specialization is one-prime-at-a-time.
 
 ## 1. The source complex and its Smith decomposition
 
@@ -179,7 +179,7 @@ The induced map on \(H^1\) is
 \]
 sending each class to its residues at the prime divisors of its modulus. It is an isomorphism by CRT. Both complexes have zero \(H^0\). This proves the asserted quasi-isomorphism by an explicit chain map, not merely by comparing Smith invariants.
 
-## 3. Local comparison with the Gross complexes
+## 3. Local comparison with the normalized Gross models
 
 Fix \(q\in\{7,13,19\}\). In \(\mathscr T_S\otimes\mathbb Z_q\), every \(T_p\) with \(p\ne q\) is contractible because \(p\) is a unit. Exactly two factors remain:
 \[
@@ -188,7 +188,7 @@ Fix \(q\in\{7,13,19\}\). In \(\mathscr T_S\otimes\mathbb Z_q\), every \(T_p\) wi
 [\mathbb Z_q^2\xrightarrow{qI_2}\mathbb Z_q^2].
 \]
 
-The local Gross intersection for this pair has Koszul representative
+The one-copy local Gross intersection has Koszul representative
 \[
 G_{q,\gamma}=
 [\breve{\mathbb Z}_q\xrightarrow{u_q q}\breve{\mathbb Z}_q],
@@ -199,7 +199,7 @@ since \(m_q=1\). Multiplication by \(u_q\) in degree \(1\), and the identity in 
 [\breve{\mathbb Z}_q\xrightarrow{q}\breve{\mathbb Z}_q]
 \xrightarrow{\sim}G_{q,\gamma}.
 \]
-Taking two copies gives the local Gross complex with rank-two multiplicity.
+Taking two copies gives the normalized two-leg local model \(G_{q,\gamma}^{\oplus2}\).
 
 More explicitly, put
 \[
@@ -215,12 +215,11 @@ q&a_q&b_q\\ \hline
 19&35399&8000174
 \end{array}
 \]
-Let \(W_q\) be the free rank-two local Morita multiplicity module, and choose an oriented basis isomorphism
-\(\eta_q:\mathbb Z_q^2\to W_q\). The local comparison from \(K_\gamma^{\mathrm{lin}}\otimes\breve{\mathbb Z}_q\) to \(G_{q,\gamma}\otimes W_q\) is
+The local comparison from \(K_\gamma^{\mathrm{lin}}\otimes\breve{\mathbb Z}_q\) to \(G_{q,\gamma}^{\oplus2}\) is
 \[
-F_q^0=\eta_qPV^{-1},
+F_q^0=PV^{-1},
 \qquad
-F_q^1=u_q\,\eta_q P R_q U.
+F_q^1=u_q\,P R_q U.
 \]
 It is integral because \(a_q,b_q,u_q\) are units. Its chain identity is
 \[
@@ -236,7 +235,7 @@ After the integral changes of basis \((V^{-1},R_qU)\), the source is
 \oplus
 [\mathbb Z_q^2\xrightarrow{qI_2}\mathbb Z_q^2].
 \]
-Projection contracts the first summand and is a quasi-isomorphism onto the two Gross legs. Thus the local chain-level comparison is proved.
+Projection contracts the first summand and is a quasi-isomorphism onto the two normalized Gross legs. Thus the local chain-level comparison is proved.
 
 ## 4. Determinant check and exact closure statement
 
@@ -254,6 +253,6 @@ Consequently the symmetric third-degree contribution is
 =48\log7\log13\log19.
 \]
 
-**Conclusion.** The missing integral chain map between the saturated relative-trace perfect complex and the three two-copy local Gross complexes is now explicit and proved for this definite triple. It is noncanonical only through the usual choices of local Koszul generators and oriented bases of the rank-two multiplicity modules; these choices change the determinant trivializations by local units, not the integral determinant ideals or the third-order coefficient.
+**Conclusion.** The missing integral chain map between the saturated relative-trace perfect complex and the three two-copy normalized Gross Koszul models is now explicit and proved for this definite triple. It is noncanonical only through the usual choices of local Koszul generators; these choices change determinant trivializations by local units, not the integral determinant ideals or the third-order coefficient.
 
 The construction is a perfect-complex/derived-category comparison. It does not assert that the map is induced by a single global Shimura moduli object, nor does it claim the full Poincaré/Selmer comparison or BSD.
