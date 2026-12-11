@@ -394,16 +394,16 @@ and \(V_\pi\) has rank 4 over \(D_S^{\mathrm{op}}\). In particular,
 the nontrivial Brauer class cannot be discarded by choosing a
 \(\mathbb Q\)-basis of a putative scalar multiplicity space.
 
-For two different saturated paths around a square, the two multiplicity
-modules are rationally isomorphic rank-two right \(D_I^{\mathrm{op}}\)-modules.
-The set of such isomorphisms is a torsor under their automorphism group
-\(\operatorname{Aut}_{D_I^{\mathrm{op}}}(V)\). For the full three-edge
-interval the corresponding group is
-\(\operatorname{Aut}_{D_S^{\mathrm{op}}}(V)\) at rank four. Thus rational
-face identifications exist, but no preferred one follows from dimension
-counting or from the Brauer class alone. Their integral lattices, reduced
-norms, Hecke action, and compatibility around the three-cell are precisely
-the data that a global determinant transfer must fix.
+If one forgets the action of the tensor product of the edge
+commutants, the isomorphism set is indeed a torsor under
+\(\operatorname{Aut}_{D_I^{\mathrm{op}}}(V)\). Retaining that full
+commutant action refines this statement: the path modules become simple
+modules over a split endpoint-plus-commutant algebra, so their intertwiner
+space is one-dimensional over \(\mathbb Q\). A reference path therefore
+gives a coherent **rational** identification of all paths in the interval.
+This removes the higher-dimensional rational face ambiguity. It does not
+show that the chosen intertwiners preserve the geometric integral
+lattices; that integral determinant comparison remains separate.
 
 The integral version must retain the actual path bimodule lattice and
 **construct** a compatible integral endpoint Morita progenerator; its
@@ -431,3 +431,97 @@ Morita progenerators, their coherent face maps, or the global
 Poincare/Selmer determinant isomorphism. It therefore sharpens the
 normalization required by the one remaining reciprocity morphism but does
 not prove BSD.
+
+
+## 7. The commutant-augmented cube: rational coherence
+
+The rational path ambiguity can be reduced further by retaining, rather
+than forgetting, the quaternion algebra which commutes with each edge
+bimodule.
+
+For each \(i\in S\), let \(H_i\) be the quaternion algebra ramified
+exactly at \(q_i\) and at infinity. The coherent cube satisfies
+\[
+[B_{A\cup\{i\}}]=[B_A]+[H_i]
+\]
+in \(\operatorname{Br}(\mathbb Q)\). For an interval \(A\subseteq B\),
+put \(I=B\setminus A\), \(k=|I|\), and define
+\[
+\mathscr C_{A,B}
+=
+B_A\otimes B_B^{\mathrm{op}}
+\otimes\bigotimes_{i\in I}H_i^{\mathrm{op}}.
+\]
+Its Brauer class is
+\[
+[B_A]-[B_B]-\sum_{i\in I}[H_i]
+=-2\sum_{i\in I}[H_i]=0,
+\]
+because every quaternion Brauer class has order two. Its degree is
+\(2^{k+2}\), hence
+\[
+\mathscr C_{A,B}\simeq M_{2^{k+2}}(\mathbb Q).
+\]
+
+For each edge \(A\to A\cup\{i\}\), the rank-eight edge bimodule, with
+its right \(H_i\)-commutant action, is a simple module for
+\(\mathscr C_{A,A\cup\{i\}}\). Compose edge bimodules along a saturated
+path \(\pi\) using balanced tensor products over the intermediate
+quaternion algebras. The result \(E_\pi\) carries the action of
+\(\mathscr C_{A,B}\), and
+\[
+\dim_{\mathbb Q}E_\pi
+=\frac{8^k}{4^{k-1}}
+=2^{k+2}.
+\]
+It is nonzero and unital. Since \(\mathscr C_{A,B}\) is the split matrix
+algebra of this degree, \(E_\pi\) is its unique simple module. Therefore,
+after the canonical permutation of the \(H_i\)-tensor factors, any two
+saturated paths with the same endpoints satisfy
+\[
+E_\pi\simeq E_{\pi'},\qquad
+\dim_{\mathbb Q}
+\operatorname{Hom}_{\mathscr C_{A,B}}(E_\pi,E_{\pi'})=1.
+\]
+
+Choose one reference path \(\pi_0(A,B)\) for each interval and a
+nonzero rational intertwiner \(u_\pi:E_\pi\to E_{\pi_0(A,B)}\).
+Define the path-change map by
+\[
+u_{\pi'}^{-1}u_\pi:E_\pi\longrightarrow E_{\pi'}.
+\]
+These maps compose by cancellation, so all rational square and
+three-cell coherence relations hold exactly. The construction is
+noncanonical only through the choice of a generator of each
+one-dimensional intertwiner line. In this precise sense, the
+**rational coherent cube is constructed**.
+
+For the full interval \(I=S\), the commutant algebra
+\(\bigotimes_{i\in S}H_i^{\mathrm{op}}\) is isomorphic to
+\(M_4(B_\varnothing^{\mathrm{op}})\), since its Brauer class is
+\([B_\varnothing]\). Its simple module has rank four over
+\(B_\varnothing^{\mathrm{op}}\), recovering the quaternionic
+multiplicity found in Section 6, but now with the full commutant action
+retained. The rank-four multiplicity is not an extra scalar factor to
+be guessed: it is the simple module structure forced by the split
+augmented algebra.
+
+### Integral boundary
+
+Let \(\mathcal O_A\) and \(\mathcal H_i\) be the chosen integral orders.
+A full lattice stable under the finite order
+\[
+\mathcal O_A\otimes\mathcal O_B^{\mathrm{op}}
+\otimes\bigotimes_{i\in I}\mathcal H_i^{\mathrm{op}}
+\]
+can be chosen in each rational path module. But the reference-path
+intertwiners need not carry one such geometric lattice onto another.
+Their cones can contain finite torsion, and the rational construction
+does not identify those torsion cones with the He--Zhu derived
+intersection complexes or with the archimedean Deligne/Green complex.
+That identification, together with the \(f\otimes f\) projector and
+the Poincare/Selmer determinant comparison, is still unproved.
+
+Thus this section closes the rational path-coherence part of the cube;
+it does not assert an integral or arithmetic isometry and does not prove
+BSD.
