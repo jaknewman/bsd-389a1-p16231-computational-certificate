@@ -782,3 +782,103 @@ the local factors of the Poincaré biextension. It closes the global
 linear-algebra normalization of \(\Phi_\gamma\), but not the derived
 geometric transfer of Section 5.
 
+
+
+## 11. Canonical global integral lattice for the relative-trace map
+
+The full Smith computation also gives an explicit integral source lattice,
+not merely its determinant divisor.
+
+Let
+\[
+L=\mathbb Zx_1\oplus\mathbb Zx_2\oplus\mathbb Zx_3,\qquad
+M=\mathfrak{sl}_2(\mathbb Z)
+\]
+in the bases of Section 2, and define the saturated preimage
+\[
+L^\sharp=L\cap\Phi_\gamma^{-1}(M).
+\]
+This is a canonical finite-index sublattice of \(L\).
+
+Its Hermite-normal-form basis matrix, with columns expressed in the
+\((x_1,x_2,x_3)\)-basis, is
+\[
+H=
+\begin{pmatrix}
+61154&0&61016\\
+0&1345388&1345267\\
+0&0&11
+\end{pmatrix}.
+\]
+In particular,
+\[
+[L:L^\sharp]=\det H
+=905034435272
+=2^3\cdot11^2\cdot30577^2.
+\]
+
+Multiplying the relative-trace matrix by this basis matrix gives the
+integral matrix
+\[
+N=M_\gamma H
+=
+\begin{pmatrix}
+-61154&1284121&1223080\\
+305657&-16508190&-16201855\\
+122308&-1223080&-1100998
+\end{pmatrix}
+\in M_3(\mathbb Z).
+\]
+Its Smith normal form is
+\[
+\operatorname{SNF}(N)
+=
+\operatorname{diag}
+\left(
+1,\,
+672581,\,
+152003306
+\right),
+\]
+where
+\[
+672581=7\cdot13\cdot19\cdot389,\qquad
+152003306=2\cdot7\cdot13\cdot19\cdot113\cdot389.
+\]
+Thus
+\[
+[M:\Phi_\gamma(L^\sharp)]
+=\det N
+=2\cdot7^2\cdot13^2\cdot19^2\cdot113\cdot389^2.
+\]
+
+We have therefore constructed an actual global integral injection
+\[
+\boxed{\quad
+\Phi_\gamma:L^\sharp\hookrightarrow\mathfrak{sl}_2(\mathbb Z)
+\quad}
+\]
+with explicitly known finite cokernel. Its determinant relative to the
+original lattice \(L\), rather than \(L^\sharp\), is
+\[
+\frac{[M:\Phi_\gamma(L^\sharp)]}{[L:L^\sharp]}
+=
+\frac{113\cdot389^2\cdot7^2\cdot13^2\cdot19^2}
+     {2^2\cdot11^2\cdot30577^2}
+=\det M_\gamma.
+\]
+
+Locally, \(L^\sharp_p=L_p\) at \(7,13,19,113,389\); the cokernel lengths
+of the integral map there are respectively \(2,2,2,1,2\). At \(2\),
+\(11\), and \(30577\), the source lattice is modified by indices
+\(2^3,11^2,30577^2\), respectively. This is the integral realization of
+the positive and negative elementary-divisor exponents in Section 10.
+
+This closes the **global integral linear-algebra transfer** associated with
+\(\Phi_\gamma\). It provides a single integral map and accounts for every
+prime in its determinant divisor. It still does not identify its cokernel
+complex with the global CM/Rapoport--Zink derived intersection complex, or
+with the Deligne determinant line of the Poincaré biextension. That
+geometric identification is a different assertion and is not implied by
+the Smith form.
+
