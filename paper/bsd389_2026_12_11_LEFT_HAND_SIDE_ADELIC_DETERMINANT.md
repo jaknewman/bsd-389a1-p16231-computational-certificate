@@ -133,15 +133,14 @@ Thus, with the convention
 acyclicity trivialization identifies the local determinant lattice with
 \[
 \det(C_{q,\gamma})_{\mathrm{int}}
-=q^{2(q-1)}\mathbb Z_q
+=q^{2(q-1)}\breve{\mathbb Z}_q,
 \]
-(and with \(q^{2(q-1)}\breve{\mathbb Z}_q\) after the standard unramified
-base change).
-
-On the other hand, the localization of \(K_\gamma^{\mathrm{lin}}\) at
-each \(q\in S\) has cokernel length \(2\), so
+where \(\breve{\mathbb Z}_q\) is the coefficient ring of the
+He–Zhu Rapoport–Zink model. The global relative-trace complex base-changes
+to this ring, and its determinant lattice becomes
 \[
-\det(K_\gamma^{\mathrm{lin}})_{\mathrm{int},q}=q^2\mathbb Z_q.
+\det(K_\gamma^{\mathrm{lin}}\otimes\breve{\mathbb Z}_q)_{\mathrm{int}}
+=q^2\breve{\mathbb Z}_q.
 \]
 The exact difference between the local geometric determinant and the
 global relative-trace determinant is therefore
