@@ -699,3 +699,86 @@ References:
   https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf
 - Local Jacquet--Langlands correspondence for \(\mathrm{GL}_2\):
   https://masaooi.github.io/LLC.pdf
+
+
+## 10. Global Smith form of the relative-trace map
+
+The rational matrix \(M_\gamma\) in Section 2 can be analyzed integrally at
+**every** prime, not only at \(7,13,19\). This is an exact finite computation.
+
+Let
+\[
+D=1345388=2^2\cdot11\cdot30577,\qquad A=DM_\gamma.
+\]
+Then \(A\in M_3(\mathbb Z)\), and its Smith normal form over \(\mathbb Z\) is
+\[
+\operatorname{SNF}(A)
+=
+\operatorname{diag}
+\left(
+1,\,
+1345162,\,
+204503423852728
+\right),
+\]
+where
+\[
+1345162=2\cdot7\cdot13\cdot19\cdot389,
+\]
+and
+\[
+204503423852728
+=
+2^3\cdot7\cdot11\cdot13\cdot19
+\cdot113\cdot389\cdot30577.
+\]
+
+Since \(M_\gamma=A/D\), its local elementary-divisor exponents relative to
+the displayed source and target lattices are:
+
+| prime \(p\) | exponents of \(M_\gamma\) |
+|---:|:---:|
+| \(2\) | \((-2,-1,1)\) |
+| \(7\) | \((0,1,1)\) |
+| \(11\) | \((-1,-1,0)\) |
+| \(13\) | \((0,1,1)\) |
+| \(19\) | \((0,1,1)\) |
+| \(113\) | \((0,0,1)\) |
+| \(389\) | \((0,1,1)\) |
+| \(30577\) | \((-1,-1,0)\) |
+| all other \(p\) | \((0,0,0)\) |
+
+In particular,
+\[
+\det M_\gamma
+=
+\frac{113\cdot389^2\cdot7^2\cdot13^2\cdot19^2}
+     {2^2\cdot11^2\cdot30577^2}.
+\]
+Thus
+\[
+\operatorname{div}(\det M_\gamma)
+=
+2[7]+2[13]+2[19]+2[389]+[113]
+-2[2]-2[11]-2[30577].
+\]
+The product formula for this rational determinant is exact.
+
+This proves two useful points.
+
+1. The relative-trace map itself has a completely determined global
+   determinant divisor; there is no undetermined rational scalar in its
+   linear-algebra normalization.
+2. The three He--Zhu profiles at \(7,13,19\) do not exhaust the integral
+   support of this map. Any global integral comparison using \(M_\gamma\)
+   must also account for \(2,11,113,389,30577\), or prove that their
+   contributions are cancelled by specified reference lattices or
+   correction complexes.
+
+The table is a Smith-form computation for the rational linear map
+\(M_\gamma\). It does **not** assert that He--Zhu intersection complexes
+exist at the additional primes, nor that these elementary divisors are
+the local factors of the Poincaré biextension. It closes the global
+linear-algebra normalization of \(\Phi_\gamma\), but not the derived
+geometric transfer of Section 5.
+
