@@ -882,3 +882,77 @@ with the Deligne determinant line of the Poincaré biextension. That
 geometric identification is a different assertion and is not implied by
 the Smith form.
 
+
+
+## 12. Exact integral determinant model of the Poincare target
+
+The target of the global comparison can itself be constructed as a single
+integral determinant line. This removes any ambiguity about how its finite
+places and its archimedean metric are normalized.
+
+Let \(K=\mathbb Q(\sqrt{-11})\), let
+\(\pi:\mathscr E\to\operatorname{Spec}\mathcal O_K\) be the minimal
+regular proper model of \(E/K\), and let \(P,Q\in E(K)\). In the present
+case the only bad rational prime is 389; it splits in \(K\), and the
+reduction at each prime above 389 is of type \(I_1\). Thus every geometric
+fiber of \(\mathscr E\) is irreducible. The sections \(P,Q,O\) therefore
+define relative degree-zero line bundles
+\[
+\mathcal L_P=\mathcal O_{\mathscr E}(P-O),\qquad
+\mathcal L_Q=\mathcal O_{\mathscr E}(Q-O),
+\]
+with degree zero on every irreducible component of every fiber.
+
+Write \(\lambda_E:E\xrightarrow{\sim}E^\vee\) for the canonical
+principal polarization. The Deligne pairing and the determinant-of-
+cohomology formula give the canonical isomorphisms
+\[
+\mathcal P_E(P,Q)
+\;\simeq\;
+\langle\mathcal L_P,\mathcal L_Q\rangle^{-1}
+\;\simeq\;
+\det R\pi_*(\mathcal L_P\otimes\mathcal L_Q)^{-1}
+\otimes\det R\pi_*\mathcal L_P
+\otimes\det R\pi_*\mathcal L_Q
+\otimes\det R\pi_*\mathcal O_{\mathscr E}^{-1}.
+\tag{12.1}
+\]
+Here \(\mathcal P_E\) denotes the Poincare biextension pulled back along
+\((1,\lambda_E)\). The inverse in (12.1) fixes the convention for the
+biextension. The determinant functor is applied to perfect complexes over
+\(\mathcal O_K\); hence the right side is one integral line, with its
+lattice at every finite place, rather than a tensor product of unrelated
+local lines.
+
+At the complex place, the canonical determinant metric in (12.1) is the
+Poincare metric. Equivalently, its logarithmic norm is the normalized
+archimedean Neron pairing, with the sign determined by the inverse in
+(12.1). This is the determinant-of-cohomology/Deligne-pairing realization
+proved for families of curves by Holmes--de Jong, Proposition 3.5 and
+Corollary 4.2; their extension result in Proposition 4.3 treats the
+semistable nodal boundary. See
+https://archive.intlpress.com/site/pub/files/_fulltext/journals/mrl/2015/0022/0005/MRL-2015-0022-0005-a005.pdf.
+
+Consequently, for the Heegner points \(P_D,Q_{D'}\), the desired target is
+not an abstract or partially normalized line: it is the explicit perfect
+determinant line on the right of (12.1), with its canonical complex metric.
+All finite places, including the two places above 389, are built into this
+single object. No additional free archimedean scalar is available.
+
+**Exact status.** Formula (12.1) closes the construction and normalization
+of the Poincare target. It does not by itself construct the comparison map
+from the quaternionic/Rapoport--Zink derived complex. The one remaining
+assertion is the existence of a canonical determinant isomorphism
+\[
+\det(\mathcal C^{\mathrm{quat,der}}_\gamma)
+\;\xrightarrow{\;?\;}\;
+\det R\pi_*(\mathcal L_{P_D}\otimes\mathcal L_{Q_{D'}})^{-1}
+\otimes\det R\pi_*\mathcal L_{P_D}
+\otimes\det R\pi_*\mathcal L_{Q_{D'}}
+\otimes\det R\pi_*\mathcal O_{\mathscr E}^{-1},
+\tag{12.2}
+\]
+compatible with the coherent cube, all integral local lattices, and the
+canonical complex metric. Neither the rational Morita cube nor the Smith
+form proves (12.2). This is the global arithmetic comparison itself; it is
+not legitimate to mark BSD closed until (12.2) is constructed and proved.
