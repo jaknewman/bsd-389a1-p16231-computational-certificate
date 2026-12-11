@@ -131,15 +131,18 @@ Consequently
 B_{0,q}\otimes B_{S,q}^{\mathrm{op}}
 \simeq M_4(\mathbb Q_q).
 \]
-Its simple module has dimension 4 over \(\mathbb Q_q\). The rank-eight bimodule \(\mathcal B_S\), after forgetting the split right \(B_{29,q}\)-action, is therefore two copies of this simple module. The right action of
+Its simple module has dimension 4 over \(\mathbb Q_q\). The rank-eight bimodule \(\mathcal B_S\) is free of rank two as a right \(\mathcal S_{29,q}\)-module. Since
 \[
-\mathcal S_{29,q}\simeq M_2(\mathbb Z_q)
+\mathcal S_{29,q}\simeq M_2(\mathbb Z_q),
 \]
-is exactly the rank-two multiplicity module
+integral Morita theory gives
 \[
-W_q\simeq\mathbb Z_q^2.
+\mathcal B_{S,q}\simeq U_q\otimes_{\mathbb Z_q}\mathbb Z_q^2,
+\qquad U_q=e_{11}\mathcal B_{S,q},
 \]
-Because all orders involved are maximal at \(q\), this is an integral Morita decomposition, not merely a rational dimension count.
+with \(U_q\) a rank-four integral lattice. The left \(\mathcal O_{0,q}\)-action and the commuting \(R_{S,q}\)-action act on \(U_q\); over \(\mathbb Q_q\), it is the simple module for
+\(B_{0,q}\otimes B_{S,q}^{\mathrm{op}}\simeq M_4(\mathbb Q_q)\).
+Thus the two copies are an **integral** consequence of the split auxiliary matrix order at 29, not an inference from rational dimension alone.
 
 The local derived complex carried by the rank-eight bimodule is consequently
 \[
@@ -187,7 +190,7 @@ Equivalently, the local complex splits as one contractible unit summand and
 \[
 [\,\mathbb Z_q^2\xrightarrow{q I_2}\mathbb Z_q^2\,].
 \]
-This is exactly the local form of \(G_{q,\gamma}\otimes W_q\). The already-fixed integral relative-trace transfer identifies the two rank-two obstruction modules; hence, after the cohomological shift matching the Koszul convention,
+This is exactly the local form of \(G_{q,\gamma}\otimes W_q\). The fixed integral relative-trace transfer identifies the obstruction module with the rank-two Morita multiplicity module modulo \(q\); equivalently, after the local Smith changes of basis, the unit summand contracts and the remaining two-term complex is the two-copy Gross complex. Hence, after the cohomological shift matching the Koszul convention,
 \[
 \boxed{
 K_\gamma^{\mathrm{lin}}\otimes\breve{\mathbb Z}_q
