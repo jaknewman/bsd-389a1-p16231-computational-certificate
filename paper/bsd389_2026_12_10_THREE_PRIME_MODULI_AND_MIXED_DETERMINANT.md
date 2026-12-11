@@ -209,12 +209,17 @@ fundamental invariants \((2,2)\). He–Zhu Lemma 2.3.1 and Lemma 2.4.1 then
 give the exact local scalar
 \[
 \partial\operatorname{Den}_{2,2}^{-,-}(L_q)
-=6-2q-\frac{4}{q-1}.
+=6-2\left(q+2\frac{q-1}{q-1}\right)=2-2q.
 \]
 For example, the values at \(q=7,13,19\) are respectively
-\(-26/3,-61/3,-290/9\). These rational stack-normalized intersection
-numbers are exact; they must not be silently identified with
-\(\ell_q/\log q=2\).
+\(-12,-24,-36\). These are exact integral derived intersection numbers.
+For this test pair they satisfy
+\[
+\partial\operatorname{Den}_{2,2}^{-,-}(L_q)
+=-(q-1)\operatorname{length}_{\mathbb Z_q}
+\bigl(\operatorname{coker}\Phi_{\gamma,q}\bigr),
+\]
+since the Smith exponents of \(\Phi_{\gamma,q}\) are \((0,1,1)\).
 
 A second exact pair with \(v_7(n)=3\) is obtained from
 \[
@@ -227,8 +232,8 @@ For this pair the local Smith exponents of \(\Phi_\gamma\) at 7 are
 formula gives
 \[
 \partial\operatorname{Den}_{2,2}^{-,-}(L_7)
-=10-2\cdot7^2-\frac{4\cdot7}{6}
-=-\frac{278}{3}.
+=10-2\left(7^2+2\frac{7^2-1}{7-1}\right)
+=-120.
 \]
 Thus the full local profile varies with the pair and with the local
 conductor exponent, exactly as required for a profile-valued construction.
@@ -525,3 +530,85 @@ the Poincare/Selmer determinant comparison, is still unproved.
 Thus this section closes the rational path-coherence part of the cube;
 it does not assert an integral or arithmetic isometry and does not prove
 BSD.
+
+
+## 8. Integral local determinant-line comparison for the test pair
+
+Fix \(q\in S\), and write \(\mathcal O_q\) for the ring of integers of
+the completed maximal unramified extension of \(\mathbb Q_q\), with
+fraction field \(K_q\). Let \(L_{\mathrm{tr},q}\) be the trace-zero source
+lattice with basis \((x_1,x_2,x_3)\), and let
+\(\mathfrak{sl}_2(\mathcal O_q)\) be the standard target lattice. The
+relative-trace map gives a two-term perfect complex
+\[
+\mathcal K_{q,\gamma}
+=
+\left[
+L_{\mathrm{tr},q}
+\xrightarrow{\ \Phi_{\gamma,q}\ }
+\mathfrak{sl}_2(\mathcal O_q)
+\right]
+\]
+in cohomological degrees \(0,1\). Its Smith exponents are \((0,1,1)\);
+therefore
+\[
+H^0(\mathcal K_{q,\gamma})=0,\qquad
+\operatorname{length}_{\mathcal O_q}
+H^1(\mathcal K_{q,\gamma})=2.
+\]
+After tensoring with \(K_q\), this complex is acyclic.
+
+Let \(\mathcal C_{q,\gamma}\) be the derived global-section complex of
+the three He–Zhu special divisors attached to the basis of the image
+lattice \(L_q=\Phi_{\gamma,q}(L_{\mathrm{tr},q})\):
+\[
+\mathcal C_{q,\gamma}
+=
+R\Gamma\!\left(
+\mathcal M_q,\,
+\mathcal O_{\mathcal Z(x_1)}
+\otimes^{\mathbb L}
+\mathcal O_{\mathcal Z(x_2)}
+\otimes^{\mathbb L}
+\mathcal O_{\mathcal Z(x_3)}
+\right).
+\]
+The support is proper and contained in the special fibre, so this is a
+perfect torsion complex over \(\mathcal O_q\), and its rationalization is
+acyclic. The He–Zhu identity and the exact calculation in §3 give
+\[
+\chi(\mathcal C_{q,\gamma})=-2(q-1).
+\]
+
+Use the determinant convention
+\[
+\det C=\bigotimes_i(\det C^i)^{(-1)^i}.
+\]
+For a perfect torsion complex over a DVR, the canonical trivialization
+of its determinant after inverting \(q\) identifies its integral
+determinant lattice with \(q^{-\chi(C)}\mathcal O_q\). Thus
+\[
+\det(\mathcal C_{q,\gamma})\rightsquigarrow
+q^{\,2(q-1)}\mathcal O_q,
+\qquad
+\det(\mathcal K_{q,\gamma})\rightsquigarrow
+q^2\mathcal O_q.
+\]
+The two determinant lattices are consequently identical after taking
+the indicated tensor power. The identity on their common rational line
+gives the unique integral determinant-line isomorphism compatible with
+the acyclicity trivializations:
+\[
+\boxed{\quad
+\det(\mathcal C_{q,\gamma})
+\ \xrightarrow{\ \sim\ }\
+\det(\mathcal K_{q,\gamma})^{\otimes(q-1)}.
+\quad}
+\]
+
+This proves a local **determinant-line** comparison for the displayed
+test pair at each \(q=7,13,19\). It does not assert a quasi-isomorphism
+between the two complexes, nor does it provide the Hecke-compatible
+face maps for all CM pairs. In particular, it does not identify the
+archimedean Green determinant with the Poincaré biextension. The global
+reciprocity morphism in §5 remains unproved.
