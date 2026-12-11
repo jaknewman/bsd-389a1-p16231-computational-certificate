@@ -614,3 +614,88 @@ between the two complexes, nor does it provide the Hecke-compatible
 face maps for all CM pairs. In particular, it does not identify the
 archimedean Green determinant with the Poincaré biextension. The global
 reciprocity morphism in §5 remains unproved.
+
+
+## 9. Local automorphic obstruction to the ordinary f-projector
+
+The classical automorphic transfer proposed for the non-split vertices cannot
+carry the newform attached to (E=389a1). This is a theorem-level obstruction,
+not a missing numerical check.
+
+The LMFDB record gives
+[
+N_E=389,qquad operatorname{Bad}(E)={389}.
+]
+Thus every (qin S={7,13,19}), and also the auxiliary prime (29), is a
+good-reduction prime for (E). The local representation (pi_{E,q}) of
+(mathrm{GL}_2(mathbb Q_q)) is therefore an unramified principal series.
+
+For a quaternion division algebra (D_q/mathbb Q_q), the local
+Jacquet--Langlands correspondence has image precisely the discrete-series
+representations of (mathrm{GL}_2(mathbb Q_q)). In particular, an
+unramified principal series is not in its image. Hence there is no
+automorphic representation on (B_A^	imes) whose ordinary Jacquet--Langlands
+transfer is (pi_E) whenever (B_A) is ramified at any (qin S).
+
+In the coherent cube,
+[
+operatorname{Ram}_f(B_A)=S\setminus A.
+]
+For every proper subset (Asubsetneq S), at least one (qin Ssetminus A)
+is ramified. Consequently the ordinary cuspidal (f)-isotypic component is
+zero at all seven non-split vertices. Only the split vertex (A=S) can carry
+the ordinary (f)-component. The auxiliary Ribet--Molina curve of
+discriminant (29cdot7cdot13cdot19) has the same obstruction, since it is
+ramified at good primes of (E).
+
+**Proof.** If a cuspidal representation of (B_A^	imes(mathbb A)) transferred
+to (pi_E), its local component at every ramified (q) would transfer to
+(pi_{E,q}). Local Jacquet--Langlands forces that transfer to be discrete
+series. But (pi_{E,q}) is unramified principal series because (q
+mid389).
+Contradiction. This proves the assertion.
+
+**Corollary.** No ordinary Hecke-equivariant face map built solely from
+classical Jacquet--Langlands cohomology can produce the (fotimes f)
+component at the split vertex from the seven non-split vertices. The
+commutant-augmented rational cube does not evade this obstruction: its
+one-dimensional rational intertwiner lines concern algebraic bimodules, not
+the missing automorphic representation.
+
+Thus the desired transfer in (18) cannot be the ordinary cohomological
+Jacquet--Langlands transfer. If it exists, it must be a genuinely derived
+geometric correspondence whose local terms are not merely ordinary
+automorphic cohomology groups of the quaternionic vertices. The present
+He--Zhu intersection complexes provide local derived intersection data, but
+they have not been equipped with such a global Hecke-equivariant functor.
+
+There is also a formal correction to the displayed determinant comparison.
+Each (det C_{q,gamma}) is a line over (mathbb Q_q) (with an integral
+(mathbb Z_q)-lattice); lines over different completions cannot literally
+be tensor-multiplied over (mathbb Q). A global statement must first specify
+one rational determinant line and its restricted adelic family of lattices,
+[
+widehat{mathscr D}_gamma
+=
+igotimes_{v<infty}'(mathscr D_{gamma,mathbb Q_v},
+                         mathscr D_{gamma,v}^{,0})
+ widehatotimesmathscr D_{gamma,mathbb R},
+]
+including reference lattices at every finite place. The current construction
+specifies the three profiles at (7,13,19), but not the reference structures
+at all other places (in particular the bad prime (389)); the auxiliary
+prime (29) must also be accounted for or proved canonically trivial.
+Therefore (13), as originally written, is not yet a well-typed global
+adelic determinant isomorphism.
+
+This closes the **ordinary Jacquet--Langlands route** and identifies the
+precise category and adelic formulation required for any valid replacement.
+It does not prove that the derived replacement exists, and it does not prove
+BSD.
+
+References:
+- LMFDB, 389.a1: https://www.lmfdb.org/EllipticCurve/Q/data/389.a1
+- Loeffler--Weinstein, *On the computation of local components of a newform*:
+  https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf
+- Local Jacquet--Langlands correspondence for (mathrm{GL}_2):
+  https://masaooi.github.io/LLC.pdf
