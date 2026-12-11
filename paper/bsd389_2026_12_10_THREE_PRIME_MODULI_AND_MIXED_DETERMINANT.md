@@ -956,3 +956,53 @@ compatible with the coherent cube, all integral local lattices, and the
 canonical complex metric. Neither the rational Morita cube nor the Smith
 form proves (12.2). This is the global arithmetic comparison itself; it is
 not legitimate to mark BSD closed until (12.2) is constructed and proved.
+
+
+## 13. The global line-class obstruction over Q(sqrt(-11)) vanishes
+
+There is no residual ideal-class obstruction to the final determinant
+comparison over \(K=\mathbb Q(\sqrt{-11})\).
+
+The discriminant is \(-11\). Minkowski's bound for an ideal class is
+\[
+\frac{2}{\pi}\sqrt{11}<2.12.
+\]
+Thus every ideal class contains an integral ideal of norm 1 or 2.
+Since \(-11\equiv5\pmod8\), the prime 2 is inert, so no ideal of norm 2
+exists. Hence
+\[
+h_K=1.
+\]
+The only units are \(\mathcal O_K^\times=\{\pm1\}\), since \(K\) is
+neither \(\mathbb Q(i)\) nor \(\mathbb Q(\sqrt{-3})\).
+
+**Lemma.** Let \(\overline L_1,\overline L_2\) be hermitian invertible
+\(\mathcal O_K\)-modules. If their normalized Arakelov degrees agree,
+then they are isometric. The isometry is unique up to multiplication by
+\(\pm1\).
+
+**Proof.** Since \(h_K=1\), choose generators \(e_i\) of \(L_i\).
+For a hermitian line over an imaginary quadratic integer ring, its
+normalized Arakelov degree is determined by the norm of such a generator
+(the finite-place norms are 1 because it generates the integral module).
+Equality of degrees therefore gives
+\(\|e_1\|_\infty=\|e_2\|_\infty\). The map
+\(e_1\mapsto e_2\) is an isometry. Any two such maps differ by a unit,
+and the only units are \(\pm1\). \(\square\)
+
+Apply the lemma to the determinant line assembled from the integral
+quaternionic/Rapoport--Zink local lattices and the archimedean Green metric,
+and to the Poincare determinant line (12.1). Once the former is genuinely
+defined as a hermitian \(\mathcal O_K\)-line, the sought global isometry
+is equivalent, up to the single sign fixed by the rational orientation, to
+the scalar identity
+\[
+\widehat{\deg}\,\det(\mathcal C^{\mathrm{quat,der}}_\gamma)
+=
+\widehat{\deg}\,\mathcal P_E(P_D,Q_{D'}).
+\tag{13.1}
+\]
+Thus the comparison has no hidden class-group or ideal-theoretic obstruction:
+its entire content is the arithmetic height identity (13.1). This is a
+reduction, not a proof of (13.1); the global derived object and this height
+identity must not be conflated.
