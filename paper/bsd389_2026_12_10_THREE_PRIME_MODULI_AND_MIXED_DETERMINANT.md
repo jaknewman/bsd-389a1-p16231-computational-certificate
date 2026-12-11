@@ -558,19 +558,21 @@ H^1(\mathcal K_{q,\gamma})=2.
 \]
 After tensoring with \(K_q\), this complex is acyclic.
 
-Let \(\mathcal C_{q,\gamma}\) be the derived global-section complex of
-the three He–Zhu special divisors attached to the basis of the image
-lattice \(L_q=\Phi_{\gamma,q}(L_{\mathrm{tr},q})\):
+Put \(y_i=\Phi_{\gamma,q}(x_i)\), so that
+\((y_1,y_2,y_3)\) is a basis of the image lattice
+\(L_q=\Phi_{\gamma,q}(L_{\mathrm{tr},q})\). Let
+\(\mathcal C_{q,\gamma}\) be the derived global-section complex of the
+three He–Zhu special divisors attached to this basis:
 \[
 \mathcal C_{q,\gamma}
 =
 R\Gamma\!\left(
 \mathcal M_q,\,
-\mathcal O_{\mathcal Z(x_1)}
+\mathcal O_{\mathcal Z(y_1)}
 \otimes^{\mathbb L}
-\mathcal O_{\mathcal Z(x_2)}
+\mathcal O_{\mathcal Z(y_2)}
 \otimes^{\mathbb L}
-\mathcal O_{\mathcal Z(x_3)}
+\mathcal O_{\mathcal Z(y_3)}
 \right).
 \]
 The support is proper and contained in the special fibre, so this is a
