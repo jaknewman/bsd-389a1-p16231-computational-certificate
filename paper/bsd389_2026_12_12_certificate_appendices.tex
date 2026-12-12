@@ -177,7 +177,7 @@ Primary records:
 
 \section{Register of earlier auxiliary-prime certificates}
 
-This register records the principal earlier prime-specific computations. The status column distinguishes a completed finite calculation from a theorem-level arithmetic conclusion. No entry below supplies the missing global archimedean comparison (3.4).
+This register records the principal earlier prime-specific computations. The status column distinguishes a completed finite calculation from a theorem-level arithmetic conclusion. No entry below supplies the missing global archimedean comparison (10.4).
 
 \subsection{\(p=5\)}
 
@@ -217,6 +217,43 @@ The two-prime Kurihara gate with
 (q_1,q_2)=(397,991)
 \]
 is recorded as fully executed. It is included as a finite arithmetic certificate only; no independent Sha conclusion is inferred in this register without reproducing the exact theorem hypotheses and output normalization.
+
+\subsection{\(p=13\)}
+
+The \(p=13\) record is a derived Selmer-line construction, rather than a new complex BSD evaluation. The curve has
+\[
+a_{13}=-3,
+\]
+so \(13\) is good ordinary. The project records a prior \(13\)-primary Sha certificate
+\[
+\Sha(E/\mathbb Q)[13^\infty]=0.
+\]
+Under the stated residual irreducibility and the Castella--Hsieh hypotheses, their existence result supplies an imaginary quadratic field and a ring-class character with the required nonvanishing values. The corresponding generalized Kato class is nonzero and spans
+\[
+L_{13}=\ker\!\left(
+\operatorname{Sel}(\mathbb Q,V_{13}E)
+\xrightarrow{\operatorname{loc}_{13}}
+H^1(\mathbb Q_{13},V_{13}E)
+\xrightarrow{\log_{13}}
+\mathbb Q_{13}
+\right),
+\]
+a one-dimensional line in the two-dimensional \(p\)-adic Selmer space.
+
+Its intersection with the integral Kummer lattice
+\[
+U_{13}=E(\mathbb Q)\otimes\mathbb Z_{13}
+\]
+is saturated of rank one. Choosing a primitive generator \(v_{13}\) of this intersection and a lift \(u_{13}\) of a generator of the quotient gives a basis \((u_{13},v_{13})\) and a primitive determinant generator
+\[
+u_{13}\wedge v_{13}\in\det_{\mathbb Z_{13}}U_{13}.
+\]
+The remaining scalar ambiguity is a \(\mathbb Z_{13}^{\times}\)-unit; no canonical unit is claimed.
+
+This is a concrete theorem-backed rank-one derived Selmer direction and a primitive free Selmer determinant at \(p=13\). It does not identify the diagonal-cycle realization with the quaternionic three-cube, does not construct the same map at every coefficient prime, and does not provide the archimedean comparison or full determinant comparison.
+
+Primary record:
+\href{https://github.com/jaknewman/bsd-389a1-p16231-computational-certificate/blob/research/bsd389-archimedean-mellin-2026-12-06/paper/bsd389_2026_12_10_CASTELLA_HSIEH_P13_DERIVED_SELMER_LINE.md}{Concrete rank-two derived Selmer line at \(p=13\), 10 December 2026}.
 
 \subsection{\(p=107\)}
 
