@@ -1,8 +1,5 @@
-% LaTeX build master for the 389a1 research manuscript.
-% The main mathematical body is read from the frozen Markdown source using
-% the LaTeX markdown package; the prime-specific certificate appendices are
-% native LaTeX. This keeps the original equations and text byte-identical.
-% Compile from this directory with LuaLaTeX or XeLaTeX.
+% Native LaTeX master for the 389a1 research manuscript.
+% Compile from this directory with XeLaTeX or LuaLaTeX.
 
 \documentclass[11pt,a4paper]{article}
 
@@ -19,14 +16,15 @@
 \usepackage{microtype}
 \usepackage{fancyhdr}
 \usepackage{url}
-\usepackage{markdown}
 \allowdisplaybreaks
 \setcounter{tocdepth}{2}
 \setlist{itemsep=2pt,topsep=4pt}
 
 \begin{document}
 
-\markdownInput{bsd389_2026_12_12_EXACT_CORRESPONDENCES_AND_OPEN_BSD_COMPARISON.md}
+\tableofcontents
+\clearpage
+\input{bsd389_2026_12_12_exact_correspondences_body.tex}
 
 \clearpage
 \input{bsd389_2026_12_12_certificate_appendices.tex}
