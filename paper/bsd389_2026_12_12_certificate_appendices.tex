@@ -1,0 +1,270 @@
+% Certificate appendices for the 389a1 research manuscript.
+% Compile through bsd389_2026_12_12_exact_correspondences.tex with XeLaTeX or LuaLaTeX.
+
+\appendix
+
+\section{The ordinary \(p=16231\) certificate: C01, modular symbols, and the Kato upper bound}
+
+\subsection{Historical classical pipeline record}
+
+The project archive records completion of the classical \(p=16231\) pipeline stages 57--72. The reported terminal consistency suite includes \(1\,088\,544\) total values, \(16\,232/16\,232\) checkpoints, equivariance PASS, four exceptional transitions, a native \(5\times5\) matrix check \(25/25\), the kernel relation PASS, stabilization of the real ordinary modular-symbol computation, and the \(Q_2\) and \(Q_5\) Hecke checks. These are historical computational certificates for the classical pipeline. They are not, by themselves, a proof of the archimedean BSD comparison.
+
+\subsection{Precisely stated conditional arithmetic implication}
+
+Let
+\[
+E:y^2+y=x^3+x^2-2x,\qquad p=16231.
+\]
+The archived local gates give rank \(2\), good ordinary reduction, \(a_p=128\), trivial rational torsion, Tamagawa product \(1\), residual surjectivity, and the minimal twist parameter \(D=1\). In particular,
+\[
+p^2=263445361,\qquad \alpha\equiv128\pmod p,
+\]
+where \(\alpha\) is the ordinary unit root of \(X^2-a_pX+p\).
+
+The modular-symbol reference functional is defined independently of the historical output as follows. Put
+\[
+D_x=\begin{pmatrix}1&x\\0&p^2\end{pmatrix},\qquad x=a+pb,
+\]
+and, for the \(+\)-modular symbol \(m\), set
+\[
+F(G)=m(G\infty)-m(G0),\qquad
+P=\begin{pmatrix}p&0\\0&1\end{pmatrix},
+\qquad
+\beta_t=\begin{pmatrix}1&t\\0&p\end{pmatrix}.
+\]
+Define
+\[
+M_0(G)=F(G)-\alpha^{-1}F(PG),\qquad
+M_1(G)=\alpha^{-1}\sum_{t=0}^{p-1}tF(\beta_tG).
+\]
+With the archived weight \(w(a,b)\) and correction \(\kappa(a,b)\), the independent reference scalar is
+\[
+J_{\rm ref}=
+-\sum_{\substack{1\leq a<p\\0\leq b<p}}
+w(a,b)\bigl(M_1(D_x)-\kappa(a,b)M_0(D_x)\bigr)
+\pmod p.
+\]
+This definition does not assume the numerical value \(4486\).
+
+The complete historical computations report
+\[
+J=4486\pmod p,\qquad
+A_2^{(2)}=19460969=1199p\pmod{p^2}.
+\]
+The source-derived universal C01/Hecke/Manin/Shapiro correction is
+\[
+\frac{J}{4\alpha^2}=8335\pmod p,
+\]
+and the resulting level-three coefficient is
+\[
+A_2^{(3)}=154746354=9534p\pmod{p^2}.
+\]
+The independently computed normalized \(p\)-adic regulator factor satisfies
+\[
+\frac{B_p}{p}=9534\pmod p,\qquad
+\frac{\operatorname{Reg}_{\gamma}}{p^3}=1930\pmod p.
+\]
+Thus the normalized leading-term quotient has valuation zero, with first residue \(1\) modulo \(p\), conditional on the universal source identity and the archived inputs.
+
+\subsection{Independent checks and frozen evidence}
+
+The archived evidence includes the following distinct checks.
+
+\begin{itemize}[leftmargin=*]
+\item The exact Manin audit checks all \(390/390\) cusp-divisor identities and all \(2012\) relation terms. The exceptional transport audit checks the \(e_0/e_1\) branches, including the exceptional cosets.
+\item The full Shapiro factorization audit checks \(16\,232/16\,232\) coset factorizations, including the infinity class.
+\item All \(67\) complete Hecke fibres are checked, totaling \(1\,087\,477\) table entries.
+\item The independent Sage oracle checks \(134\) anchor values \(F(G),F(PG)\), \(536\) beta samples, and \(335\) \(M_0\)-transport comparisons, including all \(67\) exceptional infinity representatives.
+\item Two distinct global outer-summation engines report \(J=4486\pmod p\) after traversing \(263\,429\,130\) pair indices. The second engine does not reuse the first engine's V11/V19 chunk accumulators, but both use the same frozen V65 eclib table and original Manin export.
+\item The immutable-manifest audit checks seven SHA-256 digests and all \(264\) archived checkpoints.
+\item Six adversarial high-\(p\) pair tests agree with direct Sage/eclib local calculations, including the exceptional branch types indexed \(38\) and \(67\).
+\end{itemize}
+
+The evidence is substantial but its independence must be described accurately. The two full scalar engines share the V65/eclib symbol table and the original Manin export. The Sage oracle samples and audits that shared source; it does not regenerate the entire \(1\,087\,477\)-entry table. The user-executed transcripts are archived provenance records, not executions performed by the author of this manuscript on the user's private machine.
+
+\subsection{Kato/Sage deduction and exact publication boundary}
+
+Under the stated source-level C01/Hecke/Manin/Shapiro identity, the SageMath 10.9 normalization and precision hypotheses, the ordinary Kato upper-bound theorem, and the authenticated archived computations, the valuation-zero calculation implies the conditional conclusion
+\[
+\Sha(E/\mathbb Q)[16231^\infty]=0.
+\]
+The implication is conditional on the mathematical identification of the archived C01 scalar with \(J_{\rm ref}\) and the faithful interpretation of the pinned source/data.
+
+Two computations were explicitly \emph{not} performed: the full Sage call
+\(\texttt{lp.series(n=3,prec=3)}\) at \(p=16231\), and the direct call
+\(\texttt{E.sha().p\_primary\_bound(16231)}\).
+The result therefore must not be presented as a fresh direct Sage evaluation. Nor does the congruence of the quotient to \(1\pmod p\) prove the exact equality \(u_{16231}=1\) in \(\mathbb Q_{16231}\). It does not prove the full BSD formula.
+
+Primary records:
+\begin{itemize}[leftmargin=*]
+\item \href{https://github.com/jaknewman/bsd-389a1-p16231-computational-certificate/blob/research/bsd389-archimedean-mellin-2026-12-06/paper/p16231_minimal_prime_primary_sha_certificate_2026-10-26.md}{Minimal \(p=16231\) dependency certificate, 26 October 2026}.
+\item \href{https://github.com/jaknewman/bsd-389a1-p16231-computational-certificate/blob/research/bsd389-archimedean-mellin-2026-12-06/paper/p16231_final_conditional_computer_assisted_certificate_2026-10-24.md}{Final conditional computer-assisted certificate, 24 October 2026}.
+\item \href{https://github.com/jaknewman/bsd-389a1-p16231-computational-certificate/blob/research/bsd389-archimedean-mellin-2026-12-06/results/p16231_v65_independent_sage_manin_shapiro_PASS_2026-10-30.md}{Independent V65/Sage/Manin/Shapiro audit, 30 October 2026}.
+\item \href{https://github.com/jaknewman/bsd-389a1-p16231-computational-certificate/blob/research/bsd389-archimedean-mellin-2026-12-06/results/p16231_final_certificate_ionos_double_PASS_2026-10-24.md}{Frozen evidence and arithmetic self-audit, twice PASS}.
+\end{itemize}
+
+\section{The anticyclotomic \(p=16231\) finite Gross layer over \(\mathbb Q(\sqrt{-3})\)}
+
+This is a second, mathematically distinct \(p=16231\) track. It concerns an anticyclotomic theta element over \(K_-=\mathbb Q(\sqrt{-3})\), not the ordinary cyclotomic calculation of Appendix A and not the rank-three field \(\mathbb Q(\sqrt{-11})\).
+
+\subsection{Exact local and class-group preflight}
+
+The split roots of the defining CM polynomial modulo \(p\) are
+\[
+[6044,10186],
+\]
+and the Hensel roots modulo \(p^2\) are
+\[
+[49689135,213756225].
+\]
+The ring-class group orders at conductors \(p\) and \(p^2\) are respectively
+\[
+5410,\qquad 87809710=5410\cdot16231.
+\]
+The ordinary unit-root normalization satisfies
+\[
+\alpha_p^{-2}=4986\pmod p.
+\]
+A first-layer preflight counted \(263\,429\,130\) raw two-index evaluations, but that preflight itself did not compute the theta sum. The later full Gross computation is the separate certificate below.
+
+\subsection{Full finite layer and normalized moment}
+
+The completed norm-\(19\) Gross orbit covers all
+\[
+H=87809710
+\]
+classes in the finite conductor-\(p^2\) layer. The archived full-layer run reports the raw moment vector
+\[
+(C_0,C_1,C_2)=(0,0,4083)\pmod p
+\]
+and the normalized vector
+\[
+(0,0,-3\cdot4986\cdot4083)=(0,0,3739)\pmod p.
+\]
+The final oriented Gross neighbour closes through the cubic unit \(213756225\). The post-run audit reports \(12\,312\) witnessed quaternionic residue-\(19\) transition keys. The complete finite-layer calculation is a user-executed Sage run with archived checkpoint and hash; it is not an assistant execution on the user's host.
+
+The mathematical proof note identifies the Gross right-ideal lattices with the Castella--Hsieh Appendix \(\S6\) lattices for every local unit parameter, transports them to the fixed Brandt module by an invertible quaternionic bimodule, and proves the cubic symmetry for the full orbit. Subject to the stated ideal-class identification, primitive Hecke eigenline normalization, and theta convention, the nonzero normalized quadratic coefficient gives exact anticyclotomic theta order two:
+\[
+\operatorname{ord}_T\Theta_{f/K_-,1}=2.
+\]
+This is a conditional theorem with its hypotheses stated; it is not a direct consequence of a single sampled orbit.
+
+\subsection{Selmer consequence: finiteness, not triviality}
+
+The auxiliary conductor-\(53\) tower supplies the character existence/regularity condition used in the Castella--Hsieh generalized Kato theorems. The target prime \(p=16231\) is represented in \(\mathbb Z[\omega]\), \(\omega^2+\omega+1=0\), by
+\[
+\pi=145+51\omega,\qquad N_{K_-/\mathbb Q}(\pi)=16231.
+\]
+The exact local \(53^2\) Frobenius calculation gives a nonzero norm-one tangent, which establishes the required nontriviality for sufficiently deep \(53\)-power characters. A separate exact rational interval gives
+\[
+4.51<L(E^{-3},1)<4.60.
+\]
+Under the complete Castella--Hsieh hypotheses and the finite-to-infinite theta identification, the resulting generalized Kato class gives
+\[
+\dim_{\mathbb Q_p}\operatorname{Sel}(\mathbb Q,V_pE)=2.
+\]
+Since \(\operatorname{rank}E(\mathbb Q)=2\), the Kummer sequence then implies that
+\(\Sha(E/\mathbb Q)[p^\infty]\) is finite. It does \emph{not} imply that this finite group is trivial. The exact theorem conditions and the finite-to-infinite identification remain part of the proof boundary.
+
+Primary records:
+\begin{itemize}[leftmargin=*]
+\item \href{https://github.com/jaknewman/bsd-389a1-p16231-computational-certificate/blob/research/bsd389-archimedean-mellin-2026-12-06/results/bsd389_p16231_FULL_87809710_USER_PASS_2026-11-05.md}{Full \(87\,809\,710\)-class Gross finite-layer run}.
+\item \href{https://github.com/jaknewman/bsd-389a1-p16231-computational-certificate/blob/research/bsd389-archimedean-mellin-2026-12-06/paper/bsd389_p16231_Gross_adelic_lattice_Morita_cubic_proof_2026-11-06.md}{Global Gross lattice, Morita transport, and cubic symmetry proof}.
+\item \href{https://github.com/jaknewman/bsd-389a1-p16231-computational-certificate/blob/research/bsd389-archimedean-mellin-2026-12-06/paper/bsd389_p16231_theta_order2_closed_analytic_argument_2026-11-06.md}{Finite theta to anticyclotomic order-two argument}.
+\item \href{https://github.com/jaknewman/bsd-389a1-p16231-computational-certificate/blob/research/bsd389-archimedean-mellin-2026-12-06/paper/bsd389_p16231_Sha_finiteness_from_CH_theorems_conditions_2026-11-06.md}{Castella--Hsieh hypotheses and the Sha-finiteness boundary}.
+\item \href{https://github.com/jaknewman/bsd-389a1-p16231-computational-certificate/blob/research/bsd389-archimedean-mellin-2026-12-06/results/bsd389_p16231_anticyclotomic_first_layer_PREFLIGHT_USER_PASS_2026-11-05.md}{First-layer preflight record}.
+\end{itemize}
+
+\section{Register of earlier auxiliary-prime certificates}
+
+This register records the principal earlier prime-specific computations. The status column distinguishes a completed finite calculation from a theorem-level arithmetic conclusion. No entry below supplies the missing global archimedean comparison (3.4).
+
+\subsection{\(p=5\)}
+
+The two-prime Kurihara computation uses
+\[
+q_1=41,\qquad q_2=61,\qquad q_1q_2=2501.
+\]
+The archived record reports completion of the \(390\)-Manin relation table and a direct full audit with four expected matches. A separate depth-\(25\) calculation uses \(q_1=5351\) and \(q_2=10651\); its native computation reports \(28\,488\,750\) nonzero symbols and Hecke traces \(-23\) and \(2\) at the two deep auxiliary primes.
+
+The all-\(20\)-twists Smith certificate reports a \(24\times24\) matrix, resultant valuation \(v_5=8\), and nonunit invariant factors \([25,25,25,25]\). Its stated conditional consequence is
+\[
+\exp\Sha(E/\mathbb Q)[5^\infty]\mid25,\qquad
+\#\Sha(E/\mathbb Q)[5^\infty]\leq5^{24},
+\]
+subject to the genuine integral theta/Fitting input and the archived all-\(20\) Smith transcript. It is an upper bound, not a vanishing result.
+
+The first anticyclotomic layer over \(\mathbb Q(\sqrt{-11})\) has a separate formal specialization audit: the recorded checks include
+\[
+[H_5:K]=4,\quad [H_{25}:K]=20,\quad [H_{25}:K_1]=4,
+\quad \alpha^{-2}=4\pmod5.
+\]
+The formal audit does not recompute the Stage-XXVII point or the external exact relation
+\(5R=T^3Q_0+P_1+2P_2\), nor the full \(33\)-prime relation-space computation. These remain explicit arithmetic inputs to that specialization result.
+
+\subsection{\(p=7\)}
+
+The recorded two-prime pairs are
+\[
+(113,281),\qquad(113,673),
+\]
+with respective composite moduli \(31753\) and \(76049\). The corresponding archived completion lines report nonzero-weight counts \(0\) and \(2\). These are finite Kurihara computations; no Sha-vanishing conclusion is asserted here from those two output lines alone.
+
+\subsection{\(p=11\)}
+
+The two-prime Kurihara gate with
+\[
+(q_1,q_2)=(397,991)
+\]
+is recorded as fully executed. It is included as a finite arithmetic certificate only; no independent Sha conclusion is inferred in this register without reproducing the exact theorem hypotheses and output normalization.
+
+\subsection{\(p=107\)}
+
+The auxiliary primes are
+\[
+q_1=369793,\qquad q_2=383917,\qquad
+n=q_1q_2=141969819181.
+\]
+The archived \(710\)-block Kurihara computation reports
+\[
+\widetilde\delta_n=34\ne0\pmod{107}.
+\]
+The later joint local/archive gate confirms the local Mordell--Weil determinant
+\[
+\det\begin{pmatrix}1&15\\1&53\end{pmatrix}=38\pmod{107}
+\]
+and the frozen archive SHA-256. It explicitly does \emph{not} recompute the global \(\delta_n\) sum. Under the validity of the archived full sum, the normalized modular-symbol input, residual hypotheses, and Kim's theorem, the stated consequence is
+\[
+\Sha(E/\mathbb Q)[107^\infty]=0.
+\]
+This remains conditional on the integrity and mathematical correctness of the historical full-data archive; the joint gate is a provenance/local audit, not a fresh global summation.
+
+\subsection{\(p=599\)}
+
+The supersingular computation has
+\[
+a_{599}=0,\qquad C_0=C_1=0,\qquad C_2=543\pmod{599},
+\]
+from \(179\,101\) plus-symmetry pairs and \(1\,924\,081\) continued-fraction edges. The normalized regulator residue is \(571\pmod{599}\). However, the theorem-normalization audit found a material distinction between \(\operatorname{Reg}_p\) and
+\[
+\operatorname{Reg}_{\gamma}
+=\operatorname{Reg}_p/\log(1+p)^2.
+\]
+The relevant supersingular statement and Sage's normalization do not match without an additional identification. Accordingly, the finite moment and normalized regulator checks are recorded as PASS, but the Sha-vanishing deduction remains review-required; no unconditional claim \(\Sha(E/\mathbb Q)[599^\infty]=0\) is made here.
+
+\section{Reproducibility and provenance conventions}
+
+The computational records above are not all of the same evidentiary type. The paper distinguishes:
+\begin{enumerate}[leftmargin=*]
+\item exact algebraic identities proved in the text;
+\item exact integer or finite-field calculations whose source, data, and checksums are pinned;
+\item user-executed Sage/Ubuntu transcripts preserved in the repository;
+\item independent replay or sampled oracle checks;
+\item conditional theorem applications whose hypotheses are stated;
+\item computations explicitly not performed.
+\end{enumerate}
+A SHA-256 match proves identity of the archived bytes, not correctness of the algorithm or an independent rerun of its full mathematical computation. A finite sample of a global identity is a regression check, not a substitute for the universal algebraic proof. A congruence modulo \(p\) does not imply exact equality in \(\mathbb Q_p\). These distinctions are maintained throughout the manuscript.
+
+\bigskip
+\noindent\textbf{Final publication boundary.}
+The paper records exact correspondences and prime-specific certificates, including the ordinary \(p=16231\) conditional Kato computation and the separate anticyclotomic finite Gross layer. It does not claim that the global integral motivic-to-Selmer/Deligne morphism has been constructed, and it does not claim that BSD for \(389a1\) is proved.
