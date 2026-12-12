@@ -212,8 +212,8 @@ For rational \(x_R\), reduction of \(F_R\) at the indicated prime is irreducible
 |---|---:|---|
 | \(S\), \(P_2\), \(P_1+P_2\) | \(3\) | \(X^4-X^3-1\) irreducible |
 | \(P_1\) | \(23\) | \(X^4+4X^2-2X+3\) irreducible |
-| \(P_2+S\) | \(23\) | norm polynomial is a product of two irreducible quartics |
-| \(P_1+S\) | \(23\) | norm polynomial is a product of two irreducible quartics |
+| \(P_2+S\) | \(23\) | (X^4+3X^3+7X^2-8X-2)(X^4-4X^3+6X+2), both factors irreducible |
+| \(P_1+S\) | \(23\) | (X^4+3X^3+7X^2-8X-2)(X^4-3X^3+X^2+4X+8), both factors irreducible |
 | \(P_1+P_2+S\) | \(29\) | norm polynomial is \((X^4-7X^3+10X^2+13X-11)^2\), with irreducible quartic factor |
 
 Thus none of the seven nonzero classes is divisible by \(2\) in \(E(K)\). Since the quotient by the displayed lattice is killed by \(2\), we obtain
