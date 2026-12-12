@@ -278,7 +278,7 @@ Since \(L'(E/K,1)=0\), the classical Gross–Zagier formula makes the ordinary H
 
 ## 5. The correct first-order Kato derivative in algebraic rank two
 
-For an elliptic curve of algebraic rank \(r\), the Iwasawa–Darmon derivative of Kato's Euler-system class has augmentation order \(r-1\). In particular, for \(r=2\), the cohomological derivative is first order:
+Under the cohomological freeness and Euler-system hypotheses in Burns–Kurihara–Sano, the Iwasawa–Darmon derivative of Kato's Euler-system class has augmentation order \(r-1\), where \(r\) is the algebraic rank. In particular, in rank two the cohomological derivative is first order:
 \[
 z_p\in I H_p,\qquad
 \kappa_p(z_p)\in (H_p/IH_p)\otimes I/I^2.
