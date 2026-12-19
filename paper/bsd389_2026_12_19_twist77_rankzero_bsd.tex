@@ -280,6 +280,18 @@ A.\texttt{sha().bound\_kolyvagin(-7)}.
 The command \texttt{A.sha().an()} is only a numerical BSD diagnostic in
 rank one and is not treated as an independent proof.
 
+\subsection{Reproducibility record}
+
+The Sage audit harness is archived at
+\texttt{verification/bsd389\_twist77\_rankzero\_sage.py}.  From the
+repository root it can be run with
+\texttt{sage verification/bsd389\_twist77\_rankzero\_sage.py}.  It
+reconstructs \(E\), \(A\), and \(B\), checks the twist identifications,
+and asserts the principal rank-zero, local, isogeny-class, \(L\)-ratio,
+and 2-Selmer outputs.  It also prints the rank-one companion's Heegner
+and Manin-constant data.  The script is a reproducibility harness; it
+has not been freshly executed as part of this repository update.
+
 \subsection{References specific to this appendix}
 
 \begin{enumerate}[leftmargin=*]
