@@ -1,0 +1,285 @@
+% Rank-zero BSD certificate for the quadratic twist E^77.
+% Included by bsd389_2026_12_12_exact_correspondences.tex.
+
+\section{The rank-zero quadratic twist \(B=E^{77}\)}
+\label{app:twist77-rankzero}
+
+This appendix records a theorem-backed rank-zero BSD calculation for a
+quadratic twist of \(E=389a1\).  It is an auxiliary result: it does not close
+the rank-two BSD formula for \(E\).
+
+\subsection{The curve and the exact computational record}
+
+Let
+\[
+E:\quad y^2+y=x^3+x^2-2x
+\]
+and let \(B=E^{(77)}\).  A minimal model is
+\[
+B:\quad y^2+y=x^3-x^2-13834x+456917.
+\]
+The twist parameter \(77\) is a positive fundamental discriminant and is
+coprime to \(N_E=389\).  The conductor is
+\[
+N_B=389\cdot 77^2
+=7^2\cdot 11^2\cdot389
+=2\,306\,381.
+\]
+Its minimal discriminant is
+\[
+\Delta_{\min}(B)=7^6\,11^6\,389.
+\]
+
+The user-executed Sage transcript gives the following data:
+\[
+\begin{gathered}
+B\text{ is minimal},\qquad \operatorname{rank}B(\mathbb Q)=0,\\
+w(B)=+1,\qquad B(\mathbb Q)_{\rm tors}=0,\\
+B\text{ has no CM},\qquad
+\#\{\text{curves in the }\mathbb Q\text{-isogeny class of }B\}=1.
+\end{gathered}
+\]
+The local reduction data are:
+\[
+\begin{array}{c|c|c|c|c}
+p&\text{reduction}&\text{Kodaira}&v_p(\Delta_{\min})&c_p\\ \hline
+7&\text{additive}&I_0^*&6&1\\
+11&\text{additive}&I_0^*&6&4\\
+389&\text{split multiplicative}&I_1&1&1
+\end{array}
+\]
+In particular,
+\[
+\prod_p c_p(B)=4,\qquad
+\#B(\mathbb Q)_{\rm tors}=1.
+\]
+
+The exact isogeny-class output is used below only to identify the two
+optimal elliptic quotients attached to the same newform.  The separate
+output
+\[
+B.\texttt{modular\_degree()}=11\,980\,800
+=2^{12}3^2 5^2 13
+\]
+is not used in the proof: Sage documents that its default \texttt{sympow}
+algorithm has hypotheses including Manin's conjecture and a heuristic
+integer-recognition step.
+
+\subsection{The \(X_1\)-optimal Manin--Stevens constant}
+
+Write \(c_1(C)\) for the Manin--Stevens constant of the \(X_1(N_C)\)-optimal
+quotient in the isogeny class of a curve \(C\), and \(c_0(C)\) for the
+Manin constant of the \(X_0(N_C)\)-optimal quotient.
+
+The curve \(E\) is semistable because its conductor \(389\) is squarefree.
+The semistable Manin--Stevens theorem of \v{C}esnavi\v{c}ius gives
+\[
+|c_1(E)|=1.
+\]
+Stevens's quadratic-twist argument (Stevens, \emph{Stickelberger elements
+and modular parametrizations of elliptic curves}, \S5), in the form
+explicitly used by Kriz--Li, shows that the \(X_1\)-optimal
+Manin--Stevens constant remains a unit under quadratic twisting; in
+particular, the equality \(|c_1(E)|=1\) transfers to \(E^{(77)}\).  Thus
+\[
+\boxed{|c_1(B)|=1.}
+\]
+
+Here the transfer is applied to the quadratic twist by \(77\), which is
+coprime to \(389\).  The cited twisting statement concerns the
+\(X_1\)-optimal quotient; it does not by itself identify the \(X_0\)-optimal
+Manin constant needed by Sage's \(L\)-ratio routine.
+
+\subsection{Passage from \(X_1(N_B)\) to \(X_0(N_B)\)}
+
+Let
+\[
+\pi_0:J_0(N_B)\twoheadrightarrow B_0,\qquad
+\pi_1:J_1(N_B)\twoheadrightarrow B_1
+\]
+be the new elliptic optimal quotients corresponding to the same normalized
+newform.  The comparison lemma of \v{C}esnavi\v{c}ius supplies an isogeny
+\(e:B_1\to B_0\), whose kernel is a finite constant group scheme over
+\(\mathbb Q\), and the identity
+\[
+c_0(B)\;=\;c_1(B)\,
+\#\operatorname{Coker}\!\left(
+H^0(B_0,\Omega^1)\xrightarrow{e^*}H^0(B_1,\Omega^1)
+\right).
+\tag{A.1}
+\]
+
+Sage's exact isogeny-class enumeration returns one \(\mathbb Q\)-isomorphism
+class for \(B\).  Therefore both \(B_0\) and \(B_1\) are
+\(\mathbb Q\)-isomorphic to \(B\).  Since \(B\) has no CM,
+\[
+\operatorname{End}_{\mathbb Q}(B)=\mathbb Z.
+\]
+After these isomorphisms, \(e\) is multiplication by an integer \(m\).
+
+The kernel of \(e\) is constant.  If \(|m|>1\), then the full group scheme
+\(B[m]\) would be constant, so every geometric \(m\)-torsion point would be
+rational.  This contradicts
+\[
+B(\mathbb Q)_{\rm tors}=0.
+\]
+Consequently \(|m|=1\), and \(e^*\) is an isomorphism on invariant
+differentials.  The cokernel in (A.1) is trivial.  We conclude
+\[
+\boxed{|c_0(B)|=|c_1(B)|=1.}
+\tag{A.2}
+\]
+
+This argument uses all three pieces of the user-executed certificate:
+the isogeny-class size is one, \(B\) has no CM, and its rational torsion is
+trivial.  No modular-degree computation is used.
+
+\subsection{The Tate--Shafarevich group over \(\mathbb Q\)}
+
+Put
+\[
+A=E^{(-11)},\qquad K=\mathbb Q(\sqrt{-7}).
+\]
+The twist relation is
+\[
+B=A^{(-7)},
+\]
+so \(A\) and \(B\) become isomorphic over \(K\):
+\[
+A_K\simeq B_K.
+\]
+The Heegner hypothesis for \(A\) and \(K\) is satisfied.  The recorded
+Sage output is
+\[
+A.\texttt{sha().bound\_kolyvagin(-7)}=([2],1).
+\tag{A.3}
+\]
+By the documented interpretation of this output, under the
+Gross--Zagier--Kolyvagin hypotheses every prime divisor of
+\(\Sha(A/K)\) must belong to \(\{2\}\).  Since \(A_K\simeq B_K\), the same
+odd-primary vanishing holds for \(\Sha(B/K)\).  The analytic rank over
+\(K\) is one, so the Kolyvagin theorem also gives finiteness.
+
+For an odd prime \(\ell\), restriction and corestriction satisfy
+\[
+\operatorname{cor}_{K/\mathbb Q}\circ
+\operatorname{res}_{K/\mathbb Q}=[K:\mathbb Q]=[2]
+\]
+on \(\Sha(B/\mathbb Q)\).  Multiplication by \(2\) is invertible on the
+\(\ell\)-primary part.  Hence
+\[
+\Sha(B/\mathbb Q)[\ell^\infty]
+\hookrightarrow \Sha(B/K)[\ell^\infty]=0
+\qquad(\ell\ne2).
+\]
+The independent 2-descent output is
+\[
+\dim_{\mathbb F_2}\Sha(B/\mathbb Q)[2]
+=B.\texttt{sha().two\_selmer\_bound()}=0.
+\tag{A.4}
+\]
+A nonzero finite 2-primary torsion group has nonzero 2-torsion.  Thus its
+2-primary part is also trivial.  Combining the odd-primary and
+2-primary conclusions gives
+\[
+\boxed{\Sha(B/\mathbb Q)=0.}
+\tag{A.5}
+\]
+
+The Heegner-point calculation for \(A/K\) also gives the interval
+\[
+3.9999<[A(K):\mathbb Z P_H]<4.0001.
+\]
+Since this index is an integer and \(\operatorname{rank}A(K)=1\), it is
+exactly \(4\).  This index is recorded as input for the subsequent
+rank-one analysis; it is not needed to eliminate the odd-primary part in
+(A.5).
+
+\subsection{Exact rank-zero BSD identity}
+
+Sage returns
+\[
+B.\texttt{lseries().L\_ratio()}=4
+\]
+as an exact rational number.  Sage documents that this value is provably
+correct when the Manin constant of the associated \(X_0(N_B)\)-optimal
+quotient is at most \(2\).  Equation (A.2) supplies the stronger result
+\(|c_0(B)|=1\), so this hypothesis is met.
+
+The routine divides by the number of real connected components when
+normalizing by the least positive real period; thus its output uses the
+full real BSD period.  Since \(\Delta_{\min}(B)>0\), the real locus has two
+connected components.  With the exact arithmetic data above, we obtain
+\[
+\frac{L(B,1)}{\Omega_B^{\rm BSD}}=4
+\]
+and
+\[
+\frac{|\Sha(B/\mathbb Q)|\prod_p c_p(B)}
+{\#B(\mathbb Q)_{\rm tors}^{\,2}}
+=\frac{1\cdot4}{1^2}=4.
+\]
+Therefore the rank-zero leading-term formula is
+\[
+\boxed{
+\frac{L(B,1)}{\Omega_B^{\rm BSD}}
+=
+\frac{|\Sha(B/\mathbb Q)|\prod_p c_p(B)}
+{\#B(\mathbb Q)_{\rm tors}^{\,2}}
+=4.
+}
+\tag{A.6}
+\]
+
+This is a theorem-backed rank-zero BSD certificate for \(B=E^{77}\),
+subject to the explicitly stated computational inputs and the cited
+Gross--Zagier--Kolyvagin and Manin-constant theorems.  It is not a proof of
+the rank-two BSD formula for \(E=389a1\).
+
+\subsection{Next target: the rank-one twist \(A=E^{-11}\)}
+
+The companion curve
+\[
+A:\quad y^2+y=x^3-11x^2-242x-333
+\]
+has conductor \(47\,069\), proven rank one, and primitive generator
+\[
+Q_D=\left(-\frac{11}{4},\frac{117}{8}\right).
+\]
+Its Heegner point over \(K=\mathbb Q(\sqrt{-7})\) has index \(4\), while
+\(B=A^{(-7)}\) now has the rank-zero BSD formula (A.6).  The next
+mathematical task is to assemble the Gross--Zagier normalization, the
+quadratic period/regulator identities, and the rank-zero formula (A.6) to
+obtain a theorem-backed rank-one leading-term formula for \(A/\mathbb Q\).
+The numerical agreement previously observed for \(A\) is not used as a
+proof of that identity.
+
+The immediate Sage checks to complete this next stage are:
+\[
+A.\texttt{manin\_constant()},\qquad
+A.\texttt{sha().two\_selmer\_bound()},\qquad
+A.\texttt{sha().bound\_kolyvagin(-7)}.
+\]
+The command \texttt{A.sha().an()} is only a numerical BSD diagnostic in
+rank one and is not treated as an independent proof.
+
+\subsection{References specific to this appendix}
+
+\begin{enumerate}[leftmargin=*]
+\item K. \v{C}esnavi\v{c}ius, \emph{The Manin--Stevens constant in the
+semistable case}, especially Theorem 1.2 and Lemma 4.4:
+\url{https://www.imo.universite-paris-saclay.fr/~kestutis.cesnavicius/Stevens-semistable.pdf}.
+\item G. Stevens, \emph{Stickelberger elements and modular parametrizations
+of elliptic curves}, Invent. Math. 98 (1989), 75--106,
+DOI: \url{https://doi.org/10.1007/BF01388845}.
+\item D. Kriz and C. Li, \emph{Goldfeld's conjecture and congruences between
+Heegner points}, especially the twisting argument in Lemma 5.7:
+\url{https://www.math.columbia.edu/~chaoli/Goldfeld.pdf}.
+\item K. \v{C}esnavi\v{c}ius, M. Neururer, A. Saha, \emph{The Manin constant
+and the modular degree}, J. Eur. Math. Soc. 26 (2024), 573--637,
+DOI: \url{https://doi.org/10.4171/JEMS/1367}.
+\item SageMath, \emph{\(L\)-series for elliptic curves}:
+\url{https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/lseries_ell.html};
+and \emph{Tate--Shafarevich group}:
+\url{https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/sha_tate.html}.
+\end{enumerate}
