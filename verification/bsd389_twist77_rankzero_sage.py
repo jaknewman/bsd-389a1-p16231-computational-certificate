@@ -27,6 +27,9 @@ print("Root number:", E.root_number())
 print("Isogeny class size:", len(E.isogeny_class(algorithm="sage").curves))
 print("Torsion order:", E.torsion_order())
 print("CM:", E.has_cm())
+assert E.conductor() == 389
+assert E.root_number() == 1
+assert E.torsion_order() == 1
 
 print("\n=== RANK-ZERO TWIST B ===")
 print("Conductor:", B.conductor())
@@ -43,6 +46,15 @@ print("CM:", B.has_cm())
 iso = B.isogeny_class(algorithm="sage")
 print("Isogeny class size:", len(iso.curves))
 print("Isogeny class curves:", [C.ainvs() for C in iso.curves])
+assert B.conductor() == 2306381
+assert B.is_minimal()
+assert B.rank(proof=True) == 0
+assert B.root_number() == 1
+assert B.real_components() == 2
+assert B.torsion_order() == 1
+assert B.tamagawa_product() == 4
+assert not B.has_cm()
+assert len(iso.curves) == 1
 
 print("\nLocal data:")
 for datum in B.local_data():
@@ -57,10 +69,12 @@ except Exception as err:
 Lratio = B.lseries().L_ratio()
 print("L_ratio (exact rational):", Lratio)
 print("L_ratio equals 4:", Lratio == 4)
+assert Lratio == 4
 
 print("\n=== SHA(B/Q): 2-SELmer INPUT ===")
 two_rank_B = B.sha().two_selmer_bound()
 print("dim_F2 Sha(B/Q)[2]:", two_rank_B)
+assert two_rank_B == 0
 
 print("\n=== RANK-ONE COMPANION A ===")
 print("Conductor:", A.conductor())
@@ -75,6 +89,9 @@ print("Heegner hypothesis D=-7:", A.heegner_hypothesis(-7))
 print("Kolyvagin bound D=-7:", A.sha().bound_kolyvagin(-7))
 print("Heegner index interval D=-7:", A.heegner_index(-7))
 print("2-rank Sha(A/Q):", A.sha().two_selmer_bound())
+assert A.conductor() == 47069
+assert A.rank(proof=True) == 1
+assert A.root_number() == -1
 
 try:
     print("Sage Manin constant for A:", A.manin_constant())
@@ -86,3 +103,4 @@ L1, err = A.lseries().deriv_at1(6000, prec=200)
 print("L'(A,1):", L1)
 print("Error bound:", err)
 print("Strictly positive lower bound:", L1 - err > 0)
+assert L1 - err > 0
