@@ -148,7 +148,19 @@ so \(A\) and \(B\) become isomorphic over \(K\):
 \[
 A_K\simeq B_K.
 \]
-The Heegner hypothesis for \(A\) and \(K\) is satisfied.  The recorded
+The Heegner hypothesis for \(A\) and \(K\) is satisfied.  The certified
+Sage derivative interval
+\[
+7.9368897695034590829857463712
+< L'(A,1) <
+7.9368897695034590829857463713
+\]
+shows that the analytic order of \(L(A,s)\) at \(s=1\) is one.  Together
+with (A.6), Artin factorization
+\[
+L(A/K,s)=L(A,s)L(B,s)
+\]
+shows that \(L(A/K,s)\) has a simple zero at \(s=1\).  The recorded
 Sage output is
 \[
 A.\texttt{sha().bound\_kolyvagin(-7)}=([2],1).
@@ -178,8 +190,8 @@ The independent 2-descent output is
 =B.\texttt{sha().two\_selmer\_bound()}=0.
 \tag{A.4}
 \]
-A nonzero finite 2-primary torsion group has nonzero 2-torsion.  Thus its
-2-primary part is also trivial.  Combining the odd-primary and
+Every nonzero 2-primary torsion group contains a nonzero element of order
+2.  Thus its 2-primary part is also trivial.  Combining the odd-primary and
 2-primary conclusions gives
 \[
 \boxed{\Sha(B/\mathbb Q)=0.}
